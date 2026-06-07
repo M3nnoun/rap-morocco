@@ -1,0 +1,94 @@
+{
+  "name": "Sad Jim",
+  "slug": "sad-jim",
+  "artist_id": 160773,
+  "artist_url": "https://genius.com/artists/Sad-jim",
+  "song_count": 7,
+  "discovered_at": "2026-06-06T01:43:56.465507+00:00",
+  "songs": [
+    {
+      "song_id": 3917170,
+      "title": "Pirate - حراق",
+      "full_title": "Pirate - حراق by Sad Jim",
+      "url": "https://genius.com/Sad-jim-pirate-lyrics",
+      "release_date": "August 21, 2018",
+      "primary_artist_id": 160773,
+      "primary_artist_name": "Sad Jim",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3528834,
+      "title": "Kan Kmi",
+      "full_title": "Kan Kmi by ASYZ (Ft. Lcalm, Rojo Ldrs, Sad Jim, Snake Ldrs & Viking Ldrs)",
+      "url": "https://genius.com/Asyz-kan-kmi-lyrics",
+      "release_date": "February 10, 2018",
+      "primary_artist_id": 1197792,
+      "primary_artist_name": "ASYZ",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2152514,
+      "title": "Favela",
+      "full_title": "Favela by Nessyou (Ft. Sad Jim)",
+      "url": "https://genius.com/Nessyou-favela-lyrics",
+      "release_date": "June 13, 2015",
+      "primary_artist_id": 159762,
+      "primary_artist_name": "Nessyou",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3192525,
+      "title": "Black Symphony",
+      "full_title": "Black Symphony by Sad Jim (Ft. G Under & Shayfeen)",
+      "url": "https://genius.com/Sad-jim-black-symphony-lyrics",
+      "release_date": "September 1, 2013",
+      "primary_artist_id": 160773,
+      "primary_artist_name": "Sad Jim",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3100213,
+      "title": "Weld Asfi",
+      "full_title": "Weld Asfi by Sad Jim",
+      "url": "https://genius.com/Sad-jim-weld-asfi-lyrics",
+      "release_date": "January 11, 2013",
+      "primary_artist_id": 160773,
+      "primary_artist_name": "Sad Jim",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 395063,
+      "title": "Papa Noël",
+      "full_title": "Papa Noël by Sad Jim",
+      "url": "https://genius.com/Sad-jim-papa-noel-lyrics",
+      "release_date": "December 25, 2012",
+      "primary_artist_id": 160773,
+      "primary_artist_name": "Sad Jim",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3345269,
+      "title": "Wa Drari",
+      "full_title": "Wa Drari by Shayfeen (Ft. Mister A, Nessyou & Sad Jim)",
+      "url": "https://genius.com/Shayfeen-wa-drari-lyrics",
+      "release_date": "August 31, 2012",
+      "primary_artist_id": 84040,
+      "primary_artist_name": "Shayfeen",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

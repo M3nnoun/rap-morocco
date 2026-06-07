@@ -1,0 +1,22 @@
+{
+  "name": "Werni",
+  "slug": "werni",
+  "artist_id": 3127114,
+  "artist_url": "https://genius.com/artists/Werni",
+  "song_count": 1,
+  "discovered_at": "2026-06-06T01:56:17.003232+00:00",
+  "songs": [
+    {
+      "song_id": 7893816,
+      "title": "16/02",
+      "full_title": "16/02 by Werni",
+      "url": "https://genius.com/Werni-16-02-lyrics",
+      "release_date": "February 16, 2022",
+      "primary_artist_id": 3127114,
+      "primary_artist_name": "Werni",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

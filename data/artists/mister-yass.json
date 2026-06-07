@@ -1,0 +1,22 @@
+{
+  "name": "Mister Yass",
+  "slug": "mister-yass",
+  "artist_id": 1003377,
+  "artist_url": "https://genius.com/artists/Mister-yas",
+  "song_count": 1,
+  "discovered_at": "2026-06-07T00:39:33.324994+00:00",
+  "songs": [
+    {
+      "song_id": 527047,
+      "title": "Mauvais présage",
+      "full_title": "Mauvais présage by Swift Guad (Ft. A2H)",
+      "url": "https://genius.com/Swift-guad-mauvais-presage-lyrics",
+      "release_date": "September 29, 2014",
+      "primary_artist_id": 13158,
+      "primary_artist_name": "Swift Guad",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

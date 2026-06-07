@@ -1,0 +1,118 @@
+{
+  "name": "Gamehdi",
+  "slug": "gamehdi",
+  "artist_id": 1129807,
+  "artist_url": "https://genius.com/artists/Gamehdi",
+  "song_count": 9,
+  "discovered_at": "2026-06-06T01:13:10.397600+00:00",
+  "songs": [
+    {
+      "song_id": 4743972,
+      "title": "3alami",
+      "full_title": "3alami by Gamehdi",
+      "url": "https://genius.com/Gamehdi-3alami-lyrics",
+      "release_date": "February 28, 2012",
+      "primary_artist_id": 1129807,
+      "primary_artist_name": "Gamehdi",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4743732,
+      "title": "L7outa",
+      "full_title": "L7outa by Gamehdi",
+      "url": "https://genius.com/Gamehdi-l7outa-lyrics",
+      "release_date": "February 9, 2012",
+      "primary_artist_id": 1129807,
+      "primary_artist_name": "Gamehdi",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4744290,
+      "title": "Polizero",
+      "full_title": "Polizero by Gamehdi",
+      "url": "https://genius.com/Gamehdi-polizero-lyrics",
+      "release_date": "February 6, 2011",
+      "primary_artist_id": 1129807,
+      "primary_artist_name": "Gamehdi",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3072885,
+      "title": "A9warioum",
+      "full_title": "A9warioum by L'Morphine (Ft. Gamehdi)",
+      "url": "https://genius.com/Lmorphine-a9warioum-lyrics",
+      "release_date": "2009",
+      "primary_artist_id": 309616,
+      "primary_artist_name": "L’Morphine",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5906483,
+      "title": "FreeKile",
+      "full_title": "FreeKile by Gamehdi",
+      "url": "https://genius.com/Gamehdi-freekile-lyrics",
+      "release_date": "November 28, 2006",
+      "primary_artist_id": 1129807,
+      "primary_artist_name": "Gamehdi",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4008821,
+      "title": "GA-Maika",
+      "full_title": "GA-Maika by Gamehdi (Ft. Nores)",
+      "url": "https://genius.com/Gamehdi-ga-maika-lyrics",
+      "release_date": "November 28, 2006",
+      "primary_artist_id": 1129807,
+      "primary_artist_name": "Gamehdi",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3225227,
+      "title": "Tri9i Hiya Tri9ek",
+      "full_title": "Tri9i Hiya Tri9ek by Gamehdi (Ft. Fatiwiz)",
+      "url": "https://genius.com/Gamehdi-tri9i-hiya-tri9ek-lyrics",
+      "release_date": "October 28, 2006",
+      "primary_artist_id": 1129807,
+      "primary_artist_name": "Gamehdi",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4742225,
+      "title": "Risala Ila Sayed Lwazir",
+      "full_title": "Risala Ila Sayed Lwazir by Gamehdi",
+      "url": "https://genius.com/Gamehdi-risala-ila-sayed-lwazir-lyrics",
+      "release_date": "2006",
+      "primary_artist_id": 1129807,
+      "primary_artist_name": "Gamehdi",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4037144,
+      "title": "Al jami3 2i7ta9ernah",
+      "full_title": "Al jami3 2i7ta9ernah by Gamehdi",
+      "url": "https://genius.com/Gamehdi-al-jami3-2i7ta9ernah-lyrics",
+      "release_date": "2005",
+      "primary_artist_id": 1129807,
+      "primary_artist_name": "Gamehdi",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

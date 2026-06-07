@@ -1,0 +1,94 @@
+{
+  "name": "Nikotine",
+  "slug": "nikotine",
+  "artist_id": 1243243,
+  "artist_url": "https://genius.com/artists/Nikotine",
+  "song_count": 7,
+  "discovered_at": "2026-06-06T01:39:27.394982+00:00",
+  "songs": [
+    {
+      "song_id": 7304711,
+      "title": "Safou Gloubkom",
+      "full_title": "Safou Gloubkom by NIKOTINE",
+      "url": "https://genius.com/Nikotine-safou-gloubkom-lyrics",
+      "release_date": "October 17, 2021",
+      "primary_artist_id": 1243243,
+      "primary_artist_name": "NIKOTINE",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4186382,
+      "title": "Sorry Mama V2",
+      "full_title": "Sorry Mama V2 by NIKOTINE",
+      "url": "https://genius.com/Nikotine-sorry-mama-v2-lyrics",
+      "release_date": "November 4, 2018",
+      "primary_artist_id": 1243243,
+      "primary_artist_name": "NIKOTINE",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4021843,
+      "title": "Call",
+      "full_title": "Call by NIKOTINE",
+      "url": "https://genius.com/Nikotine-call-lyrics",
+      "release_date": "October 12, 2018",
+      "primary_artist_id": 1243243,
+      "primary_artist_name": "NIKOTINE",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4166580,
+      "title": "Hania",
+      "full_title": "Hania by NIKOTINE",
+      "url": "https://genius.com/Nikotine-hania-lyrics",
+      "release_date": "October 3, 2018",
+      "primary_artist_id": 1243243,
+      "primary_artist_name": "NIKOTINE",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3593887,
+      "title": "Chriki",
+      "full_title": "Chriki by Lferda (Ft. NIKOTINE)",
+      "url": "https://genius.com/Lferda-chriki-lyrics",
+      "release_date": "February 3, 2018",
+      "primary_artist_id": 1116768,
+      "primary_artist_name": "Lferda",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3284018,
+      "title": "Maderna walou - remix daye3",
+      "full_title": "Maderna walou - remix daye3 by NIKOTINE (Ft. Lferda)",
+      "url": "https://genius.com/Nikotine-maderna-walou-remix-daye3-lyrics",
+      "release_date": "October 5, 2017",
+      "primary_artist_id": 1243243,
+      "primary_artist_name": "NIKOTINE",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3282597,
+      "title": "Messloub",
+      "full_title": "Messloub by NIKOTINE (Ft. Youss45)",
+      "url": "https://genius.com/Nikotine-messloub-lyrics",
+      "release_date": "August 11, 2017",
+      "primary_artist_id": 1243243,
+      "primary_artist_name": "NIKOTINE",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

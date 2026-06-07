@@ -1,0 +1,82 @@
+{
+  "name": "L7a9d",
+  "slug": "l7a9d",
+  "artist_id": 1254055,
+  "artist_url": "https://genius.com/artists/L7a9d",
+  "song_count": 6,
+  "discovered_at": "2026-06-06T01:29:15.900788+00:00",
+  "songs": [
+    {
+      "song_id": 6999656,
+      "title": "Mariage Blanc",
+      "full_title": "Mariage Blanc by L7a9d",
+      "url": "https://genius.com/L7a9d-mariage-blanc-lyrics",
+      "release_date": "June 29, 2021",
+      "primary_artist_id": 1254055,
+      "primary_artist_name": "L7a9d",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5754504,
+      "title": "Khitab 7a9idi II",
+      "full_title": "Khitab 7a9idi II by L7a9d",
+      "url": "https://genius.com/L7a9d-khitab-7a9idi-ii-lyrics",
+      "release_date": "February 19, 2020",
+      "primary_artist_id": 1254055,
+      "primary_artist_name": "L7a9d",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3308609,
+      "title": "La Vérité",
+      "full_title": "La Vérité by L7a9d",
+      "url": "https://genius.com/L7a9d-la-verite-lyrics",
+      "release_date": "June 15, 2017",
+      "primary_artist_id": 1254055,
+      "primary_artist_name": "L7a9d",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5754563,
+      "title": "Intro",
+      "full_title": "Intro by L7a9d",
+      "url": "https://genius.com/L7a9d-intro-lyrics",
+      "release_date": "June 15, 2017",
+      "primary_artist_id": 1254055,
+      "primary_artist_name": "L7a9d",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3305611,
+      "title": "Hakouni, 1312",
+      "full_title": "Hakouni, 1312 by L7a9d",
+      "url": "https://genius.com/L7a9d-hakouni-1312-lyrics",
+      "release_date": "October 6, 2015",
+      "primary_artist_id": 1254055,
+      "primary_artist_name": "L7a9d",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3889590,
+      "title": "9alizou",
+      "full_title": "9alizou by L7a9d",
+      "url": "https://genius.com/L7a9d-9alizou-lyrics",
+      "release_date": "September 2, 2013",
+      "primary_artist_id": 1254055,
+      "primary_artist_name": "L7a9d",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

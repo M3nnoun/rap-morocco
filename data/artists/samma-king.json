@@ -1,0 +1,58 @@
+{
+  "name": "Samma King",
+  "slug": "samma-king",
+  "artist_id": 1175948,
+  "artist_url": "https://genius.com/artists/Samma-king",
+  "song_count": 4,
+  "discovered_at": "2026-06-06T01:44:32.037740+00:00",
+  "songs": [
+    {
+      "song_id": 5754099,
+      "title": "Remontada",
+      "full_title": "Remontada by Samma King (Ft. Rofix)",
+      "url": "https://genius.com/Samma-king-remontada-lyrics",
+      "release_date": "July 3, 2020",
+      "primary_artist_id": 1175948,
+      "primary_artist_name": "Samma King",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5647959,
+      "title": "Layla - ليلى",
+      "full_title": "Layla - ليلى by Samma King",
+      "url": "https://genius.com/Samma-king-layla-lyrics",
+      "release_date": "September 17, 2018",
+      "primary_artist_id": 1175948,
+      "primary_artist_name": "Samma King",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3158054,
+      "title": "Leylow",
+      "full_title": "Leylow by Samma King",
+      "url": "https://genius.com/Samma-king-leylow-lyrics",
+      "release_date": "June 26, 2017",
+      "primary_artist_id": 1175948,
+      "primary_artist_name": "Samma King",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 10454825,
+      "title": "Beznaz",
+      "full_title": "Beznaz by Samma King",
+      "url": "https://genius.com/Samma-king-beznaz-lyrics",
+      "release_date": "June 2, 2011",
+      "primary_artist_id": 1175948,
+      "primary_artist_name": "Samma King",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

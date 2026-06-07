@@ -1,0 +1,82 @@
+{
+  "name": "Fida2i Salghost",
+  "slug": "fida2i-salghost",
+  "artist_id": 1041453,
+  "artist_url": "https://genius.com/artists/Fida2i-salghost",
+  "song_count": 6,
+  "discovered_at": "2026-06-06T01:12:27.802722+00:00",
+  "songs": [
+    {
+      "song_id": 4478024,
+      "title": "Ginga",
+      "full_title": "Ginga by L'FAREE9",
+      "url": "https://genius.com/Lfaree9-ginga-lyrics",
+      "release_date": "April 15, 2019",
+      "primary_artist_id": 1041452,
+      "primary_artist_name": "L’FAREE9",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2924655,
+      "title": "Wach Men Niytek ?",
+      "full_title": "Wach Men Niytek ? by L'FAREE9",
+      "url": "https://genius.com/Lfaree9-wach-men-niytek-lyrics",
+      "release_date": "November 25, 2016",
+      "primary_artist_id": 1041452,
+      "primary_artist_name": "L’FAREE9",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2930083,
+      "title": "Lyresist",
+      "full_title": "Lyresist by L'FAREE9",
+      "url": "https://genius.com/Lfaree9-lyresist-lyrics",
+      "release_date": "June 25, 2016",
+      "primary_artist_id": 1041452,
+      "primary_artist_name": "L’FAREE9",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3331638,
+      "title": "L’KHIMYA2 - الخيمياء",
+      "full_title": "L’KHIMYA2 - الخيمياء by L'FAREE9",
+      "url": "https://genius.com/Lfaree9-lkhimya2-lyrics",
+      "release_date": "May 27, 2016",
+      "primary_artist_id": 1041452,
+      "primary_artist_name": "L’FAREE9",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3267469,
+      "title": "Mn L’9alb",
+      "full_title": "Mn L’9alb by Fida2i Salghost",
+      "url": "https://genius.com/Fida2i-salghost-mn-l9alb-lyrics",
+      "release_date": "February 25, 2016",
+      "primary_artist_id": 1041453,
+      "primary_artist_name": "Fida2i Salghost",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3267442,
+      "title": "L’Polycope",
+      "full_title": "L'Polycope by KAF LINE (Ft. Fida2i Salghost & M-Fix)",
+      "url": "https://genius.com/Kaf-line-lpolycope-lyrics",
+      "release_date": "December 12, 2015",
+      "primary_artist_id": 167318,
+      "primary_artist_name": "KAF LINE",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

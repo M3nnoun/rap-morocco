@@ -1,0 +1,130 @@
+{
+  "name": "O-Din aka Moro",
+  "slug": "o-din-aka-moro",
+  "artist_id": 1062086,
+  "artist_url": "https://genius.com/artists/Moro-o-din",
+  "song_count": 10,
+  "discovered_at": "2026-06-07T00:45:09.481784+00:00",
+  "songs": [
+    {
+      "song_id": 2962069,
+      "title": "Dima Nassr",
+      "full_title": "Dima Nassr by L3arbé - العربي (Ft. Moro [O-Din])",
+      "url": "https://genius.com/L3arbe-dima-nassr-lyrics",
+      "release_date": "2008",
+      "primary_artist_id": 1061350,
+      "primary_artist_name": "L3arbé - العربي",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4041341,
+      "title": "Emcee",
+      "full_title": "Emcee by Moro [O-Din]",
+      "url": "https://genius.com/Moro-o-din-emcee-lyrics",
+      "release_date": "2006",
+      "primary_artist_id": 1062086,
+      "primary_artist_name": "Moro [O-Din]",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3119927,
+      "title": "Lwalid",
+      "full_title": "Lwalid by Kachela (Ft. Amir L9wafi & Moro [O-Din])",
+      "url": "https://genius.com/Kachela-lwalid-lyrics",
+      "release_date": "2006",
+      "primary_artist_id": 1062002,
+      "primary_artist_name": "Kachela",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2961826,
+      "title": "Jib L3ez Wella k7ez",
+      "full_title": "Jib L3ez Wella k7ez by Kachela",
+      "url": "https://genius.com/Kachela-jib-l3ez-wella-k7ez-lyrics",
+      "release_date": "2006",
+      "primary_artist_id": 1062002,
+      "primary_artist_name": "Kachela",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3085654,
+      "title": "9achela jat",
+      "full_title": "9achela jat by Muslim - مسلم (Ft. Moro [O-Din])",
+      "url": "https://genius.com/Muslim-9achela-jat-lyrics",
+      "release_date": "January 1, 2005",
+      "primary_artist_id": 20732,
+      "primary_artist_name": "Muslim - مسلم",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3119605,
+      "title": "El 7assla",
+      "full_title": "El 7assla by Zanka Flow (Ft. Moro [O-Din])",
+      "url": "https://genius.com/Zanka-flow-el-7assla-lyrics",
+      "release_date": "2003",
+      "primary_artist_id": 1060948,
+      "primary_artist_name": "Zanka Flow",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3119338,
+      "title": "Tanjawa Daba",
+      "full_title": "Tanjawa Daba by Zanka Flow (Ft. Moro [O-Din])",
+      "url": "https://genius.com/Zanka-flow-tanjawa-daba-lyrics",
+      "release_date": "2001",
+      "primary_artist_id": 1060948,
+      "primary_artist_name": "Zanka Flow",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3121933,
+      "title": "Na3sine",
+      "full_title": "Na3sine by Moro [O-Din]",
+      "url": "https://genius.com/Moro-o-din-na3sine-lyrics",
+      "release_date": null,
+      "primary_artist_id": 1062086,
+      "primary_artist_name": "Moro [O-Din]",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3121919,
+      "title": "Talfa",
+      "full_title": "Talfa by Moro [O-Din]",
+      "url": "https://genius.com/Moro-o-din-talfa-lyrics",
+      "release_date": null,
+      "primary_artist_id": 1062086,
+      "primary_artist_name": "Moro [O-Din]",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3121926,
+      "title": "Dayman Nfo9",
+      "full_title": "Dayman Nfo9 by Moro [O-Din]",
+      "url": "https://genius.com/Moro-o-din-dayman-nfo9-lyrics",
+      "release_date": null,
+      "primary_artist_id": 1062086,
+      "primary_artist_name": "Moro [O-Din]",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

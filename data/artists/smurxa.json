@@ -1,0 +1,22 @@
+{
+  "name": "Smurxa",
+  "slug": "smurxa",
+  "artist_id": 4025252,
+  "artist_url": "https://genius.com/artists/Smurxa",
+  "song_count": 1,
+  "discovered_at": "2026-06-06T01:48:36.588489+00:00",
+  "songs": [
+    {
+      "song_id": 10630059,
+      "title": "LV",
+      "full_title": "LV by SMURXA",
+      "url": "https://genius.com/Smurxa-lv-lyrics",
+      "release_date": "June 14, 2024",
+      "primary_artist_id": 4025252,
+      "primary_artist_name": "SMURXA",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

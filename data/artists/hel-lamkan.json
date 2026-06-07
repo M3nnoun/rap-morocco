@@ -1,0 +1,58 @@
+{
+  "name": "Hel Lamkan",
+  "slug": "hel-lamkan",
+  "artist_id": 1156716,
+  "artist_url": "https://genius.com/artists/Hel-lmkane",
+  "song_count": 4,
+  "discovered_at": "2026-06-07T00:03:16.832301+00:00",
+  "songs": [
+    {
+      "song_id": 3122104,
+      "title": "Par Amour",
+      "full_title": "Par Amour by Hel Lmkane (Ft. Mr Hatim)",
+      "url": "https://genius.com/Hel-lmkane-par-amour-lyrics",
+      "release_date": "2009",
+      "primary_artist_id": 1156716,
+      "primary_artist_name": "Hel Lmkane",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3122102,
+      "title": "Sawt Cha3b",
+      "full_title": "Sawt Cha3b by Hel Lmkane",
+      "url": "https://genius.com/Hel-lmkane-sawt-cha3b-lyrics",
+      "release_date": "2008",
+      "primary_artist_id": 1156716,
+      "primary_artist_name": "Hel Lmkane",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3122078,
+      "title": "Projet Andar",
+      "full_title": "Projet Andar by Hel Lmkane",
+      "url": "https://genius.com/Hel-lmkane-projet-andar-lyrics",
+      "release_date": "August 9, 2007",
+      "primary_artist_id": 1156716,
+      "primary_artist_name": "Hel Lmkane",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3122051,
+      "title": "3chiri Khssim",
+      "full_title": "3chiri Khssim by Hel Lmkane",
+      "url": "https://genius.com/Hel-lmkane-3chiri-khssim-lyrics",
+      "release_date": "2006",
+      "primary_artist_id": 1156716,
+      "primary_artist_name": "Hel Lmkane",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

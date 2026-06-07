@@ -1,0 +1,22 @@
+{
+  "name": "L3az",
+  "slug": "l3az",
+  "artist_id": 2574495,
+  "artist_url": "https://genius.com/artists/L3az",
+  "song_count": 1,
+  "discovered_at": "2026-06-06T01:29:09.462889+00:00",
+  "songs": [
+    {
+      "song_id": 6412733,
+      "title": "Justice League (Cypher)",
+      "full_title": "Justice League (Cypher) by HALOGIC (Ft. ADVIL (MA), L3az, Leyth (MA), Lil Bak, L'Mugy & Meth (MAR))",
+      "url": "https://genius.com/Halogic-justice-league-cypher-lyrics",
+      "release_date": "December 31, 2020",
+      "primary_artist_id": 1079673,
+      "primary_artist_name": "HALOGIC",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

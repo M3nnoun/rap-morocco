@@ -1,0 +1,22 @@
+{
+  "name": "Jelouta",
+  "slug": "jelouta",
+  "artist_id": 1426114,
+  "artist_url": "https://genius.com/artists/Jelouta",
+  "song_count": 1,
+  "discovered_at": "2026-06-06T01:26:31.088653+00:00",
+  "songs": [
+    {
+      "song_id": 3598028,
+      "title": "Tony Montana",
+      "full_title": "Tony Montana by Jelouta",
+      "url": "https://genius.com/Jelouta-tony-montana-lyrics",
+      "release_date": "May 8, 2014",
+      "primary_artist_id": 1426114,
+      "primary_artist_name": "Jelouta",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "name": "L’Mesmar",
+  "slug": "lmesmar",
+  "artist_id": 970361,
+  "artist_url": "https://genius.com/artists/Lmesmar",
+  "song_count": 4,
+  "discovered_at": "2026-06-06T01:31:22.540509+00:00",
+  "songs": [
+    {
+      "song_id": 2993347,
+      "title": "Mesmarophobie",
+      "full_title": "Mesmarophobie by L'MESMAR",
+      "url": "https://genius.com/Lmesmar-mesmarophobie-lyrics",
+      "release_date": "October 16, 2016",
+      "primary_artist_id": 970361,
+      "primary_artist_name": "L’MESMAR",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2988156,
+      "title": "MESKOUN",
+      "full_title": "MESKOUN by L'MESMAR",
+      "url": "https://genius.com/Lmesmar-meskoun-lyrics",
+      "release_date": "March 12, 2016",
+      "primary_artist_id": 970361,
+      "primary_artist_name": "L’MESMAR",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2988095,
+      "title": "CODE PUK",
+      "full_title": "CODE PUK by L'MESMAR",
+      "url": "https://genius.com/Lmesmar-code-puk-lyrics",
+      "release_date": "December 26, 2015",
+      "primary_artist_id": 970361,
+      "primary_artist_name": "L’MESMAR",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2811265,
+      "title": "A.F.I.O.N",
+      "full_title": "A.F.I.O.N by L'MESMAR",
+      "url": "https://genius.com/Lmesmar-afion-lyrics",
+      "release_date": "November 1, 2015",
+      "primary_artist_id": 970361,
+      "primary_artist_name": "L’MESMAR",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

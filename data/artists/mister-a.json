@@ -1,0 +1,70 @@
+{
+  "name": "Mister A",
+  "slug": "mister-a",
+  "artist_id": 74579,
+  "artist_url": "https://genius.com/artists/Mister-a",
+  "song_count": 5,
+  "discovered_at": "2026-06-06T01:36:26.332094+00:00",
+  "songs": [
+    {
+      "song_id": 5816706,
+      "title": "Way Up",
+      "full_title": "Way Up by Noza Jr. (Ft. Mister A)",
+      "url": "https://genius.com/Noza-jr-way-up-lyrics",
+      "release_date": "August 1, 2020",
+      "primary_artist_id": 2339667,
+      "primary_artist_name": "Noza Jr.",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 229879,
+      "title": "S.R.F",
+      "full_title": "S.R.F by Mister A",
+      "url": "https://genius.com/Mister-a-srf-lyrics",
+      "release_date": "September 25, 2013",
+      "primary_artist_id": 74579,
+      "primary_artist_name": "Mister A",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3375013,
+      "title": "Ba9i 3a9el",
+      "full_title": "Ba9i 3a9el by Nessyou (Ft. Mister A)",
+      "url": "https://genius.com/Nessyou-ba9i-3a9el-lyrics",
+      "release_date": "January 11, 2013",
+      "primary_artist_id": 159762,
+      "primary_artist_name": "Nessyou",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3345269,
+      "title": "Wa Drari",
+      "full_title": "Wa Drari by Shayfeen (Ft. Mister A, Nessyou & Sad Jim)",
+      "url": "https://genius.com/Shayfeen-wa-drari-lyrics",
+      "release_date": "August 31, 2012",
+      "primary_artist_id": 84040,
+      "primary_artist_name": "Shayfeen",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 8429854,
+      "title": "BALLER",
+      "full_title": "BALLER by Pop Xir",
+      "url": "https://genius.com/Pop-xir-baller-lyrics",
+      "release_date": null,
+      "primary_artist_id": 2462300,
+      "primary_artist_name": "Pop Xir",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "name": "Pappy Mouchkil",
+  "slug": "pappy-mouchkil",
+  "artist_id": 1152388,
+  "artist_url": "https://genius.com/artists/Pappy-mouchkil",
+  "song_count": 7,
+  "discovered_at": "2026-06-06T01:41:12.979824+00:00",
+  "songs": [
+    {
+      "song_id": 8560604,
+      "title": "Wlad L’hazeb",
+      "full_title": "Wlad L'hazeb by Don Bigg (Ft. Pappy Mouchkil)",
+      "url": "https://genius.com/Don-bigg-wlad-lhazeb-lyrics",
+      "release_date": "November 17, 2022",
+      "primary_artist_id": 20768,
+      "primary_artist_name": "Don Bigg",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 8480521,
+      "title": "Lawal (3reft Trap)",
+      "full_title": "Lawal (3reft Trap) by Don Bigg",
+      "url": "https://genius.com/Don-bigg-lawal-3reft-trap-lyrics",
+      "release_date": "October 21, 2022",
+      "primary_artist_id": 20768,
+      "primary_artist_name": "Don Bigg",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 715319,
+      "title": "LMIZANE",
+      "full_title": "LMIZANE by Don Bigg (Ft. Marwan (MA), Pappy Mouchkil & Small X)",
+      "url": "https://genius.com/Don-bigg-lmizane-lyrics",
+      "release_date": "February 28, 2015",
+      "primary_artist_id": 20768,
+      "primary_artist_name": "Don Bigg",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3114663,
+      "title": "Malheureusement Fennan",
+      "full_title": "Malheureusement Fennan by Mustapha Slameur (Ft. Pappy Mouchkil)",
+      "url": "https://genius.com/Mustapha-slameur-malheureusement-fennan-lyrics",
+      "release_date": "February 15, 2013",
+      "primary_artist_id": 160745,
+      "primary_artist_name": "Mustapha Slameur",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3130289,
+      "title": "Kh’chi F Wednik",
+      "full_title": "Kh'chi F Wednik by Shayfeen (Ft. Komy & Pappy Mouchkil)",
+      "url": "https://genius.com/Shayfeen-khchi-f-wednik-lyrics",
+      "release_date": "August 31, 2012",
+      "primary_artist_id": 84040,
+      "primary_artist_name": "Shayfeen",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4718251,
+      "title": "Mat3anedch",
+      "full_title": "Mat3anedch by Pappy Mouchkil (Ft. Don Bigg)",
+      "url": "https://genius.com/Pappy-mouchkil-mat3anedch-lyrics",
+      "release_date": "August 15, 2009",
+      "primary_artist_id": 1152388,
+      "primary_artist_name": "Pappy Mouchkil",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4712341,
+      "title": "Raje3 Bach Yban",
+      "full_title": "Raje3 Bach Yban by Pappy Mouchkil",
+      "url": "https://genius.com/Pappy-mouchkil-raje3-bach-yban-lyrics",
+      "release_date": "January 1, 2009",
+      "primary_artist_id": 1152388,
+      "primary_artist_name": "Pappy Mouchkil",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Oupsi lava",
+  "slug": "oupsi-lava",
+  "artist_id": 2108883,
+  "artist_url": "https://genius.com/artists/Oupsi-lava",
+  "song_count": 2,
+  "discovered_at": "2026-06-06T01:41:04.011268+00:00",
+  "songs": [
+    {
+      "song_id": 6952522,
+      "title": "Gharad",
+      "full_title": "Gharad by Oupsi Lava",
+      "url": "https://genius.com/Oupsi-lava-gharad-lyrics",
+      "release_date": "April 9, 2021",
+      "primary_artist_id": 2108883,
+      "primary_artist_name": "Oupsi Lava",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5257676,
+      "title": "Makarib",
+      "full_title": "Makarib by Oupsi Lava",
+      "url": "https://genius.com/Oupsi-lava-makarib-lyrics",
+      "release_date": "July 6, 2018",
+      "primary_artist_id": 2108883,
+      "primary_artist_name": "Oupsi Lava",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "name": "Alae Ghm",
+  "slug": "alae-ghm",
+  "artist_id": 394792,
+  "artist_url": "https://genius.com/artists/Alae-ghm",
+  "song_count": 10,
+  "discovered_at": "2026-06-06T01:01:29.081267+00:00",
+  "songs": [
+    {
+      "song_id": 3093997,
+      "title": "PIESA",
+      "full_title": "PIESA by Alae Ghm",
+      "url": "https://genius.com/Alae-ghm-piesa-lyrics",
+      "release_date": "May 19, 2017",
+      "primary_artist_id": 394792,
+      "primary_artist_name": "Alae Ghm",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2972336,
+      "title": "Daba 3ad Ghanbdaw",
+      "full_title": "Daba 3ad Ghanbdaw by Alae Ghm",
+      "url": "https://genius.com/Alae-ghm-daba-3ad-ghanbdaw-lyrics",
+      "release_date": "January 13, 2017",
+      "primary_artist_id": 394792,
+      "primary_artist_name": "Alae Ghm",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 1779115,
+      "title": "IF you want",
+      "full_title": "IF you want by Alae Ghm",
+      "url": "https://genius.com/Alae-ghm-if-you-want-lyrics",
+      "release_date": null,
+      "primary_artist_id": 394792,
+      "primary_artist_name": "Alae Ghm",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 1779122,
+      "title": "Yemma",
+      "full_title": "Yemma by Alae Ghm",
+      "url": "https://genius.com/Alae-ghm-yemma-lyrics",
+      "release_date": null,
+      "primary_artist_id": 394792,
+      "primary_artist_name": "Alae Ghm",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2029214,
+      "title": "BSSALA",
+      "full_title": "BSSALA by Alae Ghm",
+      "url": "https://genius.com/Alae-ghm-bssala-lyrics",
+      "release_date": null,
+      "primary_artist_id": 394792,
+      "primary_artist_name": "Alae Ghm",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2029236,
+      "title": "BNAT D 2015",
+      "full_title": "BNAT D 2015 by Alae Ghm",
+      "url": "https://genius.com/Alae-ghm-bnat-d-2015-lyrics",
+      "release_date": null,
+      "primary_artist_id": 394792,
+      "primary_artist_name": "Alae Ghm",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2688307,
+      "title": "C’est Ma Vie",
+      "full_title": "C'est Ma Vie by Alae Ghm (Ft. Lil Brak)",
+      "url": "https://genius.com/Alae-ghm-cest-ma-vie-lyrics",
+      "release_date": null,
+      "primary_artist_id": 394792,
+      "primary_artist_name": "Alae Ghm",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 1779106,
+      "title": "Pas de confiance",
+      "full_title": "Pas de confiance by Alae Ghm",
+      "url": "https://genius.com/Alae-ghm-pas-de-confiance-lyrics",
+      "release_date": null,
+      "primary_artist_id": 394792,
+      "primary_artist_name": "Alae Ghm",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3701154,
+      "title": "INSTAGRAM",
+      "full_title": "INSTAGRAM by Alae Ghm",
+      "url": "https://genius.com/Alae-ghm-instagram-lyrics",
+      "release_date": null,
+      "primary_artist_id": 394792,
+      "primary_artist_name": "Alae Ghm",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 1779112,
+      "title": "3lach Tbghi",
+      "full_title": "3lach Tbghi by Alae Ghm",
+      "url": "https://genius.com/Alae-ghm-3lach-tbghi-lyrics",
+      "release_date": null,
+      "primary_artist_id": 394792,
+      "primary_artist_name": "Alae Ghm",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

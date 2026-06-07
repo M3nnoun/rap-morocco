@@ -1,0 +1,94 @@
+{
+  "name": "Under-Man",
+  "slug": "under-man",
+  "artist_id": 663556,
+  "artist_url": "https://genius.com/artists/Under-man",
+  "song_count": 7,
+  "discovered_at": "2026-06-06T01:52:49.786587+00:00",
+  "songs": [
+    {
+      "song_id": 3590635,
+      "title": "Freestyle (Allo Lacage #3)",
+      "full_title": "Freestyle (Allo Lacage #3) by Under-Man",
+      "url": "https://genius.com/Under-man-freestyle-allo-lacage-3-lyrics",
+      "release_date": "January 21, 2017",
+      "primary_artist_id": 663556,
+      "primary_artist_name": "Under-Man",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2949560,
+      "title": "CFK",
+      "full_title": "CFK by Under-Man (Ft. Ghait - غيث)",
+      "url": "https://genius.com/Under-man-cfk-lyrics",
+      "release_date": "December 31, 2016",
+      "primary_artist_id": 663556,
+      "primary_artist_name": "Under-Man",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3173921,
+      "title": "Queen",
+      "full_title": "Queen by Under-Man",
+      "url": "https://genius.com/Under-man-queen-lyrics",
+      "release_date": "November 24, 2016",
+      "primary_artist_id": 663556,
+      "primary_artist_name": "Under-Man",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2831954,
+      "title": "Gangsta (2.0)",
+      "full_title": "Gangsta (2.0) by Under-Man",
+      "url": "https://genius.com/Under-man-gangsta-20-lyrics",
+      "release_date": "August 3, 2016",
+      "primary_artist_id": 663556,
+      "primary_artist_name": "Under-Man",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4707690,
+      "title": "Justin Bieber",
+      "full_title": "Justin Bieber by Under-Man",
+      "url": "https://genius.com/Under-man-justin-bieber-lyrics",
+      "release_date": "November 25, 2015",
+      "primary_artist_id": 663556,
+      "primary_artist_name": "Under-Man",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4709498,
+      "title": "Gangsta",
+      "full_title": "Gangsta by Under-Man",
+      "url": "https://genius.com/Under-man-gangsta-lyrics",
+      "release_date": "2015",
+      "primary_artist_id": 663556,
+      "primary_artist_name": "Under-Man",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4673019,
+      "title": "Ghir Esakhte",
+      "full_title": "Ghir Esakhte by Under-Man (Ft. MAGMA (MAR))",
+      "url": "https://genius.com/Under-man-ghir-esakhte-lyrics",
+      "release_date": "2005",
+      "primary_artist_id": 663556,
+      "primary_artist_name": "Under-Man",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

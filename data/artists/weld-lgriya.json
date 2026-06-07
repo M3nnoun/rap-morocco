@@ -1,0 +1,130 @@
+{
+  "name": "Weld lgriya",
+  "slug": "weld-lgriya",
+  "artist_id": 1238380,
+  "artist_url": "https://genius.com/artists/Weld-lgriya",
+  "song_count": 10,
+  "discovered_at": "2026-06-06T01:55:38.502923+00:00",
+  "songs": [
+    {
+      "song_id": 7303071,
+      "title": "King Lwass3",
+      "full_title": "King Lwass3 by Weld Lgriya",
+      "url": "https://genius.com/Weld-lgriya-king-lwass3-lyrics",
+      "release_date": "October 18, 2021",
+      "primary_artist_id": 1238380,
+      "primary_artist_name": "Weld Lgriya",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 7303069,
+      "title": "Paracétamol",
+      "full_title": "Paracétamol by Weld Lgriya",
+      "url": "https://genius.com/Weld-lgriya-paracetamol-lyrics",
+      "release_date": "October 17, 2021",
+      "primary_artist_id": 1238380,
+      "primary_artist_name": "Weld Lgriya",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 7303051,
+      "title": "GuadaYouppi",
+      "full_title": "GuadaYouppi by Weld Lgriya",
+      "url": "https://genius.com/Weld-lgriya-guadayouppi-lyrics",
+      "release_date": "October 15, 2021",
+      "primary_artist_id": 1238380,
+      "primary_artist_name": "Weld Lgriya",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5762835,
+      "title": "Mega Hattrik",
+      "full_title": "Mega Hattrik by Weld Lgriya",
+      "url": "https://genius.com/Weld-lgriya-mega-hattrik-lyrics",
+      "release_date": "July 11, 2020",
+      "primary_artist_id": 1238380,
+      "primary_artist_name": "Weld Lgriya",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5663462,
+      "title": "9hrona",
+      "full_title": "9hrona by Youss45 (Ft. Weld Lgriya & Zanzan)",
+      "url": "https://genius.com/Youss45-9hrona-lyrics",
+      "release_date": "April 2, 2020",
+      "primary_artist_id": 323269,
+      "primary_artist_name": "Youss45",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5071083,
+      "title": "Mowatin Maladi v6",
+      "full_title": "Mowatin Maladi v6 by Weld Lgriya",
+      "url": "https://genius.com/Weld-lgriya-mowatin-maladi-v6-lyrics",
+      "release_date": "November 29, 2019",
+      "primary_artist_id": 1238380,
+      "primary_artist_name": "Weld Lgriya",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4999326,
+      "title": "3acha Cha3b - عاش الشعب",
+      "full_title": "3acha Cha3b - عاش الشعب by Weld Lgriya (Ft. Gnawi & LZ3ER)",
+      "url": "https://genius.com/Weld-lgriya-3acha-cha3b-lyrics",
+      "release_date": "October 29, 2019",
+      "primary_artist_id": 1238380,
+      "primary_artist_name": "Weld Lgriya",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4740628,
+      "title": "Allo L’Faylasof",
+      "full_title": "Allo L'Faylasof by Weld Lgriya",
+      "url": "https://genius.com/Weld-lgriya-allo-lfaylasof-lyrics",
+      "release_date": "July 26, 2019",
+      "primary_artist_id": 1238380,
+      "primary_artist_name": "Weld Lgriya",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5070999,
+      "title": "Mowatin Maladi v5",
+      "full_title": "Mowatin Maladi v5 by Weld Lgriya",
+      "url": "https://genius.com/Weld-lgriya-mowatin-maladi-v5-lyrics",
+      "release_date": "March 29, 2019",
+      "primary_artist_id": 1238380,
+      "primary_artist_name": "Weld Lgriya",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4462714,
+      "title": "Khemsa 5 Drahem",
+      "full_title": "Khemsa 5 Drahem by Weld Lgriya (Ft. LZ3ER)",
+      "url": "https://genius.com/Weld-lgriya-khemsa-5-drahem-lyrics",
+      "release_date": "February 22, 2019",
+      "primary_artist_id": 1238380,
+      "primary_artist_name": "Weld Lgriya",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

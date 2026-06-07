@@ -1,0 +1,58 @@
+{
+  "name": "Islamic Gun",
+  "slug": "islamic-gun",
+  "artist_id": 87499,
+  "artist_url": "https://genius.com/artists/Islamic-gun",
+  "song_count": 4,
+  "discovered_at": "2026-06-06T01:25:11.058730+00:00",
+  "songs": [
+    {
+      "song_id": 2961826,
+      "title": "Jib L3ez Wella k7ez",
+      "full_title": "Jib L3ez Wella k7ez by Kachela",
+      "url": "https://genius.com/Kachela-jib-l3ez-wella-k7ez-lyrics",
+      "release_date": "2006",
+      "primary_artist_id": 1062002,
+      "primary_artist_name": "Kachela",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4041283,
+      "title": "M3a ba3tom Yetfahmou",
+      "full_title": "M3a ba3tom Yetfahmou by Kachela (Ft. Islamic Gun, Mojahid & Muslim - مسلم)",
+      "url": "https://genius.com/Kachela-m3a-ba3tom-yetfahmou-lyrics",
+      "release_date": "2006",
+      "primary_artist_id": 1062002,
+      "primary_artist_name": "Kachela",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 254815,
+      "title": "Edounia 7ekmet - الدنيا حكمت",
+      "full_title": "Edounia 7ekmet - الدنيا حكمت by Muslim - مسلم (Ft. Islamic Gun)",
+      "url": "https://genius.com/Muslim-edounia-7ekmet-lyrics",
+      "release_date": "2005",
+      "primary_artist_id": 20732,
+      "primary_artist_name": "Muslim - مسلم",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3119525,
+      "title": "Jebha",
+      "full_title": "Jebha by Zanka Flow (Ft. Islamic Gun)",
+      "url": "https://genius.com/Zanka-flow-jebha-lyrics",
+      "release_date": "2003",
+      "primary_artist_id": 1060948,
+      "primary_artist_name": "Zanka Flow",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

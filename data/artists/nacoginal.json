@@ -1,0 +1,34 @@
+{
+  "name": "Nacoginal",
+  "slug": "nacoginal",
+  "artist_id": 2606772,
+  "artist_url": "https://genius.com/artists/Nacoginal",
+  "song_count": 2,
+  "discovered_at": "2026-06-06T01:38:17.309127+00:00",
+  "songs": [
+    {
+      "song_id": 8396124,
+      "title": "REMONTADA",
+      "full_title": "REMONTADA by Nacoginal",
+      "url": "https://genius.com/Nacoginal-remontada-lyrics",
+      "release_date": "March 30, 2022",
+      "primary_artist_id": 2606772,
+      "primary_artist_name": "Nacoginal",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6491629,
+      "title": "Sultan",
+      "full_title": "Sultan by Nacoginal",
+      "url": "https://genius.com/Nacoginal-sultan-lyrics",
+      "release_date": "February 20, 2021",
+      "primary_artist_id": 2606772,
+      "primary_artist_name": "Nacoginal",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

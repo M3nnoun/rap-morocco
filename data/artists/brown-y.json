@@ -1,0 +1,58 @@
+{
+  "name": "Brown-Y",
+  "slug": "brown-y",
+  "artist_id": 1969972,
+  "artist_url": "https://genius.com/artists/Brown-y",
+  "song_count": 4,
+  "discovered_at": "2026-06-06T01:05:38.847907+00:00",
+  "songs": [
+    {
+      "song_id": 6614409,
+      "title": "Billie Jean",
+      "full_title": "Billie Jean by Brown-Y",
+      "url": "https://genius.com/Brown-y-billie-jean-lyrics",
+      "release_date": "March 19, 2021",
+      "primary_artist_id": 1969972,
+      "primary_artist_name": "Brown-Y",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6240675,
+      "title": "3erfti Chno !!!",
+      "full_title": "3erfti Chno !!! by Brown-Y",
+      "url": "https://genius.com/Brown-y-3erfti-chno-lyrics",
+      "release_date": "December 1, 2020",
+      "primary_artist_id": 1969972,
+      "primary_artist_name": "Brown-Y",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6472533,
+      "title": "Oulfa",
+      "full_title": "Oulfa by Brown-Y",
+      "url": "https://genius.com/Brown-y-oulfa-lyrics",
+      "release_date": "November 9, 2020",
+      "primary_artist_id": 1969972,
+      "primary_artist_name": "Brown-Y",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4921640,
+      "title": "Just wait",
+      "full_title": "Just wait by Lil Makaveli (Ft. Brown-Y)",
+      "url": "https://genius.com/Lil-makaveli-just-wait-lyrics",
+      "release_date": "October 4, 2019",
+      "primary_artist_id": 1970706,
+      "primary_artist_name": "Lil Makaveli",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

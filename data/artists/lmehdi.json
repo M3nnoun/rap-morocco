@@ -1,0 +1,82 @@
+{
+  "name": "Lmehdi",
+  "slug": "lmehdi",
+  "artist_id": 3361411,
+  "artist_url": "https://genius.com/artists/Lmehdi",
+  "song_count": 6,
+  "discovered_at": "2026-06-06T01:31:54.739920+00:00",
+  "songs": [
+    {
+      "song_id": 9933160,
+      "title": "3ALAM",
+      "full_title": "3ALAM by Lmehdi",
+      "url": "https://genius.com/Lmehdi-3alam-lyrics",
+      "release_date": "January 11, 2024",
+      "primary_artist_id": 3361411,
+      "primary_artist_name": "Lmehdi",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 9858692,
+      "title": "Nmari",
+      "full_title": "Nmari by Lmehdi (Ft. Abduh)",
+      "url": "https://genius.com/Lmehdi-nmari-lyrics",
+      "release_date": "December 20, 2023",
+      "primary_artist_id": 3361411,
+      "primary_artist_name": "Lmehdi",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 9390734,
+      "title": "SEM",
+      "full_title": "SEM by Lmehdi",
+      "url": "https://genius.com/Lmehdi-sem-lyrics",
+      "release_date": "August 4, 2023",
+      "primary_artist_id": 3361411,
+      "primary_artist_name": "Lmehdi",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 8924074,
+      "title": "HONOR",
+      "full_title": "HONOR by Lmehdi",
+      "url": "https://genius.com/Lmehdi-honor-lyrics",
+      "release_date": "March 15, 2023",
+      "primary_artist_id": 3361411,
+      "primary_artist_name": "Lmehdi",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 8690859,
+      "title": "BASSIR",
+      "full_title": "BASSIR by Lmehdi",
+      "url": "https://genius.com/Lmehdi-bassir-lyrics",
+      "release_date": "December 29, 2022",
+      "primary_artist_id": 3361411,
+      "primary_artist_name": "Lmehdi",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 8588259,
+      "title": "HNA",
+      "full_title": "HNA by Lmehdi",
+      "url": "https://genius.com/Lmehdi-hna-lyrics",
+      "release_date": "August 26, 2022",
+      "primary_artist_id": 3361411,
+      "primary_artist_name": "Lmehdi",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

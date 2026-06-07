@@ -1,0 +1,130 @@
+{
+  "name": "H-Name",
+  "slug": "h-name",
+  "artist_id": 1379037,
+  "artist_url": "https://genius.com/artists/H-name",
+  "song_count": 10,
+  "discovered_at": "2026-06-06T01:14:04.269401+00:00",
+  "songs": [
+    {
+      "song_id": 6670133,
+      "title": "EGO",
+      "full_title": "EGO by H-Name",
+      "url": "https://genius.com/H-name-ego-lyrics",
+      "release_date": "March 26, 2021",
+      "primary_artist_id": 1379037,
+      "primary_artist_name": "H-Name",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5292097,
+      "title": "Wewe | ويوي",
+      "full_title": "Wewe | ويوي by H-Name",
+      "url": "https://genius.com/H-name-wewe-lyrics",
+      "release_date": "February 21, 2020",
+      "primary_artist_id": 1379037,
+      "primary_artist_name": "H-Name",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5292122,
+      "title": "Mayhemek",
+      "full_title": "Mayhemek by H-Name",
+      "url": "https://genius.com/H-name-mayhemek-lyrics",
+      "release_date": "December 4, 2019",
+      "primary_artist_id": 1379037,
+      "primary_artist_name": "H-Name",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5292156,
+      "title": "Ibada (Remix Homicide)",
+      "full_title": "Ibada (Remix Homicide) by H-Name",
+      "url": "https://genius.com/H-name-ibada-remix-homicide-lyrics",
+      "release_date": "October 12, 2019",
+      "primary_artist_id": 1379037,
+      "primary_artist_name": "H-Name",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4245893,
+      "title": "Mati9tch",
+      "full_title": "Mati9tch by H-Name",
+      "url": "https://genius.com/H-name-mati9tch-lyrics",
+      "release_date": "January 19, 2019",
+      "primary_artist_id": 1379037,
+      "primary_artist_name": "H-Name",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3529045,
+      "title": "L’overdose",
+      "full_title": "L'overdose by H-Name",
+      "url": "https://genius.com/H-name-loverdose-lyrics",
+      "release_date": "February 16, 2018",
+      "primary_artist_id": 1379037,
+      "primary_artist_name": "H-Name",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3508745,
+      "title": "H is Back",
+      "full_title": "H is Back by H-Name",
+      "url": "https://genius.com/H-name-h-is-back-lyrics",
+      "release_date": "February 8, 2018",
+      "primary_artist_id": 1379037,
+      "primary_artist_name": "H-Name",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3980760,
+      "title": "Ma Nsina",
+      "full_title": "Ma Nsina by Casa System",
+      "url": "https://genius.com/Casa-system-ma-nsina-lyrics",
+      "release_date": "May 25, 2008",
+      "primary_artist_id": 1588024,
+      "primary_artist_name": "Casa System",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3980537,
+      "title": "Casa System",
+      "full_title": "Casa System by Casa System",
+      "url": "https://genius.com/Casa-system-casa-system-lyrics",
+      "release_date": "January 21, 2008",
+      "primary_artist_id": 1588024,
+      "primary_artist_name": "Casa System",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3980562,
+      "title": "El Salsa De Casablanca",
+      "full_title": "El Salsa De Casablanca by H-Name (Ft. Safae)",
+      "url": "https://genius.com/H-name-el-salsa-de-casablanca-lyrics",
+      "release_date": "2008",
+      "primary_artist_id": 1379037,
+      "primary_artist_name": "H-Name",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

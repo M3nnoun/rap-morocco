@@ -1,0 +1,94 @@
+{
+  "name": "Si Simo",
+  "slug": "si-simo",
+  "artist_id": 1226049,
+  "artist_url": "https://genius.com/artists/Si-simo",
+  "song_count": 7,
+  "discovered_at": "2026-06-06T01:47:27.500499+00:00",
+  "songs": [
+    {
+      "song_id": 4032628,
+      "title": "Kilimini",
+      "full_title": "Kilimini by Si Simo",
+      "url": "https://genius.com/Si-simo-kilimini-lyrics",
+      "release_date": "May 6, 2012",
+      "primary_artist_id": 1226049,
+      "primary_artist_name": "Si Simo",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4000960,
+      "title": "Radar",
+      "full_title": "Radar by Fez City Clan",
+      "url": "https://genius.com/Fez-city-clan-radar-lyrics",
+      "release_date": "2009",
+      "primary_artist_id": 1168379,
+      "primary_artist_name": "Fez City Clan",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3143109,
+      "title": "D.L",
+      "full_title": "D.L by Fez City Clan (Ft. Allinda)",
+      "url": "https://genius.com/Fez-city-clan-dl-lyrics",
+      "release_date": "July 24, 2008",
+      "primary_artist_id": 1168379,
+      "primary_artist_name": "Fez City Clan",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3143049,
+      "title": "Shouf W Skout",
+      "full_title": "Shouf W Skout by Fez City Clan",
+      "url": "https://genius.com/Fez-city-clan-shouf-w-skout-lyrics",
+      "release_date": "March 14, 2008",
+      "primary_artist_id": 1168379,
+      "primary_artist_name": "Fez City Clan",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4001053,
+      "title": "Ila chefti 3ref beli",
+      "full_title": "Ila chefti 3ref beli by Fez City Clan",
+      "url": "https://genius.com/Fez-city-clan-ila-chefti-3ref-beli-lyrics",
+      "release_date": "2007",
+      "primary_artist_id": 1168379,
+      "primary_artist_name": "Fez City Clan",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3143001,
+      "title": "Fes Bladi",
+      "full_title": "Fes Bladi by Fez City Clan",
+      "url": "https://genius.com/Fez-city-clan-fes-bladi-lyrics",
+      "release_date": "April 25, 2006",
+      "primary_artist_id": 1168379,
+      "primary_artist_name": "Fez City Clan",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6663976,
+      "title": "Taline",
+      "full_title": "Taline by Si Simo",
+      "url": "https://genius.com/Si-simo-taline-lyrics",
+      "release_date": null,
+      "primary_artist_id": 1226049,
+      "primary_artist_name": "Si Simo",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

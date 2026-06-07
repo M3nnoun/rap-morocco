@@ -1,0 +1,70 @@
+{
+  "name": "Abde music",
+  "slug": "abde-music",
+  "artist_id": 2755474,
+  "artist_url": "https://genius.com/artists/Abde-music",
+  "song_count": 5,
+  "discovered_at": "2026-06-06T01:00:43.804283+00:00",
+  "songs": [
+    {
+      "song_id": 6864780,
+      "title": "DIDI",
+      "full_title": "DIDI by Abde Music",
+      "url": "https://genius.com/Abde-music-didi-lyrics",
+      "release_date": "July 3, 2021",
+      "primary_artist_id": 2755474,
+      "primary_artist_name": "Abde Music",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6973187,
+      "title": "NOBODY KNOWS HIM ANYMORE",
+      "full_title": "NOBODY KNOWS HIM ANYMORE by Abde Music",
+      "url": "https://genius.com/Abde-music-nobody-knows-him-anymore-lyrics",
+      "release_date": "July 3, 2021",
+      "primary_artist_id": 2755474,
+      "primary_artist_name": "Abde Music",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6973188,
+      "title": "MY FRIEND (THE MIC)",
+      "full_title": "MY FRIEND (THE MIC) by Abde Music",
+      "url": "https://genius.com/Abde-music-my-friend-the-mic-lyrics",
+      "release_date": "July 3, 2021",
+      "primary_artist_id": 2755474,
+      "primary_artist_name": "Abde Music",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6973189,
+      "title": "RAK FAHEM",
+      "full_title": "RAK FAHEM by Abde Music",
+      "url": "https://genius.com/Abde-music-rak-fahem-lyrics",
+      "release_date": "July 3, 2021",
+      "primary_artist_id": 2755474,
+      "primary_artist_name": "Abde Music",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6973191,
+      "title": "ML",
+      "full_title": "ML by Abde Music",
+      "url": "https://genius.com/Abde-music-ml-lyrics",
+      "release_date": "July 3, 2021",
+      "primary_artist_id": 2755474,
+      "primary_artist_name": "Abde Music",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "name": "Soufiane Tarsou",
+  "slug": "soufiane-tarsou",
+  "artist_id": 1227394,
+  "artist_url": "https://genius.com/artists/Soufiane-tarsou",
+  "song_count": 4,
+  "discovered_at": "2026-06-06T01:49:12.974485+00:00",
+  "songs": [
+    {
+      "song_id": 5757955,
+      "title": "Underrated",
+      "full_title": "Underrated by Lkaryanist (Ft. HALOGIC & Soufiane Tarsou)",
+      "url": "https://genius.com/Lkaryanist-underrated-lyrics",
+      "release_date": "May 24, 2020",
+      "primary_artist_id": 651764,
+      "primary_artist_name": "Lkaryanist",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3347472,
+      "title": "MIND",
+      "full_title": "MIND by Soufiane Tarsou",
+      "url": "https://genius.com/Soufiane-tarsou-mind-lyrics",
+      "release_date": "December 2, 2017",
+      "primary_artist_id": 1227394,
+      "primary_artist_name": "Soufiane Tarsou",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3300959,
+      "title": "MINI",
+      "full_title": "MINI by Soufiane Tarsou",
+      "url": "https://genius.com/Soufiane-tarsou-mini-lyrics",
+      "release_date": "October 29, 2017",
+      "primary_artist_id": 1227394,
+      "primary_artist_name": "Soufiane Tarsou",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3252312,
+      "title": "Mama Samira",
+      "full_title": "Mama Samira by Soufiane Tarsou (Ft. Scaw Man)",
+      "url": "https://genius.com/Soufiane-tarsou-mama-samira-lyrics",
+      "release_date": "September 19, 2017",
+      "primary_artist_id": 1227394,
+      "primary_artist_name": "Soufiane Tarsou",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

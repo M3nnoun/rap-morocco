@@ -1,0 +1,82 @@
+{
+  "name": "Lion-Bad",
+  "slug": "lion-bad",
+  "artist_id": 334013,
+  "artist_url": "https://genius.com/artists/Lionbad",
+  "song_count": 6,
+  "discovered_at": "2026-06-06T01:31:01.633870+00:00",
+  "songs": [
+    {
+      "song_id": 4065537,
+      "title": "Journée De Ouf Ou Journée Inoubliable",
+      "full_title": "Journée De Ouf Ou Journée Inoubliable by Lionbad (Ft. Spleux)",
+      "url": "https://genius.com/Lionbad-journee-de-ouf-ou-journee-inoubliable-lyrics",
+      "release_date": "November 2, 2018",
+      "primary_artist_id": 334013,
+      "primary_artist_name": "Lionbad",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2517692,
+      "title": "1.3.1.2.",
+      "full_title": "1.3.1.2. by Lmoutchou (Mobydick) (Ft. Lionbad)",
+      "url": "https://genius.com/Lmoutchou-mobydick-1312-lyrics",
+      "release_date": "June 9, 2016",
+      "primary_artist_id": 160226,
+      "primary_artist_name": "Lmoutchou (Mobydick)",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3402042,
+      "title": "9tel’em All",
+      "full_title": "9tel'em All by Lionbad",
+      "url": "https://genius.com/Lionbad-9telem-all-lyrics",
+      "release_date": "October 15, 2015",
+      "primary_artist_id": 334013,
+      "primary_artist_name": "Lionbad",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3401697,
+      "title": "L’ordonnance",
+      "full_title": "L'ordonnance by Lionbad (Ft. Lmoutchou (Mobydick))",
+      "url": "https://genius.com/Lionbad-lordonnance-lyrics",
+      "release_date": "August 29, 2014",
+      "primary_artist_id": 334013,
+      "primary_artist_name": "Lionbad",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2174269,
+      "title": "Salade du chef",
+      "full_title": "Salade du chef by Lmoutchou (Mobydick) (Ft. Lionbad)",
+      "url": "https://genius.com/Lmoutchou-mobydick-salade-du-chef-lyrics",
+      "release_date": "June 28, 2014",
+      "primary_artist_id": 160226,
+      "primary_artist_name": "Lmoutchou (Mobydick)",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3401828,
+      "title": "More L3assr (Freestyle)",
+      "full_title": "More L3assr (Freestyle) by Lionbad",
+      "url": "https://genius.com/Lionbad-more-l3assr-freestyle-lyrics",
+      "release_date": "December 28, 2013",
+      "primary_artist_id": 334013,
+      "primary_artist_name": "Lionbad",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

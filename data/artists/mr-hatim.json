@@ -1,0 +1,22 @@
+{
+  "name": "Mr Hatim",
+  "slug": "mr-hatim",
+  "artist_id": 1156740,
+  "artist_url": "https://genius.com/artists/Mr-hatim",
+  "song_count": 1,
+  "discovered_at": "2026-06-06T01:37:26.516528+00:00",
+  "songs": [
+    {
+      "song_id": 3122104,
+      "title": "Par Amour",
+      "full_title": "Par Amour by Hel Lmkane (Ft. Mr Hatim)",
+      "url": "https://genius.com/Hel-lmkane-par-amour-lyrics",
+      "release_date": "2009",
+      "primary_artist_id": 1156716,
+      "primary_artist_name": "Hel Lmkane",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

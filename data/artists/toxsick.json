@@ -1,0 +1,82 @@
+{
+  "name": "Toxsick",
+  "slug": "toxsick",
+  "artist_id": 141123,
+  "artist_url": "https://genius.com/artists/Toxsick",
+  "song_count": 6,
+  "discovered_at": "2026-06-06T01:52:18.541580+00:00",
+  "songs": [
+    {
+      "song_id": 9706050,
+      "title": "Non se compara",
+      "full_title": "Non se compara by Toxsick",
+      "url": "https://genius.com/Toxsick-non-se-compara-lyrics",
+      "release_date": "August 20, 2023",
+      "primary_artist_id": 141123,
+      "primary_artist_name": "Toxsick",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 9706035,
+      "title": "Empreinte",
+      "full_title": "Empreinte by Toxsick",
+      "url": "https://genius.com/Toxsick-empreinte-lyrics",
+      "release_date": "March 4, 2023",
+      "primary_artist_id": 141123,
+      "primary_artist_name": "Toxsick",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 9930712,
+      "title": "Ra tra li tra",
+      "full_title": "Ra tra li tra by Toxsick",
+      "url": "https://genius.com/Toxsick-ra-tra-li-tra-lyrics",
+      "release_date": "January 11, 2023",
+      "primary_artist_id": 141123,
+      "primary_artist_name": "Toxsick",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 9706112,
+      "title": "Symbol",
+      "full_title": "Symbol by Toxsick",
+      "url": "https://genius.com/Toxsick-symbol-lyrics",
+      "release_date": "January 1, 2023",
+      "primary_artist_id": 141123,
+      "primary_artist_name": "Toxsick",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 9706005,
+      "title": "10/07",
+      "full_title": "10/07 by Toxsick",
+      "url": "https://genius.com/Toxsick-10-07-lyrics",
+      "release_date": "October 7, 2022",
+      "primary_artist_id": 141123,
+      "primary_artist_name": "Toxsick",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 8879053,
+      "title": "Ala Allah",
+      "full_title": "Ala Allah by Hassa1 (Ft. Toxsick)",
+      "url": "https://genius.com/Hassa1-ala-allah-lyrics",
+      "release_date": "June 16, 2022",
+      "primary_artist_id": 2898598,
+      "primary_artist_name": "Hassa1",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

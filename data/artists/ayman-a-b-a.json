@@ -1,0 +1,46 @@
+{
+  "name": "Ayman A-B-A",
+  "slug": "ayman-a-b-a",
+  "artist_id": 1056572,
+  "artist_url": "https://genius.com/artists/Aymanaba",
+  "song_count": 3,
+  "discovered_at": "2026-06-06T01:03:32.389699+00:00",
+  "songs": [
+    {
+      "song_id": 3043032,
+      "title": "TRIPEGO",
+      "full_title": "TRIPEGO by AYMANABA",
+      "url": "https://genius.com/Aymanaba-tripego-lyrics",
+      "release_date": "April 2, 2017",
+      "primary_artist_id": 1056572,
+      "primary_artist_name": "AYMANABA",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3014359,
+      "title": "FREESTYLE (#FWM)",
+      "full_title": "FREESTYLE (#FWM) by AYMANABA",
+      "url": "https://genius.com/Aymanaba-freestyle-fwm-lyrics",
+      "release_date": "January 21, 2017",
+      "primary_artist_id": 1056572,
+      "primary_artist_name": "AYMANABA",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2951346,
+      "title": "INFINITY",
+      "full_title": "INFINITY by AYMANABA",
+      "url": "https://genius.com/Aymanaba-infinity-lyrics",
+      "release_date": "December 3, 2016",
+      "primary_artist_id": 1056572,
+      "primary_artist_name": "AYMANABA",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "9inety 7even",
+  "slug": "9inety-7even",
+  "artist_id": 2047193,
+  "artist_url": "https://genius.com/artists/9inety-7even",
+  "song_count": 2,
+  "discovered_at": "2026-06-06T01:00:18.728928+00:00",
+  "songs": [
+    {
+      "song_id": 5102983,
+      "title": "Atlasi Mensi",
+      "full_title": "Atlasi Mensi by 9inety 7even",
+      "url": "https://genius.com/9inety-7even-atlasi-mensi-lyrics",
+      "release_date": "May 8, 2019",
+      "primary_artist_id": 2047193,
+      "primary_artist_name": "9inety 7even",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5109616,
+      "title": "Android",
+      "full_title": "Android by 9inety 7even",
+      "url": "https://genius.com/9inety-7even-android-lyrics",
+      "release_date": "March 22, 2018",
+      "primary_artist_id": 2047193,
+      "primary_artist_name": "9inety 7even",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

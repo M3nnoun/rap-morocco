@@ -1,0 +1,34 @@
+{
+  "name": "StovSkii",
+  "slug": "stovskii",
+  "artist_id": 69065,
+  "artist_url": "https://genius.com/artists/Stovskii",
+  "song_count": 2,
+  "discovered_at": "2026-06-06T01:50:00.784477+00:00",
+  "songs": [
+    {
+      "song_id": 3446389,
+      "title": "El jemra",
+      "full_title": "El jemra by StovSkii",
+      "url": "https://genius.com/Stovskii-el-jemra-lyrics",
+      "release_date": "January 23, 2018",
+      "primary_artist_id": 69065,
+      "primary_artist_name": "StovSkii",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 213189,
+      "title": "Armée de mots",
+      "full_title": "Armée de mots by StovSkii",
+      "url": "https://genius.com/Stovskii-armee-de-mots-lyrics",
+      "release_date": null,
+      "primary_artist_id": 69065,
+      "primary_artist_name": "StovSkii",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

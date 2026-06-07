@@ -1,0 +1,58 @@
+{
+  "name": "Yassine Rami",
+  "slug": "yassine-rami",
+  "artist_id": 1576120,
+  "artist_url": "https://genius.com/artists/Yassine-rami",
+  "song_count": 4,
+  "discovered_at": "2026-06-06T01:58:19.956844+00:00",
+  "songs": [
+    {
+      "song_id": 3952668,
+      "title": "Tmenit Ndir Dar",
+      "full_title": "Tmenit Ndir Dar by Yassine Rami",
+      "url": "https://genius.com/Yassine-rami-tmenit-ndir-dar-lyrics",
+      "release_date": "December 9, 2011",
+      "primary_artist_id": 1576120,
+      "primary_artist_name": "Yassine Rami",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3952612,
+      "title": "Al Fiyachiya",
+      "full_title": "Al Fiyachiya by Yassine Rami (Ft. Hamid Bouchnak)",
+      "url": "https://genius.com/Yassine-rami-al-fiyachiya-lyrics",
+      "release_date": "August 16, 2011",
+      "primary_artist_id": 1576120,
+      "primary_artist_name": "Yassine Rami",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3952649,
+      "title": "Hey Lwalid",
+      "full_title": "Hey Lwalid by Yassine Rami (Ft. MC Annou)",
+      "url": "https://genius.com/Yassine-rami-hey-lwalid-lyrics",
+      "release_date": "September 18, 2008",
+      "primary_artist_id": 1576120,
+      "primary_artist_name": "Yassine Rami",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4180434,
+      "title": "Oumma Islamiya",
+      "full_title": "Oumma Islamiya by Yassine Rami (Ft. MBS (Le Micro Brise Le Silence))",
+      "url": "https://genius.com/Yassine-rami-oumma-islamiya-lyrics",
+      "release_date": "2005",
+      "primary_artist_id": 1576120,
+      "primary_artist_name": "Yassine Rami",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

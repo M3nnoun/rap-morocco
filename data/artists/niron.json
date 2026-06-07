@@ -1,0 +1,22 @@
+{
+  "name": "Niron",
+  "slug": "niron",
+  "artist_id": 2762523,
+  "artist_url": "https://genius.com/artists/Niron",
+  "song_count": 1,
+  "discovered_at": "2026-06-06T01:39:35.824250+00:00",
+  "songs": [
+    {
+      "song_id": 6883514,
+      "title": "Makinch M3amn",
+      "full_title": "Makinch M3amn by Niron",
+      "url": "https://genius.com/Niron-makinch-m3amn-lyrics",
+      "release_date": "February 14, 2021",
+      "primary_artist_id": 2762523,
+      "primary_artist_name": "Niron",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

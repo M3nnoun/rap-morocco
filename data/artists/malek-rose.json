@@ -1,0 +1,22 @@
+{
+  "name": "Malek Rose",
+  "slug": "malek-rose",
+  "artist_id": 1172558,
+  "artist_url": "https://genius.com/artists/Malek-rose",
+  "song_count": 1,
+  "discovered_at": "2026-06-06T01:33:54.729269+00:00",
+  "songs": [
+    {
+      "song_id": 3151399,
+      "title": "A Zéro",
+      "full_title": "A Zéro by Anouar Essif",
+      "url": "https://genius.com/Anouar-essif-a-zero-lyrics",
+      "release_date": "May 5, 2014",
+      "primary_artist_id": 1172555,
+      "primary_artist_name": "Anouar Essif",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

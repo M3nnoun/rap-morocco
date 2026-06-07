@@ -1,0 +1,22 @@
+{
+  "name": "Wizzy Voice",
+  "slug": "wizzy-voice",
+  "artist_id": 1560967,
+  "artist_url": "https://genius.com/artists/Wizzy-voice",
+  "song_count": 1,
+  "discovered_at": "2026-06-06T01:55:56.845894+00:00",
+  "songs": [
+    {
+      "song_id": 3916490,
+      "title": "Yeddek Fih",
+      "full_title": "Yeddek Fih by Wizzy Voice",
+      "url": "https://genius.com/Wizzy-voice-yeddek-fih-lyrics",
+      "release_date": "January 11, 2014",
+      "primary_artist_id": 1560967,
+      "primary_artist_name": "Wizzy Voice",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

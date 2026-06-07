@@ -1,0 +1,70 @@
+{
+  "name": "Al Kayssar",
+  "slug": "al-kayssar",
+  "artist_id": 1204593,
+  "artist_url": "https://genius.com/artists/Al-kayssar",
+  "song_count": 5,
+  "discovered_at": "2026-06-06T01:01:48.623901+00:00",
+  "songs": [
+    {
+      "song_id": 4150508,
+      "title": "Los Moros III",
+      "full_title": "Los Moros III by Moro (Ft. Al Kayssar & Centrawi)",
+      "url": "https://genius.com/Moro-los-moros-iii-lyrics",
+      "release_date": "December 8, 2018",
+      "primary_artist_id": 1056519,
+      "primary_artist_name": "Moro",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4019363,
+      "title": "Los Moros II",
+      "full_title": "Los Moros II by Moro (Ft. Al Kayssar)",
+      "url": "https://genius.com/Moro-los-moros-ii-lyrics",
+      "release_date": "March 9, 2018",
+      "primary_artist_id": 1056519,
+      "primary_artist_name": "Moro",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3532714,
+      "title": "CHRISTYLE",
+      "full_title": "CHRISTYLE by Mr.Salah (Ft. Al Kayssar)",
+      "url": "https://genius.com/Mrsalah-christyle-lyrics",
+      "release_date": "January 8, 2018",
+      "primary_artist_id": 165600,
+      "primary_artist_name": "Mr.Salah",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3212364,
+      "title": "Los Moros",
+      "full_title": "Los Moros by Moro (Ft. Al Kayssar)",
+      "url": "https://genius.com/Moro-los-moros-lyrics",
+      "release_date": "August 26, 2017",
+      "primary_artist_id": 1056519,
+      "primary_artist_name": "Moro",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3552698,
+      "title": "Kayne Allah",
+      "full_title": "Kayne Allah by MAGMA (MAR) (Ft. Al Kayssar & Fat Flow)",
+      "url": "https://genius.com/Magma-mar-kayne-allah-lyrics",
+      "release_date": "2009",
+      "primary_artist_id": 1003006,
+      "primary_artist_name": "MAGMA (MAR)",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

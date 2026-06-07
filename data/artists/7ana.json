@@ -1,0 +1,70 @@
+{
+  "name": "7ana",
+  "slug": "7ana",
+  "artist_id": 2585025,
+  "artist_url": "https://genius.com/artists/7ana",
+  "song_count": 5,
+  "discovered_at": "2026-06-06T00:59:38.844547+00:00",
+  "songs": [
+    {
+      "song_id": 8212929,
+      "title": "FLEXXX V3",
+      "full_title": "FLEXXX V3 by WIGGANG (Ft. 7ANA, BISKWIA, HAMRITA, HBIRKOU, MALPHA, M-GhoSt, OMEME, R2R, Ramses (Rapper) & ZIR)",
+      "url": "https://genius.com/Wiggang-flexxx-v3-lyrics",
+      "release_date": "July 2, 2022",
+      "primary_artist_id": 3236628,
+      "primary_artist_name": "WIGGANG",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 8212799,
+      "title": "BLING BLING",
+      "full_title": "BLING BLING by 7ANA",
+      "url": "https://genius.com/7ana-bling-bling-lyrics",
+      "release_date": "March 5, 2022",
+      "primary_artist_id": 2585025,
+      "primary_artist_name": "7ANA",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6437725,
+      "title": "Rabat",
+      "full_title": "Rabat by 7ANA",
+      "url": "https://genius.com/7ana-rabat-lyrics",
+      "release_date": "January 30, 2021",
+      "primary_artist_id": 2585025,
+      "primary_artist_name": "7ANA",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6438121,
+      "title": "Rabat",
+      "full_title": "Rabat by Erebos, Xmood, 7ANA & Clasick Kid",
+      "url": "https://genius.com/Erebos-xmood-7ana-and-clasick-kid-rabat-lyrics",
+      "release_date": "January 30, 2021",
+      "primary_artist_id": 2585192,
+      "primary_artist_name": "Erebos, Xmood, 7ANA & Clasick Kid",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6438185,
+      "title": "Rabat",
+      "full_title": "Rabat by Valen, 7ANA & Ganar",
+      "url": "https://genius.com/Valen-7ana-and-ganar-rabat-lyrics",
+      "release_date": "January 30, 2021",
+      "primary_artist_id": 2585193,
+      "primary_artist_name": "Valen, 7ANA & Ganar",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

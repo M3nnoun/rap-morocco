@@ -1,0 +1,22 @@
+{
+  "name": "Kamal Akm",
+  "slug": "kamal-akm",
+  "artist_id": 1623323,
+  "artist_url": "https://genius.com/artists/Kamal-akm",
+  "song_count": 1,
+  "discovered_at": "2026-06-06T01:27:12.351745+00:00",
+  "songs": [
+    {
+      "song_id": 4057397,
+      "title": "YR2A",
+      "full_title": "YR2A by Youss45 (Ft. Abdo Jouker, Kamal AKM & Rass Lbared)",
+      "url": "https://genius.com/Youss45-yr2a-lyrics",
+      "release_date": "October 30, 2018",
+      "primary_artist_id": 323269,
+      "primary_artist_name": "Youss45",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

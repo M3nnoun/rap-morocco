@@ -1,0 +1,106 @@
+{
+  "name": "Chin8",
+  "slug": "chin8",
+  "artist_id": 1136014,
+  "artist_url": "https://genius.com/artists/Chin8",
+  "song_count": 8,
+  "discovered_at": "2026-06-06T01:06:59.631381+00:00",
+  "songs": [
+    {
+      "song_id": 3141230,
+      "title": "Chinatown 1",
+      "full_title": "Chinatown 1 by CHIN8",
+      "url": "https://genius.com/Chin8-chinatown-1-lyrics",
+      "release_date": "May 17, 2017",
+      "primary_artist_id": 1136014,
+      "primary_artist_name": "CHIN8",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3083577,
+      "title": "Riddle",
+      "full_title": "Riddle by CHIN8",
+      "url": "https://genius.com/Chin8-riddle-lyrics",
+      "release_date": "May 6, 2017",
+      "primary_artist_id": 1136014,
+      "primary_artist_name": "CHIN8",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3144489,
+      "title": "X factorielle",
+      "full_title": "X factorielle by CHIN8",
+      "url": "https://genius.com/Chin8-x-factorielle-lyrics",
+      "release_date": "March 25, 2017",
+      "primary_artist_id": 1136014,
+      "primary_artist_name": "CHIN8",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3141241,
+      "title": "Thesis",
+      "full_title": "Thesis by CHIN8",
+      "url": "https://genius.com/Chin8-thesis-lyrics",
+      "release_date": "November 15, 2016",
+      "primary_artist_id": 1136014,
+      "primary_artist_name": "CHIN8",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3141198,
+      "title": "Kossof & Khossof",
+      "full_title": "Kossof & Khossof by CHIN8 (Ft. NAMYA)",
+      "url": "https://genius.com/Chin8-kossof-and-khossof-lyrics",
+      "release_date": "October 10, 2016",
+      "primary_artist_id": 1136014,
+      "primary_artist_name": "CHIN8",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3141231,
+      "title": "Slogan",
+      "full_title": "Slogan by CHIN8",
+      "url": "https://genius.com/Chin8-slogan-lyrics",
+      "release_date": "May 2, 2016",
+      "primary_artist_id": 1136014,
+      "primary_artist_name": "CHIN8",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3141224,
+      "title": "Harimna",
+      "full_title": "Harimna by CHIN8",
+      "url": "https://genius.com/Chin8-harimna-lyrics",
+      "release_date": "April 17, 2016",
+      "primary_artist_id": 1136014,
+      "primary_artist_name": "CHIN8",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3137122,
+      "title": "Klamikaze",
+      "full_title": "Klamikaze by CHIN8",
+      "url": "https://genius.com/Chin8-klamikaze-lyrics",
+      "release_date": "April 17, 2016",
+      "primary_artist_id": 1136014,
+      "primary_artist_name": "CHIN8",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

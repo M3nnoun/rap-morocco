@@ -1,0 +1,82 @@
+{
+  "name": "Scool boy",
+  "slug": "scool-boy",
+  "artist_id": 3285565,
+  "artist_url": "https://genius.com/artists/Scool-boy",
+  "song_count": 6,
+  "discovered_at": "2026-06-06T01:46:11.334641+00:00",
+  "songs": [
+    {
+      "song_id": 9885829,
+      "title": "Koulchi Bl Hob",
+      "full_title": "Koulchi Bl Hob by SCOOL BOY",
+      "url": "https://genius.com/Scool-boy-koulchi-bl-hob-lyrics",
+      "release_date": "December 29, 2023",
+      "primary_artist_id": 3285565,
+      "primary_artist_name": "SCOOL BOY",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 9477275,
+      "title": "Bénéf",
+      "full_title": "Bénéf by SCOOL BOY (Ft. Hassa1)",
+      "url": "https://genius.com/Scool-boy-benef-lyrics",
+      "release_date": "August 31, 2023",
+      "primary_artist_id": 3285565,
+      "primary_artist_name": "SCOOL BOY",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 9191560,
+      "title": "LILA",
+      "full_title": "LILA by SCOOL BOY",
+      "url": "https://genius.com/Scool-boy-lila-lyrics",
+      "release_date": "May 12, 2023",
+      "primary_artist_id": 3285565,
+      "primary_artist_name": "SCOOL BOY",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 9273790,
+      "title": "ADO",
+      "full_title": "ADO by SCOOL BOY",
+      "url": "https://genius.com/Scool-boy-ado-lyrics",
+      "release_date": "January 10, 2023",
+      "primary_artist_id": 3285565,
+      "primary_artist_name": "SCOOL BOY",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 8358865,
+      "title": "INARA",
+      "full_title": "INARA by SCOOL BOY",
+      "url": "https://genius.com/Scool-boy-inara-lyrics",
+      "release_date": "August 27, 2022",
+      "primary_artist_id": 3285565,
+      "primary_artist_name": "SCOOL BOY",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 9277456,
+      "title": "WA9FINE",
+      "full_title": "WA9FINE by SCOOL BOY",
+      "url": "https://genius.com/Scool-boy-wa9fine-lyrics",
+      "release_date": "July 4, 2022",
+      "primary_artist_id": 3285565,
+      "primary_artist_name": "SCOOL BOY",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

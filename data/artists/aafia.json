@@ -1,0 +1,70 @@
+{
+  "name": "Aafia",
+  "slug": "aafia",
+  "artist_id": 1235527,
+  "artist_url": "https://genius.com/artists/Aafia",
+  "song_count": 5,
+  "discovered_at": "2026-06-06T01:00:32.231457+00:00",
+  "songs": [
+    {
+      "song_id": 10230003,
+      "title": "Dead Rose In The Wild",
+      "full_title": "Dead Rose In The Wild by AAFIA",
+      "url": "https://genius.com/Aafia-dead-rose-in-the-wild-lyrics",
+      "release_date": "May 2, 2021",
+      "primary_artist_id": 1235527,
+      "primary_artist_name": "AAFIA",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5681522,
+      "title": "Privacy",
+      "full_title": "Privacy by AAFIA",
+      "url": "https://genius.com/Aafia-privacy-lyrics",
+      "release_date": "June 18, 2020",
+      "primary_artist_id": 1235527,
+      "primary_artist_name": "AAFIA",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5451546,
+      "title": "PRBLMS",
+      "full_title": "PRBLMS by AAFIA",
+      "url": "https://genius.com/Aafia-prblms-lyrics",
+      "release_date": "April 8, 2020",
+      "primary_artist_id": 1235527,
+      "primary_artist_name": "AAFIA",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5017140,
+      "title": "MVI",
+      "full_title": "MVI by Lil Assaf",
+      "url": "https://genius.com/Lil-assaf-mvi-lyrics",
+      "release_date": "November 11, 2019",
+      "primary_artist_id": 2011341,
+      "primary_artist_name": "Lil Assaf",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3267283,
+      "title": "God Damn",
+      "full_title": "God Damn by AAFIA",
+      "url": "https://genius.com/Aafia-god-damn-lyrics",
+      "release_date": "October 7, 2017",
+      "primary_artist_id": 1235527,
+      "primary_artist_name": "AAFIA",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

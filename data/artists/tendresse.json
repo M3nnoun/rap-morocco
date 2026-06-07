@@ -1,0 +1,82 @@
+{
+  "name": "Tendresse",
+  "slug": "tendresse",
+  "artist_id": 1375924,
+  "artist_url": "https://genius.com/artists/Tendresse",
+  "song_count": 6,
+  "discovered_at": "2026-06-06T01:51:18.812791+00:00",
+  "songs": [
+    {
+      "song_id": 5606276,
+      "title": "B.W.B",
+      "full_title": "B.W.B by Tendresse",
+      "url": "https://genius.com/Tendresse-bwb-lyrics",
+      "release_date": "May 21, 2020",
+      "primary_artist_id": 1375924,
+      "primary_artist_name": "Tendresse",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4609097,
+      "title": "Tendresse - #OkWaitChallenge",
+      "full_title": "Tendresse - #OkWaitChallenge by Tendresse",
+      "url": "https://genius.com/Tendresse-tendresse-okwaitchallenge-lyrics",
+      "release_date": "June 5, 2019",
+      "primary_artist_id": 1375924,
+      "primary_artist_name": "Tendresse",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 9258067,
+      "title": "NTA",
+      "full_title": "NTA by Tendresse",
+      "url": "https://genius.com/Tendresse-nta-lyrics",
+      "release_date": "February 14, 2019",
+      "primary_artist_id": 1375924,
+      "primary_artist_name": "Tendresse",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3899217,
+      "title": "C.O.D.E",
+      "full_title": "C.O.D.E by Tendresse",
+      "url": "https://genius.com/Tendresse-code-lyrics",
+      "release_date": "July 10, 2018",
+      "primary_artist_id": 1375924,
+      "primary_artist_name": "Tendresse",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3654618,
+      "title": "Hadchi",
+      "full_title": "Hadchi by Tendresse",
+      "url": "https://genius.com/Tendresse-hadchi-lyrics",
+      "release_date": "April 16, 2018",
+      "primary_artist_id": 1375924,
+      "primary_artist_name": "Tendresse",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3505120,
+      "title": "Gha Démo",
+      "full_title": "Gha Démo by Tendresse",
+      "url": "https://genius.com/Tendresse-gha-demo-lyrics",
+      "release_date": "February 2, 2018",
+      "primary_artist_id": 1375924,
+      "primary_artist_name": "Tendresse",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

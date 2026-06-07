@@ -1,0 +1,82 @@
+{
+  "name": "Mr Sando",
+  "slug": "mr-sando",
+  "artist_id": 92751,
+  "artist_url": "https://genius.com/artists/Mr-sando",
+  "song_count": 6,
+  "discovered_at": "2026-06-06T01:37:41.873064+00:00",
+  "songs": [
+    {
+      "song_id": 403971,
+      "title": "Kanchouf",
+      "full_title": "Kanchouf by Mr. Sando (Ft. Mc Zizo)",
+      "url": "https://genius.com/Mr-sando-kanchouf-lyrics",
+      "release_date": "April 1, 2014",
+      "primary_artist_id": 92751,
+      "primary_artist_name": "Mr. Sando",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 341304,
+      "title": "Jusqu’au bout",
+      "full_title": "Jusqu'au bout by Mr. Sando (Ft. B2s)",
+      "url": "https://genius.com/Mr-sando-jusquau-bout-lyrics",
+      "release_date": "January 1, 2014",
+      "primary_artist_id": 92751,
+      "primary_artist_name": "Mr. Sando",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 265185,
+      "title": "Khoulassa V1",
+      "full_title": "Khoulassa V1 by Mr. Sando",
+      "url": "https://genius.com/Mr-sando-khoulassa-v1-lyrics",
+      "release_date": "July 27, 2013",
+      "primary_artist_id": 92751,
+      "primary_artist_name": "Mr. Sando",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 265186,
+      "title": "Wesh a rap",
+      "full_title": "Wesh a rap by Mr. Sando",
+      "url": "https://genius.com/Mr-sando-wesh-a-rap-lyrics",
+      "release_date": null,
+      "primary_artist_id": 92751,
+      "primary_artist_name": "Mr. Sando",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 265190,
+      "title": "Everybody Knows",
+      "full_title": "Everybody Knows by Mr. Sando",
+      "url": "https://genius.com/Mr-sando-everybody-knows-lyrics",
+      "release_date": null,
+      "primary_artist_id": 92751,
+      "primary_artist_name": "Mr. Sando",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2035522,
+      "title": "Mssate B3a9lo",
+      "full_title": "Mssate B3a9lo by Mr. Sando",
+      "url": "https://genius.com/Mr-sando-mssate-b3a9lo-lyrics",
+      "release_date": null,
+      "primary_artist_id": 92751,
+      "primary_artist_name": "Mr. Sando",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

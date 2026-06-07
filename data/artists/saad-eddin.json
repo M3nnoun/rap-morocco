@@ -1,0 +1,46 @@
+{
+  "name": "Saad Eddin",
+  "slug": "saad-eddin",
+  "artist_id": 1256876,
+  "artist_url": "https://genius.com/artists/Saad-eddin",
+  "song_count": 3,
+  "discovered_at": "2026-06-06T01:43:48.874911+00:00",
+  "songs": [
+    {
+      "song_id": 4329981,
+      "title": "7AMMAN",
+      "full_title": "7AMMAN by Saad Eddin (Ft. MERY DAHBI)",
+      "url": "https://genius.com/Saad-eddin-7amman-lyrics",
+      "release_date": "February 17, 2019",
+      "primary_artist_id": 1256876,
+      "primary_artist_name": "Saad Eddin",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4032713,
+      "title": "M.K.M.S",
+      "full_title": "M.K.M.S by Saad Eddin",
+      "url": "https://genius.com/Saad-eddin-mkms-lyrics",
+      "release_date": "June 11, 2017",
+      "primary_artist_id": 1256876,
+      "primary_artist_name": "Saad Eddin",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3311889,
+      "title": "Machi Bhalkoum",
+      "full_title": "Machi Bhalkoum by Saad Eddin",
+      "url": "https://genius.com/Saad-eddin-machi-bhalkoum-lyrics",
+      "release_date": "December 12, 2015",
+      "primary_artist_id": 1256876,
+      "primary_artist_name": "Saad Eddin",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

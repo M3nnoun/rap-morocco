@@ -1,0 +1,58 @@
+{
+  "name": "Talal.C",
+  "slug": "talal-c",
+  "artist_id": 24723,
+  "artist_url": "https://genius.com/artists/Talalc",
+  "song_count": 4,
+  "discovered_at": "2026-06-06T01:50:54.336136+00:00",
+  "songs": [
+    {
+      "song_id": 7411195,
+      "title": "LIPPI",
+      "full_title": "LIPPI by Talal.c",
+      "url": "https://genius.com/Talalc-lippi-lyrics",
+      "release_date": "November 17, 2021",
+      "primary_artist_id": 24723,
+      "primary_artist_name": "Talal.c",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 114291,
+      "title": "Wa9i3i ( o Dial Bessa7)",
+      "full_title": "Wa9i3i ( o Dial Bessa7) by Talal.c (Ft. Mistah Vee)",
+      "url": "https://genius.com/Talalc-wa9i3i-o-dial-bessa7-lyrics",
+      "release_date": "February 2, 2013",
+      "primary_artist_id": 24723,
+      "primary_artist_name": "Talal.c",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 87452,
+      "title": "Taekovah",
+      "full_title": "Taekovah by Talal.c",
+      "url": "https://genius.com/Talalc-taekovah-lyrics",
+      "release_date": null,
+      "primary_artist_id": 24723,
+      "primary_artist_name": "Talal.c",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 87872,
+      "title": "EL Muzik",
+      "full_title": "EL Muzik by Talal.c",
+      "url": "https://genius.com/Talalc-el-muzik-lyrics",
+      "release_date": null,
+      "primary_artist_id": 24723,
+      "primary_artist_name": "Talal.c",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

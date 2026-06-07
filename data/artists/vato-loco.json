@@ -1,0 +1,34 @@
+{
+  "name": "Vato Loco",
+  "slug": "vato-loco",
+  "artist_id": 1381102,
+  "artist_url": "https://genius.com/artists/Vato-loco",
+  "song_count": 2,
+  "discovered_at": "2026-06-06T01:53:32.956227+00:00",
+  "songs": [
+    {
+      "song_id": 3544530,
+      "title": "El Patron",
+      "full_title": "El Patron by Vato Loco",
+      "url": "https://genius.com/Vato-loco-el-patron-lyrics",
+      "release_date": "February 21, 2018",
+      "primary_artist_id": 1381102,
+      "primary_artist_name": "Vato Loco",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3511101,
+      "title": "GATES",
+      "full_title": "GATES by Vato Loco",
+      "url": "https://genius.com/Vato-loco-gates-lyrics",
+      "release_date": "February 9, 2018",
+      "primary_artist_id": 1381102,
+      "primary_artist_name": "Vato Loco",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "name": "Dah Doc",
+  "slug": "dah-doc",
+  "artist_id": 36601,
+  "artist_url": "https://genius.com/artists/Dah-doc",
+  "song_count": 4,
+  "discovered_at": "2026-06-06T01:07:56.291173+00:00",
+  "songs": [
+    {
+      "song_id": 274157,
+      "title": "Ould Ibliss",
+      "full_title": "Ould Ibliss by Dah DOC",
+      "url": "https://genius.com/Dah-doc-ould-ibliss-lyrics",
+      "release_date": "November 20, 2013",
+      "primary_artist_id": 36601,
+      "primary_artist_name": "Dah DOC",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 81127,
+      "title": "DITTO",
+      "full_title": "DITTO by Dah DOC (Ft. Chareuf)",
+      "url": "https://genius.com/Dah-doc-ditto-lyrics",
+      "release_date": "October 25, 2012",
+      "primary_artist_id": 36601,
+      "primary_artist_name": "Dah DOC",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 113259,
+      "title": "KIRAK CHUIA I",
+      "full_title": "KIRAK CHUIA I by Dah DOC",
+      "url": "https://genius.com/Dah-doc-kirak-chuia-i-lyrics",
+      "release_date": null,
+      "primary_artist_id": 36601,
+      "primary_artist_name": "Dah DOC",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2308535,
+      "title": "Matsme3lich",
+      "full_title": "Matsme3lich by Dah DOC",
+      "url": "https://genius.com/Dah-doc-matsme3lich-lyrics",
+      "release_date": null,
+      "primary_artist_id": 36601,
+      "primary_artist_name": "Dah DOC",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

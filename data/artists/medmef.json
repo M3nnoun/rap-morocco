@@ -1,0 +1,34 @@
+{
+  "name": "MedMef",
+  "slug": "medmef",
+  "artist_id": 1256763,
+  "artist_url": "https://genius.com/artists/Med-mef",
+  "song_count": 2,
+  "discovered_at": "2026-06-06T01:35:20.860327+00:00",
+  "songs": [
+    {
+      "song_id": 3311641,
+      "title": "Kamasutra",
+      "full_title": "Kamasutra by Med Mef",
+      "url": "https://genius.com/Med-mef-kamasutra-lyrics",
+      "release_date": "November 29, 2015",
+      "primary_artist_id": 1256763,
+      "primary_artist_name": "Med Mef",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3311599,
+      "title": "808",
+      "full_title": "808 by Med Mef (Ft. Hamza L'BS & Rass Lbared)",
+      "url": "https://genius.com/Med-mef-808-lyrics",
+      "release_date": "November 3, 2015",
+      "primary_artist_id": 1256763,
+      "primary_artist_name": "Med Mef",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

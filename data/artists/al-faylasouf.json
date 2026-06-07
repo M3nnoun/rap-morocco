@@ -1,0 +1,22 @@
+{
+  "name": "Al Faylasouf",
+  "slug": "al-faylasouf",
+  "artist_id": 351368,
+  "artist_url": "https://genius.com/artists/Al-faylasouf",
+  "song_count": 1,
+  "discovered_at": "2026-06-06T01:01:42.157921+00:00",
+  "songs": [
+    {
+      "song_id": 823816,
+      "title": "No Limits",
+      "full_title": "No Limits by AL Faylasouf (Ft. Yas Prof)",
+      "url": "https://genius.com/Al-faylasouf-no-limits-lyrics",
+      "release_date": "March 25, 2015",
+      "primary_artist_id": 351368,
+      "primary_artist_name": "AL Faylasouf",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Kooyo",
+  "slug": "kooyo",
+  "artist_id": 1279259,
+  "artist_url": "https://genius.com/artists/Kooyo",
+  "song_count": 3,
+  "discovered_at": "2026-06-06T01:28:21.730688+00:00",
+  "songs": [
+    {
+      "song_id": 6825069,
+      "title": "Kooyo - 16 L’Mic Check",
+      "full_title": "Kooyo - 16 L’Mic Check by Kooyo",
+      "url": "https://genius.com/Kooyo-kooyo-16-lmic-check-lyrics",
+      "release_date": "May 18, 2021",
+      "primary_artist_id": 1279259,
+      "primary_artist_name": "Kooyo",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3952515,
+      "title": "Pappi Kooyo",
+      "full_title": "Pappi Kooyo by Kooyo",
+      "url": "https://genius.com/Kooyo-pappi-kooyo-lyrics",
+      "release_date": "September 11, 2018",
+      "primary_artist_id": 1279259,
+      "primary_artist_name": "Kooyo",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3360076,
+      "title": "Khelini",
+      "full_title": "Khelini by Kooyo",
+      "url": "https://genius.com/Kooyo-khelini-lyrics",
+      "release_date": "February 24, 2017",
+      "primary_artist_id": 1279259,
+      "primary_artist_name": "Kooyo",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

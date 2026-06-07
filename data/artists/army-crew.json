@@ -1,0 +1,22 @@
+{
+  "name": "Army Crew",
+  "slug": "army-crew",
+  "artist_id": 650681,
+  "artist_url": "https://genius.com/artists/Army-crew",
+  "song_count": 1,
+  "discovered_at": "2026-06-06T01:03:09.130317+00:00",
+  "songs": [
+    {
+      "song_id": 2441348,
+      "title": "Dedication",
+      "full_title": "Dedication by ARMY Crew",
+      "url": "https://genius.com/Army-crew-dedication-lyrics",
+      "release_date": null,
+      "primary_artist_id": 650681,
+      "primary_artist_name": "ARMY Crew",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

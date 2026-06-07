@@ -1,0 +1,46 @@
+{
+  "name": "Mister Ach",
+  "slug": "mister-ach",
+  "artist_id": 185229,
+  "artist_url": "https://genius.com/artists/Mister-ach",
+  "song_count": 3,
+  "discovered_at": "2026-06-06T01:36:30.516242+00:00",
+  "songs": [
+    {
+      "song_id": 441422,
+      "title": "Joj 7radef",
+      "full_title": "Joj 7radef by Mr Danger (Ft. Mister Ach)",
+      "url": "https://genius.com/Mr-danger-joj-7radef-lyrics",
+      "release_date": "May 16, 2014",
+      "primary_artist_id": 182675,
+      "primary_artist_name": "Mr Danger",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 10332737,
+      "title": "Derbi 7mar ou khdar",
+      "full_title": "Derbi 7mar ou khdar by Mister Ach",
+      "url": "https://genius.com/Mister-ach-derbi-7mar-ou-khdar-lyrics",
+      "release_date": "March 12, 2013",
+      "primary_artist_id": 185229,
+      "primary_artist_name": "Mister Ach",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 10332705,
+      "title": "Sba7 lkher b lil",
+      "full_title": "Sba7 lkher b lil by Mister Ach",
+      "url": "https://genius.com/Mister-ach-sba7-lkher-b-lil-lyrics",
+      "release_date": "March 7, 2013",
+      "primary_artist_id": 185229,
+      "primary_artist_name": "Mister Ach",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Akoa",
+  "slug": "akoa",
+  "artist_id": 3761396,
+  "artist_url": "https://genius.com/artists/Akoa",
+  "song_count": 3,
+  "discovered_at": "2026-06-06T01:01:24.294224+00:00",
+  "songs": [
+    {
+      "song_id": 13444268,
+      "title": "Madabya",
+      "full_title": "Madabya by Snor (Ft. Akoa)",
+      "url": "https://genius.com/Snor-madabya-lyrics",
+      "release_date": "April 24, 2026",
+      "primary_artist_id": 2023980,
+      "primary_artist_name": "Snor",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 10380434,
+      "title": "Limbo",
+      "full_title": "Limbo by Akoa",
+      "url": "https://genius.com/Akoa-limbo-lyrics",
+      "release_date": "May 10, 2024",
+      "primary_artist_id": 3761396,
+      "primary_artist_name": "Akoa",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 9814685,
+      "title": "Tay9 (Spotify Singles)",
+      "full_title": "Tay9 (Spotify Singles) by Snor & Akoa",
+      "url": "https://genius.com/Snor-and-akoa-tay9-spotify-singles-lyrics",
+      "release_date": "December 7, 2023",
+      "primary_artist_id": 2023980,
+      "primary_artist_name": "Snor",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

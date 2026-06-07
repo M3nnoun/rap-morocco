@@ -1,0 +1,22 @@
+{
+  "name": "HDS Flow",
+  "slug": "hds-flow",
+  "artist_id": 1265983,
+  "artist_url": "https://genius.com/artists/Hds-flow",
+  "song_count": 1,
+  "discovered_at": "2026-06-06T01:15:06.913583+00:00",
+  "songs": [
+    {
+      "song_id": 3332480,
+      "title": "Ghatb9a Mrid",
+      "full_title": "Ghatb9a Mrid by HDS Flow",
+      "url": "https://genius.com/Hds-flow-ghatb9a-mrid-lyrics",
+      "release_date": "September 9, 2016",
+      "primary_artist_id": 1265983,
+      "primary_artist_name": "HDS Flow",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

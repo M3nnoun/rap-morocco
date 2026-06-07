@@ -1,0 +1,22 @@
+{
+  "name": "New Fires",
+  "slug": "new-fires",
+  "artist_id": 1257442,
+  "artist_url": "https://genius.com/artists/New-fires",
+  "song_count": 1,
+  "discovered_at": "2026-06-06T01:39:19.246904+00:00",
+  "songs": [
+    {
+      "song_id": 3313148,
+      "title": "Cannibales",
+      "full_title": "Cannibales by New Fires",
+      "url": "https://genius.com/New-fires-cannibales-lyrics",
+      "release_date": "February 26, 2016",
+      "primary_artist_id": 1257442,
+      "primary_artist_name": "New Fires",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

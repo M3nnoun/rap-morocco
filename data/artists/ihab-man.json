@@ -1,0 +1,22 @@
+{
+  "name": "Ihab Man",
+  "slug": "ihab-man",
+  "artist_id": 2997813,
+  "artist_url": "https://genius.com/artists/Ihab-mahboub",
+  "song_count": 1,
+  "discovered_at": "2026-06-07T00:09:16.077589+00:00",
+  "songs": [
+    {
+      "song_id": 1073502,
+      "title": "Mistaneek - مستنيك",
+      "full_title": "Mistaneek - مستنيك by Natacha Atlas",
+      "url": "https://genius.com/Natacha-atlas-mistaneek-lyrics",
+      "release_date": "March 9, 1999",
+      "primary_artist_id": 360758,
+      "primary_artist_name": "Natacha Atlas",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

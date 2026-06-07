@@ -1,0 +1,22 @@
+{
+  "name": "Mr Hero",
+  "slug": "mr-hero",
+  "artist_id": 1244095,
+  "artist_url": "https://genius.com/artists/Mr-hero",
+  "song_count": 1,
+  "discovered_at": "2026-06-06T01:37:31.105062+00:00",
+  "songs": [
+    {
+      "song_id": 3284102,
+      "title": "A7madi",
+      "full_title": "A7madi by Mr Hero",
+      "url": "https://genius.com/Mr-hero-a7madi-lyrics",
+      "release_date": "October 8, 2017",
+      "primary_artist_id": 1244095,
+      "primary_artist_name": "Mr Hero",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

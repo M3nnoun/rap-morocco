@@ -1,0 +1,46 @@
+{
+  "name": "Sayflhak",
+  "slug": "sayflhak",
+  "artist_id": 1323560,
+  "artist_url": "https://genius.com/artists/Sayflhak",
+  "song_count": 3,
+  "discovered_at": "2026-06-06T01:44:42.547353+00:00",
+  "songs": [
+    {
+      "song_id": 4600487,
+      "title": "Sayflhak - #OkWaitChallenge",
+      "full_title": "Sayflhak - #OkWaitChallenge by Sayflhak",
+      "url": "https://genius.com/Sayflhak-sayflhak-okwaitchallenge-lyrics",
+      "release_date": "May 31, 2019",
+      "primary_artist_id": 1323560,
+      "primary_artist_name": "Sayflhak",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3443858,
+      "title": "7yati 9ayes",
+      "full_title": "7yati 9ayes by Sayflhak",
+      "url": "https://genius.com/Sayflhak-7yati-9ayes-lyrics",
+      "release_date": "January 11, 2013",
+      "primary_artist_id": 1323560,
+      "primary_artist_name": "Sayflhak",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6361564,
+      "title": "Mrat B Mosi9a",
+      "full_title": "Mrat B Mosi9a by Sayflhak (Ft. More Ada)",
+      "url": "https://genius.com/Sayflhak-mrat-b-mosi9a-lyrics",
+      "release_date": null,
+      "primary_artist_id": 1323560,
+      "primary_artist_name": "Sayflhak",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

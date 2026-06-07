@@ -1,0 +1,94 @@
+{
+  "name": "Fayr",
+  "slug": "fayr",
+  "artist_id": 327035,
+  "artist_url": "https://genius.com/artists/Fayr",
+  "song_count": 7,
+  "discovered_at": "2026-06-06T01:11:53.416284+00:00",
+  "songs": [
+    {
+      "song_id": 5338839,
+      "title": "Brrt Brrt",
+      "full_title": "Brrt Brrt by Fayr (DE)",
+      "url": "https://genius.com/Fayr-de-brrt-brrt-lyrics",
+      "release_date": "April 28, 2019",
+      "primary_artist_id": 1830803,
+      "primary_artist_name": "Fayr (DE)",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 699949,
+      "title": "M.I.K.A.N.I.Z.M.A.T.E",
+      "full_title": "M.I.K.A.N.I.Z.M.A.T.E by Fayr (Ft. Blood (MA))",
+      "url": "https://genius.com/Fayr-mikanizmate-lyrics",
+      "release_date": "February 13, 2015",
+      "primary_artist_id": 327035,
+      "primary_artist_name": "Fayr",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2029527,
+      "title": "2Krouchiate (Freestyle)",
+      "full_title": "2Krouchiate (Freestyle) by Fayr",
+      "url": "https://genius.com/Fayr-2krouchiate-freestyle-lyrics",
+      "release_date": "March 11, 2014",
+      "primary_artist_id": 327035,
+      "primary_artist_name": "Fayr",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2029520,
+      "title": "Chimiste",
+      "full_title": "Chimiste by Fayr",
+      "url": "https://genius.com/Fayr-chimiste-lyrics",
+      "release_date": "December 11, 2013",
+      "primary_artist_id": 327035,
+      "primary_artist_name": "Fayr",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4657044,
+      "title": "Achnahoua théme ?",
+      "full_title": "Achnahoua théme ? by Fayr (Ft. Al Nasser)",
+      "url": "https://genius.com/Fayr-achnahoua-theme-lyrics",
+      "release_date": "August 31, 2013",
+      "primary_artist_id": 327035,
+      "primary_artist_name": "Fayr",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4657026,
+      "title": "Baf Kbir",
+      "full_title": "Baf Kbir by Fayr",
+      "url": "https://genius.com/Fayr-baf-kbir-lyrics",
+      "release_date": "May 31, 2013",
+      "primary_artist_id": 327035,
+      "primary_artist_name": "Fayr",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4752006,
+      "title": "80 Barz",
+      "full_title": "80 Barz by Fat Mizzo (Ft. Fayr)",
+      "url": "https://genius.com/Fat-mizzo-80-barz-lyrics",
+      "release_date": null,
+      "primary_artist_id": 132773,
+      "primary_artist_name": "Fat Mizzo",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

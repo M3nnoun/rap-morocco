@@ -1,0 +1,22 @@
+{
+  "name": "Le.s777",
+  "slug": "le-s777",
+  "artist_id": 3244456,
+  "artist_url": "https://genius.com/artists/Les777",
+  "song_count": 1,
+  "discovered_at": "2026-06-06T01:30:07.814987+00:00",
+  "songs": [
+    {
+      "song_id": 10149695,
+      "title": "SN!TCH",
+      "full_title": "SN!TCH by Kira7 (Ft. 3blis, K-LIFA, Le.s777, Minerva (MAR), Produzz & SLM)",
+      "url": "https://genius.com/Kira7-sn-tch-lyrics",
+      "release_date": "March 10, 2024",
+      "primary_artist_id": 2756232,
+      "primary_artist_name": "Kira7",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

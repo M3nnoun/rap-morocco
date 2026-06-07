@@ -1,0 +1,58 @@
+{
+  "name": "Chareuf",
+  "slug": "chareuf",
+  "artist_id": 36040,
+  "artist_url": "https://genius.com/artists/Chareuf",
+  "song_count": 4,
+  "discovered_at": "2026-06-06T01:06:49.680549+00:00",
+  "songs": [
+    {
+      "song_id": 2387918,
+      "title": "GREY GOOSE",
+      "full_title": "GREY GOOSE by Chareuf",
+      "url": "https://genius.com/Chareuf-grey-goose-lyrics",
+      "release_date": "December 4, 2015",
+      "primary_artist_id": 36040,
+      "primary_artist_name": "Chareuf",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 112002,
+      "title": "500 3AWD",
+      "full_title": "500 3AWD by Chareuf",
+      "url": "https://genius.com/Chareuf-500-3awd-lyrics",
+      "release_date": "January 22, 2013",
+      "primary_artist_id": 36040,
+      "primary_artist_name": "Chareuf",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 112003,
+      "title": "Ched L’Banc",
+      "full_title": "Ched L'Banc by Chareuf (Ft. Blackow)",
+      "url": "https://genius.com/Chareuf-ched-lbanc-lyrics",
+      "release_date": "2013",
+      "primary_artist_id": 36040,
+      "primary_artist_name": "Chareuf",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 81127,
+      "title": "DITTO",
+      "full_title": "DITTO by Dah DOC (Ft. Chareuf)",
+      "url": "https://genius.com/Dah-doc-ditto-lyrics",
+      "release_date": "October 25, 2012",
+      "primary_artist_id": 36601,
+      "primary_artist_name": "Dah DOC",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

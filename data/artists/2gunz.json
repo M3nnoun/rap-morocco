@@ -1,0 +1,94 @@
+{
+  "name": "2Gunz",
+  "slug": "2gunz",
+  "artist_id": 23148,
+  "artist_url": "https://genius.com/artists/2gunz",
+  "song_count": 7,
+  "discovered_at": "2026-06-06T00:57:52.833111+00:00",
+  "songs": [
+    {
+      "song_id": 8017153,
+      "title": "What Happened to Edai?",
+      "full_title": "What Happened to Edai? by Billionaire Black (Ft. 2Gunz)",
+      "url": "https://genius.com/Billionaire-black-what-happened-to-edai-lyrics",
+      "release_date": "May 11, 2022",
+      "primary_artist_id": 42863,
+      "primary_artist_name": "Billionaire Black",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6439533,
+      "title": "Amigo",
+      "full_title": "Amigo by DJ FUBU (Ft. 2Gunz & RS)",
+      "url": "https://genius.com/Dj-fubu-amigo-lyrics",
+      "release_date": "December 18, 2020",
+      "primary_artist_id": 1408113,
+      "primary_artist_name": "DJ FUBU",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5294093,
+      "title": "Balak 3.0",
+      "full_title": "Balak 3.0 by 2Gunz",
+      "url": "https://genius.com/2gunz-balak-30-lyrics",
+      "release_date": "February 20, 2020",
+      "primary_artist_id": 23148,
+      "primary_artist_name": "2Gunz",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5291260,
+      "title": "Homosapiens",
+      "full_title": "Homosapiens by 2Gunz",
+      "url": "https://genius.com/2gunz-homosapiens-lyrics",
+      "release_date": "February 20, 2020",
+      "primary_artist_id": 23148,
+      "primary_artist_name": "2Gunz",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4675764,
+      "title": "Alter Ego",
+      "full_title": "Alter Ego by 2Gunz",
+      "url": "https://genius.com/2gunz-alter-ego-lyrics",
+      "release_date": "October 16, 2012",
+      "primary_artist_id": 23148,
+      "primary_artist_name": "2Gunz",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3224069,
+      "title": "Rak Mohassar",
+      "full_title": "Rak Mohassar by 2Gunz",
+      "url": "https://genius.com/2gunz-rak-mohassar-lyrics",
+      "release_date": "May 16, 2006",
+      "primary_artist_id": 23148,
+      "primary_artist_name": "2Gunz",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 83037,
+      "title": "Armada",
+      "full_title": "Armada by L.O.C. (Morocco) (Ft. 2Gunz, Realwann & Shaheed)",
+      "url": "https://genius.com/Loc-morocco-armada-lyrics",
+      "release_date": "May 15, 2006",
+      "primary_artist_id": 397857,
+      "primary_artist_name": "L.O.C. (Morocco)",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

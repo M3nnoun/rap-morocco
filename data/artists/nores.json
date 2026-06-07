@@ -1,0 +1,106 @@
+{
+  "name": "Nores",
+  "slug": "nores",
+  "artist_id": 1129744,
+  "artist_url": "https://genius.com/artists/Nores",
+  "song_count": 8,
+  "discovered_at": "2026-06-06T01:39:50.485846+00:00",
+  "songs": [
+    {
+      "song_id": 3130653,
+      "title": "3 MC’s",
+      "full_title": "3 MC's by Lmoutchou (Mobydick) (Ft. Hablo & Nores)",
+      "url": "https://genius.com/Lmoutchou-mobydick-3-mcs-lyrics",
+      "release_date": "2011",
+      "primary_artist_id": 160226,
+      "primary_artist_name": "Lmoutchou (Mobydick)",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3321458,
+      "title": "3ine Bnadem",
+      "full_title": "3ine Bnadem by Lmoutchou (Mobydick) (Ft. Nores)",
+      "url": "https://genius.com/Lmoutchou-mobydick-3ine-bnadem-lyrics",
+      "release_date": "April 23, 2010",
+      "primary_artist_id": 160226,
+      "primary_artist_name": "Lmoutchou (Mobydick)",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3442579,
+      "title": "Tayb O Hari",
+      "full_title": "Tayb O Hari by Lmoutchou (Mobydick)",
+      "url": "https://genius.com/Lmoutchou-mobydick-tayb-o-hari-lyrics",
+      "release_date": "April 23, 2010",
+      "primary_artist_id": 160226,
+      "primary_artist_name": "Lmoutchou (Mobydick)",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4885228,
+      "title": "Gangsta Arabi",
+      "full_title": "Gangsta Arabi by Nores",
+      "url": "https://genius.com/Nores-gangsta-arabi-lyrics",
+      "release_date": "2010",
+      "primary_artist_id": 1129744,
+      "primary_artist_name": "Nores",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4674592,
+      "title": "Il Wawa",
+      "full_title": "Il Wawa by Nores (Ft. Lmoutchou (Mobydick))",
+      "url": "https://genius.com/Nores-il-wawa-lyrics",
+      "release_date": "2010",
+      "primary_artist_id": 1129744,
+      "primary_artist_name": "Nores",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3072777,
+      "title": "Tay Tay",
+      "full_title": "Tay Tay by L'Morphine (Ft. Nores)",
+      "url": "https://genius.com/Lmorphine-tay-tay-lyrics",
+      "release_date": "2009",
+      "primary_artist_id": 309616,
+      "primary_artist_name": "L’Morphine",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4008821,
+      "title": "GA-Maika",
+      "full_title": "GA-Maika by Gamehdi (Ft. Nores)",
+      "url": "https://genius.com/Gamehdi-ga-maika-lyrics",
+      "release_date": "November 28, 2006",
+      "primary_artist_id": 1129807,
+      "primary_artist_name": "Gamehdi",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3079556,
+      "title": "Mgharba Tal Moute",
+      "full_title": "Mgharba Tal Moute by Don Bigg",
+      "url": "https://genius.com/Don-bigg-mgharba-tal-moute-lyrics",
+      "release_date": "April 1, 2006",
+      "primary_artist_id": 20768,
+      "primary_artist_name": "Don Bigg",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

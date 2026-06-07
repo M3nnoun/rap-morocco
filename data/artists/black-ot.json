@@ -1,0 +1,118 @@
+{
+  "name": "Black OT",
+  "slug": "black-ot",
+  "artist_id": 1495170,
+  "artist_url": "https://genius.com/artists/Black-ot",
+  "song_count": 9,
+  "discovered_at": "2026-06-06T01:04:53.269595+00:00",
+  "songs": [
+    {
+      "song_id": 10999277,
+      "title": "CATACOMBS",
+      "full_title": "CATACOMBS by BLACK OT",
+      "url": "https://genius.com/Black-ot-catacombs-lyrics",
+      "release_date": "October 13, 2024",
+      "primary_artist_id": 1495170,
+      "primary_artist_name": "BLACK OT",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 9540784,
+      "title": "BLACKMAIL",
+      "full_title": "BLACKMAIL by BLACK OT",
+      "url": "https://genius.com/Black-ot-blackmail-lyrics",
+      "release_date": "December 30, 2022",
+      "primary_artist_id": 1495170,
+      "primary_artist_name": "BLACK OT",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6741537,
+      "title": "CATHARSIS (Freestyle)",
+      "full_title": "CATHARSIS (Freestyle) by BLACK OT",
+      "url": "https://genius.com/Black-ot-catharsis-freestyle-lyrics",
+      "release_date": "April 24, 2021",
+      "primary_artist_id": 1495170,
+      "primary_artist_name": "BLACK OT",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6484793,
+      "title": "GENOCIDE",
+      "full_title": "GENOCIDE by BLACK OT",
+      "url": "https://genius.com/Black-ot-genocide-lyrics",
+      "release_date": "December 30, 2020",
+      "primary_artist_id": 1495170,
+      "primary_artist_name": "BLACK OT",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5557298,
+      "title": "Shadow",
+      "full_title": "Shadow by BLACK OT",
+      "url": "https://genius.com/Black-ot-shadow-lyrics",
+      "release_date": "May 3, 2020",
+      "primary_artist_id": 1495170,
+      "primary_artist_name": "BLACK OT",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4607885,
+      "title": "Black OT - #OkWaitChallenge",
+      "full_title": "Black OT - #OkWaitChallenge by BLACK OT",
+      "url": "https://genius.com/Black-ot-black-ot-okwaitchallenge-lyrics",
+      "release_date": "June 4, 2019",
+      "primary_artist_id": 1495170,
+      "primary_artist_name": "BLACK OT",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4689183,
+      "title": "Blackout",
+      "full_title": "Blackout by BLACK OT",
+      "url": "https://genius.com/Black-ot-blackout-lyrics",
+      "release_date": "March 24, 2019",
+      "primary_artist_id": 1495170,
+      "primary_artist_name": "BLACK OT",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3940681,
+      "title": "Ego Tri9",
+      "full_title": "Ego Tri9 by BLACK OT",
+      "url": "https://genius.com/Black-ot-ego-tri9-lyrics",
+      "release_date": "August 19, 2018",
+      "primary_artist_id": 1495170,
+      "primary_artist_name": "BLACK OT",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3770171,
+      "title": "Miracle",
+      "full_title": "Miracle by BLACK OT",
+      "url": "https://genius.com/Black-ot-miracle-lyrics",
+      "release_date": "May 16, 2018",
+      "primary_artist_id": 1495170,
+      "primary_artist_name": "BLACK OT",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

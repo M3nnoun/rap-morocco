@@ -1,0 +1,142 @@
+{
+  "name": "Aminoffice",
+  "slug": "aminoffice",
+  "artist_id": 1052346,
+  "artist_url": "https://genius.com/artists/Aminoffice",
+  "song_count": 11,
+  "discovered_at": "2026-06-06T01:02:30.524083+00:00",
+  "songs": [
+    {
+      "song_id": 12168588,
+      "title": "Al Atach",
+      "full_title": "Al Atach by Aminoffice",
+      "url": "https://genius.com/Aminoffice-al-atach-lyrics",
+      "release_date": "December 27, 2024",
+      "primary_artist_id": 1052346,
+      "primary_artist_name": "Aminoffice",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 11067511,
+      "title": "MDM",
+      "full_title": "MDM by Aminoffice",
+      "url": "https://genius.com/Aminoffice-mdm-lyrics",
+      "release_date": "November 1, 2024",
+      "primary_artist_id": 1052346,
+      "primary_artist_name": "Aminoffice",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 12168637,
+      "title": "Amine Amine",
+      "full_title": "Amine Amine by Aminoffice",
+      "url": "https://genius.com/Aminoffice-amine-amine-lyrics",
+      "release_date": "February 2, 2024",
+      "primary_artist_id": 1052346,
+      "primary_artist_name": "Aminoffice",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 12168705,
+      "title": "Joudy",
+      "full_title": "Joudy by Aminoffice",
+      "url": "https://genius.com/Aminoffice-joudy-lyrics",
+      "release_date": "February 2, 2024",
+      "primary_artist_id": 1052346,
+      "primary_artist_name": "Aminoffice",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5582836,
+      "title": "Monologue",
+      "full_title": "Monologue by Aminoffice",
+      "url": "https://genius.com/Aminoffice-monologue-lyrics",
+      "release_date": "May 15, 2020",
+      "primary_artist_id": 1052346,
+      "primary_artist_name": "Aminoffice",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4756724,
+      "title": "Putsch",
+      "full_title": "Putsch by Aminoffice",
+      "url": "https://genius.com/Aminoffice-putsch-lyrics",
+      "release_date": "August 3, 2019",
+      "primary_artist_id": 1052346,
+      "primary_artist_name": "Aminoffice",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2944049,
+      "title": "L’Ghoul - الغول",
+      "full_title": "L'Ghoul - الغول by Aminoffice",
+      "url": "https://genius.com/Aminoffice-lghoul-lyrics",
+      "release_date": "July 6, 2016",
+      "primary_artist_id": 1052346,
+      "primary_artist_name": "Aminoffice",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2944066,
+      "title": "Tchoufouna | تشوفونا",
+      "full_title": "Tchoufouna | تشوفونا by Aminoffice (Ft. Reda [Kaf Line])",
+      "url": "https://genius.com/Aminoffice-tchoufouna-lyrics",
+      "release_date": "December 11, 2015",
+      "primary_artist_id": 1052346,
+      "primary_artist_name": "Aminoffice",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 10921704,
+      "title": "Khouk Kaymout",
+      "full_title": "Khouk Kaymout by Aminoffice",
+      "url": "https://genius.com/Aminoffice-khouk-kaymout-lyrics",
+      "release_date": "September 19, 2015",
+      "primary_artist_id": 1052346,
+      "primary_artist_name": "Aminoffice",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 12168739,
+      "title": "Daliyat",
+      "full_title": "Daliyat by Aminoffice",
+      "url": "https://genius.com/Aminoffice-daliyat-lyrics",
+      "release_date": "January 15, 2015",
+      "primary_artist_id": 1052346,
+      "primary_artist_name": "Aminoffice",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4738205,
+      "title": "Fihoum Wella Fina",
+      "full_title": "Fihoum Wella Fina by Sage-T",
+      "url": "https://genius.com/Sage-t-fihoum-wella-fina-lyrics",
+      "release_date": "January 7, 2013",
+      "primary_artist_id": 72375,
+      "primary_artist_name": "Sage-T",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

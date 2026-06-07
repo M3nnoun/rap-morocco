@@ -1,0 +1,22 @@
+{
+  "name": "Eddie ali",
+  "slug": "eddie-ali",
+  "artist_id": 2573520,
+  "artist_url": "https://genius.com/artists/Eddie-ali",
+  "song_count": 1,
+  "discovered_at": "2026-06-06T01:11:01.822497+00:00",
+  "songs": [
+    {
+      "song_id": 6410722,
+      "title": "Vider La Corbeille",
+      "full_title": "Vider La Corbeille by Eddie ali",
+      "url": "https://genius.com/Eddie-ali-vider-la-corbeille-lyrics",
+      "release_date": "January 16, 2021",
+      "primary_artist_id": 2573520,
+      "primary_artist_name": "Eddie ali",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

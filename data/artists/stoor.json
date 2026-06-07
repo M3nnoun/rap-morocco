@@ -1,0 +1,130 @@
+{
+  "name": "Stoor",
+  "slug": "stoor",
+  "artist_id": 1690187,
+  "artist_url": "https://genius.com/artists/Stoor",
+  "song_count": 10,
+  "discovered_at": "2026-06-06T01:49:36.447135+00:00",
+  "songs": [
+    {
+      "song_id": 12692549,
+      "title": "Melina",
+      "full_title": "Melina by Stoor (Ft. Lferda)",
+      "url": "https://genius.com/Stoor-melina-lyrics",
+      "release_date": "February 12, 2025",
+      "primary_artist_id": 1690187,
+      "primary_artist_name": "Stoor",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6181263,
+      "title": "CMF",
+      "full_title": "CMF by Killer King (Ft. Demon 324, Loco Lghadab, Marouane Le M, Moro, Profit Za3im, Stoor & Young Zow)",
+      "url": "https://genius.com/Killer-king-cmf-lyrics",
+      "release_date": "November 17, 2020",
+      "primary_artist_id": 2481485,
+      "primary_artist_name": "Killer King",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6034940,
+      "title": "Wowow",
+      "full_title": "Wowow by Stoor",
+      "url": "https://genius.com/Stoor-wowow-lyrics",
+      "release_date": "September 18, 2020",
+      "primary_artist_id": 1690187,
+      "primary_artist_name": "Stoor",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5731549,
+      "title": "Ohlala",
+      "full_title": "Ohlala by Moro (Ft. Stoor)",
+      "url": "https://genius.com/Moro-ohlala-lyrics",
+      "release_date": "July 4, 2020",
+      "primary_artist_id": 1056519,
+      "primary_artist_name": "Moro",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6142674,
+      "title": "Ara lakhor",
+      "full_title": "Ara lakhor by Stoor",
+      "url": "https://genius.com/Stoor-ara-lakhor-lyrics",
+      "release_date": "January 1, 2020",
+      "primary_artist_id": 1690187,
+      "primary_artist_name": "Stoor",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4607815,
+      "title": "Mala",
+      "full_title": "Mala by Profit Za3im (Ft. Moro, Stoor & West)",
+      "url": "https://genius.com/Profit-za3im-mala-lyrics",
+      "release_date": "June 4, 2019",
+      "primary_artist_id": 1671789,
+      "primary_artist_name": "Profit Za3im",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5726138,
+      "title": "Zawali",
+      "full_title": "Zawali by Stoor",
+      "url": "https://genius.com/Stoor-zawali-lyrics",
+      "release_date": "February 15, 2019",
+      "primary_artist_id": 1690187,
+      "primary_artist_name": "Stoor",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4346172,
+      "title": "Rollo",
+      "full_title": "Rollo by Stoor",
+      "url": "https://genius.com/Stoor-rollo-lyrics",
+      "release_date": "September 26, 2018",
+      "primary_artist_id": 1690187,
+      "primary_artist_name": "Stoor",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5736065,
+      "title": "Surcis",
+      "full_title": "Surcis by Moro (Ft. Brako & Stoor)",
+      "url": "https://genius.com/Moro-surcis-lyrics",
+      "release_date": "September 24, 2016",
+      "primary_artist_id": 1056519,
+      "primary_artist_name": "Moro",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 441416,
+      "title": "Ka Ndire Li Frassi",
+      "full_title": "Ka Ndire Li Frassi by Joe Hard (Ft. C.T (Muslim Mafia) & Stoor)",
+      "url": "https://genius.com/Joe-hard-ka-ndire-li-frassi-lyrics",
+      "release_date": "2014",
+      "primary_artist_id": 1718765,
+      "primary_artist_name": "Joe Hard",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Med-One",
+  "slug": "med-one",
+  "artist_id": 2978310,
+  "artist_url": "https://genius.com/artists/Medone",
+  "song_count": 1,
+  "discovered_at": "2026-06-06T01:35:12.060522+00:00",
+  "songs": [
+    {
+      "song_id": 7461117,
+      "title": "Ana Mchit - أنا مشيت",
+      "full_title": "Ana Mchit - أنا مشيت by Medone - ميدوان",
+      "url": "https://genius.com/Medone-ana-mchit-lyrics",
+      "release_date": null,
+      "primary_artist_id": 2978310,
+      "primary_artist_name": "Medone - ميدوان",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

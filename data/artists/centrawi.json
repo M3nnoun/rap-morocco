@@ -1,0 +1,22 @@
+{
+  "name": "Centrawi",
+  "slug": "centrawi",
+  "artist_id": 1663887,
+  "artist_url": "https://genius.com/artists/Centrawi",
+  "song_count": 1,
+  "discovered_at": "2026-06-06T01:06:32.978412+00:00",
+  "songs": [
+    {
+      "song_id": 4150508,
+      "title": "Los Moros III",
+      "full_title": "Los Moros III by Moro (Ft. Al Kayssar & Centrawi)",
+      "url": "https://genius.com/Moro-los-moros-iii-lyrics",
+      "release_date": "December 8, 2018",
+      "primary_artist_id": 1056519,
+      "primary_artist_name": "Moro",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

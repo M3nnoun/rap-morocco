@@ -1,0 +1,106 @@
+{
+  "name": "Bizzmakers",
+  "slug": "bizzmakers",
+  "artist_id": 214032,
+  "artist_url": "https://genius.com/artists/Bizzmakers",
+  "song_count": 8,
+  "discovered_at": "2026-06-06T01:04:36.221138+00:00",
+  "songs": [
+    {
+      "song_id": 491746,
+      "title": "La Culture Hip Hop",
+      "full_title": "La Culture Hip Hop by Bizzmakers",
+      "url": "https://genius.com/Bizzmakers-la-culture-hip-hop-lyrics",
+      "release_date": "May 3, 2015",
+      "primary_artist_id": 214032,
+      "primary_artist_name": "Bizzmakers",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3272591,
+      "title": "Tout Le Bruit",
+      "full_title": "Tout Le Bruit by Bizzmakers (Ft. IL)",
+      "url": "https://genius.com/Bizzmakers-tout-le-bruit-lyrics",
+      "release_date": "April 28, 2015",
+      "primary_artist_id": 214032,
+      "primary_artist_name": "Bizzmakers",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3272702,
+      "title": "Freestyle #1",
+      "full_title": "Freestyle #1 by Bizzmakers (Ft. IL)",
+      "url": "https://genius.com/Bizzmakers-freestyle-1-lyrics",
+      "release_date": "March 30, 2015",
+      "primary_artist_id": 214032,
+      "primary_artist_name": "Bizzmakers",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3272694,
+      "title": "BiZZmakers X",
+      "full_title": "BiZZmakers X by Bizzmakers",
+      "url": "https://genius.com/Bizzmakers-bizzmakers-x-lyrics",
+      "release_date": "March 16, 2015",
+      "primary_artist_id": 214032,
+      "primary_artist_name": "Bizzmakers",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3272642,
+      "title": "Pouzzez-Vous",
+      "full_title": "Pouzzez-Vous by Bizzmakers (Ft. Moro)",
+      "url": "https://genius.com/Bizzmakers-pouzzez-vous-lyrics",
+      "release_date": "March 10, 2015",
+      "primary_artist_id": 214032,
+      "primary_artist_name": "Bizzmakers",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3272841,
+      "title": "Passe la Beu",
+      "full_title": "Passe la Beu by Bizzmakers",
+      "url": "https://genius.com/Bizzmakers-passe-la-beu-lyrics",
+      "release_date": "October 15, 2014",
+      "primary_artist_id": 214032,
+      "primary_artist_name": "Bizzmakers",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3933580,
+      "title": "B.M.W",
+      "full_title": "B.M.W by Bizzmakers (Ft. Bawss & Would Cha3b)",
+      "url": "https://genius.com/Bizzmakers-bmw-lyrics",
+      "release_date": "September 25, 2013",
+      "primary_artist_id": 214032,
+      "primary_artist_name": "Bizzmakers",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3933868,
+      "title": "Freestyle 7",
+      "full_title": "Freestyle 7 by Bizzmakers (Ft. MAGMA (MAR))",
+      "url": "https://genius.com/Bizzmakers-freestyle-7-lyrics",
+      "release_date": "August 25, 2013",
+      "primary_artist_id": 214032,
+      "primary_artist_name": "Bizzmakers",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

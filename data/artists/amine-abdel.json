@@ -1,0 +1,22 @@
+{
+  "name": "Amine-Abdel",
+  "slug": "amine-abdel",
+  "artist_id": 2532265,
+  "artist_url": "https://genius.com/artists/Amine-abdelouahid-bymik",
+  "song_count": 1,
+  "discovered_at": "2026-06-06T23:34:38.874739+00:00",
+  "songs": [
+    {
+      "song_id": 6305017,
+      "title": "Bario",
+      "full_title": "Bario by AL Baladi (Ft. B.M.K (Rap))",
+      "url": "https://genius.com/Al-baladi-bario-lyrics",
+      "release_date": "December 24, 2020",
+      "primary_artist_id": 2417655,
+      "primary_artist_name": "AL Baladi",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

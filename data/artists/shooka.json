@@ -1,0 +1,130 @@
+{
+  "name": "Shooka",
+  "slug": "shooka",
+  "artist_id": 1056547,
+  "artist_url": "https://genius.com/artists/Shooka",
+  "song_count": 10,
+  "discovered_at": "2026-06-06T01:46:56.875352+00:00",
+  "songs": [
+    {
+      "song_id": 10359128,
+      "title": "ZHA",
+      "full_title": "ZHA by Shooka",
+      "url": "https://genius.com/Shooka-zha-lyrics",
+      "release_date": "January 13, 2024",
+      "primary_artist_id": 1056547,
+      "primary_artist_name": "Shooka",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5132531,
+      "title": "Nbel Blow Ha",
+      "full_title": "Nbel Blow Ha by Shooka",
+      "url": "https://genius.com/Shooka-nbel-blow-ha-lyrics",
+      "release_date": "December 28, 2019",
+      "primary_artist_id": 1056547,
+      "primary_artist_name": "Shooka",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4034149,
+      "title": "Grr",
+      "full_title": "Grr by Shooka",
+      "url": "https://genius.com/Shooka-grr-lyrics",
+      "release_date": "October 20, 2018",
+      "primary_artist_id": 1056547,
+      "primary_artist_name": "Shooka",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3415944,
+      "title": "36Terrika",
+      "full_title": "36Terrika by Shooka",
+      "url": "https://genius.com/Shooka-36terrika-lyrics",
+      "release_date": "January 5, 2018",
+      "primary_artist_id": 1056547,
+      "primary_artist_name": "Shooka",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3144730,
+      "title": "Ya Lil Ya 3in",
+      "full_title": "Ya Lil Ya 3in by Shooka",
+      "url": "https://genius.com/Shooka-ya-lil-ya-3in-lyrics",
+      "release_date": "June 28, 2017",
+      "primary_artist_id": 1056547,
+      "primary_artist_name": "Shooka",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3024677,
+      "title": "Skills",
+      "full_title": "Skills by Shooka",
+      "url": "https://genius.com/Shooka-skills-lyrics",
+      "release_date": "March 15, 2017",
+      "primary_artist_id": 1056547,
+      "primary_artist_name": "Shooka",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2957419,
+      "title": "Dududu",
+      "full_title": "Dududu by Shooka",
+      "url": "https://genius.com/Shooka-dududu-lyrics",
+      "release_date": "January 15, 2017",
+      "primary_artist_id": 1056547,
+      "primary_artist_name": "Shooka",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2951347,
+      "title": "Khaliha Ghada",
+      "full_title": "Khaliha Ghada by Shooka (Ft. Wanted (MAR))",
+      "url": "https://genius.com/Shooka-khaliha-ghada-lyrics",
+      "release_date": "November 6, 2016",
+      "primary_artist_id": 1056547,
+      "primary_artist_name": "Shooka",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2951339,
+      "title": "Mama",
+      "full_title": "Mama by Shooka",
+      "url": "https://genius.com/Shooka-mama-lyrics",
+      "release_date": "July 14, 2016",
+      "primary_artist_id": 1056547,
+      "primary_artist_name": "Shooka",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2951295,
+      "title": "Chnu Baghy",
+      "full_title": "Chnu Baghy by Shooka",
+      "url": "https://genius.com/Shooka-chnu-baghy-lyrics",
+      "release_date": "December 26, 2015",
+      "primary_artist_id": 1056547,
+      "primary_artist_name": "Shooka",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

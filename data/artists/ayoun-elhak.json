@@ -1,0 +1,142 @@
+{
+  "name": "Ayoun Elhak",
+  "slug": "ayoun-elhak",
+  "artist_id": 184772,
+  "artist_url": "https://genius.com/artists/Ayoun-elhak",
+  "song_count": 11,
+  "discovered_at": "2026-06-06T01:03:36.691858+00:00",
+  "songs": [
+    {
+      "song_id": 6537160,
+      "title": "Youm Wara Youm - يوم ورا يوم",
+      "full_title": "Youm Wara Youm - يوم ورا يوم by Ayoun Elhak",
+      "url": "https://genius.com/Ayoun-elhak-youm-wara-youm-lyrics",
+      "release_date": "February 26, 2021",
+      "primary_artist_id": 184772,
+      "primary_artist_name": "Ayoun Elhak",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5291990,
+      "title": "Iveco “Jamais”",
+      "full_title": "Iveco \"Jamais\" by Ayoun Elhak",
+      "url": "https://genius.com/Ayoun-elhak-iveco-jamais-lyrics",
+      "release_date": "February 23, 2020",
+      "primary_artist_id": 184772,
+      "primary_artist_name": "Ayoun Elhak",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4620950,
+      "title": "Mr Boulevard",
+      "full_title": "Mr Boulevard by Ayoun Elhak",
+      "url": "https://genius.com/Ayoun-elhak-mr-boulevard-lyrics",
+      "release_date": "June 10, 2019",
+      "primary_artist_id": 184772,
+      "primary_artist_name": "Ayoun Elhak",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4573811,
+      "title": "Cristala",
+      "full_title": "Cristala by Ayoun Elhak",
+      "url": "https://genius.com/Ayoun-elhak-cristala-lyrics",
+      "release_date": "May 22, 2019",
+      "primary_artist_id": 184772,
+      "primary_artist_name": "Ayoun Elhak",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4441274,
+      "title": "Ma Baghich",
+      "full_title": "Ma Baghich by Ayoun Elhak",
+      "url": "https://genius.com/Ayoun-elhak-ma-baghich-lyrics",
+      "release_date": "March 21, 2019",
+      "primary_artist_id": 184772,
+      "primary_artist_name": "Ayoun Elhak",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3290237,
+      "title": "Dans Le Mille",
+      "full_title": "Dans Le Mille by Ayoun Elhak (Ft. Anouar Essif & Noury)",
+      "url": "https://genius.com/Ayoun-elhak-dans-le-mille-lyrics",
+      "release_date": "October 26, 2017",
+      "primary_artist_id": 184772,
+      "primary_artist_name": "Ayoun Elhak",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3329359,
+      "title": "Chitani",
+      "full_title": "Chitani by Ayoun Elhak",
+      "url": "https://genius.com/Ayoun-elhak-chitani-lyrics",
+      "release_date": "April 6, 2016",
+      "primary_artist_id": 184772,
+      "primary_artist_name": "Ayoun Elhak",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3311997,
+      "title": "N3iChou",
+      "full_title": "N3iChou by Ayoun Elhak",
+      "url": "https://genius.com/Ayoun-elhak-n3ichou-lyrics",
+      "release_date": "February 5, 2016",
+      "primary_artist_id": 184772,
+      "primary_artist_name": "Ayoun Elhak",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2288751,
+      "title": "3awtani",
+      "full_title": "3awtani by Ayoun Elhak (Ft. Comoriano & Hajar Kahlani)",
+      "url": "https://genius.com/Ayoun-elhak-3awtani-lyrics",
+      "release_date": "August 22, 2015",
+      "primary_artist_id": 184772,
+      "primary_artist_name": "Ayoun Elhak",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 440364,
+      "title": "Wana Sghir",
+      "full_title": "Wana Sghir by Mr Danger (Ft. Ayoun Elhak & Toxi (MAR))",
+      "url": "https://genius.com/Mr-danger-wana-sghir-lyrics",
+      "release_date": "May 16, 2014",
+      "primary_artist_id": 182675,
+      "primary_artist_name": "Mr Danger",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3100086,
+      "title": "Conclusion",
+      "full_title": "Conclusion by Ayoun Elhak (Ft. Toxi (MAR))",
+      "url": "https://genius.com/Ayoun-elhak-conclusion-lyrics",
+      "release_date": "January 11, 2013",
+      "primary_artist_id": 184772,
+      "primary_artist_name": "Ayoun Elhak",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

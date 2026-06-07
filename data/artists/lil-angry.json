@@ -1,0 +1,22 @@
+{
+  "name": "Lil-Angry",
+  "slug": "lil-angry",
+  "artist_id": 1257426,
+  "artist_url": "https://genius.com/artists/Lil-angry",
+  "song_count": 1,
+  "discovered_at": "2026-06-06T01:30:40.809415+00:00",
+  "songs": [
+    {
+      "song_id": 3313111,
+      "title": "Kill’Em All",
+      "full_title": "Kill’Em All by Marchal L'Ka3i (Ft. Lil Angry & X-MONOPOLY)",
+      "url": "https://genius.com/Marchal-lka3i-killem-all-lyrics",
+      "release_date": "February 7, 2016",
+      "primary_artist_id": 1257424,
+      "primary_artist_name": "Marchal L’Ka3i",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

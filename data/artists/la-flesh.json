@@ -1,0 +1,22 @@
+{
+  "name": "La Flesh",
+  "slug": "la-flesh",
+  "artist_id": 1421722,
+  "artist_url": "https://genius.com/artists/La-flesh",
+  "song_count": 1,
+  "discovered_at": "2026-06-06T01:29:27.946809+00:00",
+  "songs": [
+    {
+      "song_id": 3586892,
+      "title": "Ana l’Maghrib",
+      "full_title": "Ana l'Maghrib by La Flesh (Ft. L'Morphine & Master Dib)",
+      "url": "https://genius.com/La-flesh-ana-lmaghrib-lyrics",
+      "release_date": "October 6, 2011",
+      "primary_artist_id": 1421722,
+      "primary_artist_name": "La Flesh",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

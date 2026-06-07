@@ -1,0 +1,82 @@
+{
+  "name": "BD-Maroco",
+  "slug": "bd-maroco",
+  "artist_id": 692160,
+  "artist_url": "https://genius.com/artists/Bd-wong",
+  "song_count": 6,
+  "discovered_at": "2026-06-06T23:36:00.968170+00:00",
+  "songs": [
+    {
+      "song_id": 5457250,
+      "title": "Bows (1999)",
+      "full_title": "Bows (1999) by Clark Gesner (Ft. Anthony Rapp, B.D. Wong, Ilana levine, Kristin Chenoweth, Roger Bart & Stanley Wayne Mathis)",
+      "url": "https://genius.com/Clark-gesner-bows-1999-lyrics",
+      "release_date": "March 12, 1999",
+      "primary_artist_id": 363500,
+      "primary_artist_name": "Clark Gesner",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 895756,
+      "title": "Opening/You’re A Good Man, Charlie Brown (1999)",
+      "full_title": "Opening/You’re A Good Man, Charlie Brown (1999) by Clark Gesner (Ft. Anthony Rapp, B.D. Wong, Ilana levine, Kristin Chenoweth, Roger Bart & Stanley Wayne Mathis)",
+      "url": "https://genius.com/Clark-gesner-opening-youre-a-good-man-charlie-brown-1999-lyrics",
+      "release_date": "March 9, 1999",
+      "primary_artist_id": 363500,
+      "primary_artist_name": "Clark Gesner",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 1856990,
+      "title": "My Blanket and Me (1999)",
+      "full_title": "My Blanket and Me (1999) by Clark Gesner (Ft. B.D. Wong)",
+      "url": "https://genius.com/Clark-gesner-my-blanket-and-me-1999-lyrics",
+      "release_date": "1999",
+      "primary_artist_id": 363500,
+      "primary_artist_name": "Clark Gesner",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2923272,
+      "title": "Happiness (1999)",
+      "full_title": "Happiness (1999) by Clark Gesner (Ft. Anthony Rapp, B.D. Wong, Ilana levine, Kristin Chenoweth, Roger Bart & Stanley Wayne Mathis)",
+      "url": "https://genius.com/Clark-gesner-happiness-1999-lyrics",
+      "release_date": "1999",
+      "primary_artist_id": 363500,
+      "primary_artist_name": "Clark Gesner",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5262443,
+      "title": "Master of Kung Fu",
+      "full_title": "Master of Kung Fu by B.D. Wong",
+      "url": "https://genius.com/Bd-wong-master-of-kung-fu-lyrics",
+      "release_date": "May 25, 1997",
+      "primary_artist_id": 692160,
+      "primary_artist_name": "B.D. Wong",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2923259,
+      "title": "Little Known Facts (1999)",
+      "full_title": "Little Known Facts (1999) by Clark Gesner (Ft. Anthony Rapp, B.D. Wong & Ilana levine)",
+      "url": "https://genius.com/Clark-gesner-little-known-facts-1999-lyrics",
+      "release_date": "1967",
+      "primary_artist_id": 363500,
+      "primary_artist_name": "Clark Gesner",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

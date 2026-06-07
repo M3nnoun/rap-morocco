@@ -1,0 +1,21 @@
+# Local editor / harness config
+.claude/
+
+# Browser profile (large, machine-specific Cloudflare session)
+.browser_profile/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Scratch / cache
+_page.html
+_libtest*.html
+_map_debug.png
+_*.png
+
+# Keep data/ tracked, but ignore OS cruft
+.DS_Store
+Thumbs.db

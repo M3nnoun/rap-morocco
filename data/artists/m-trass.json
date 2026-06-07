@@ -1,0 +1,22 @@
+{
+  "name": "M-Trass",
+  "slug": "m-trass",
+  "artist_id": 994337,
+  "artist_url": "https://genius.com/artists/M-trass",
+  "song_count": 1,
+  "discovered_at": "2026-06-06T01:33:04.983516+00:00",
+  "songs": [
+    {
+      "song_id": 2845450,
+      "title": "M-Trass |EGOTRIP & CLASH|",
+      "full_title": "M-Trass |EGOTRIP & CLASH| by M-Trass",
+      "url": "https://genius.com/M-trass-m-trass-egotrip-and-clash-lyrics",
+      "release_date": "November 22, 2015",
+      "primary_artist_id": 994337,
+      "primary_artist_name": "M-Trass",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

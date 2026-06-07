@@ -1,0 +1,70 @@
+{
+  "name": "Anouar Essif",
+  "slug": "anouar-essif",
+  "artist_id": 1172555,
+  "artist_url": "https://genius.com/artists/Anouar-essif",
+  "song_count": 5,
+  "discovered_at": "2026-06-06T01:02:42.223155+00:00",
+  "songs": [
+    {
+      "song_id": 3290237,
+      "title": "Dans Le Mille",
+      "full_title": "Dans Le Mille by Ayoun Elhak (Ft. Anouar Essif & Noury)",
+      "url": "https://genius.com/Ayoun-elhak-dans-le-mille-lyrics",
+      "release_date": "October 26, 2017",
+      "primary_artist_id": 184772,
+      "primary_artist_name": "Ayoun Elhak",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3311578,
+      "title": "Haka Bdit",
+      "full_title": "Haka Bdit by Anouar Essif",
+      "url": "https://genius.com/Anouar-essif-haka-bdit-lyrics",
+      "release_date": "July 12, 2015",
+      "primary_artist_id": 1172555,
+      "primary_artist_name": "Anouar Essif",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3151399,
+      "title": "A Zéro",
+      "full_title": "A Zéro by Anouar Essif",
+      "url": "https://genius.com/Anouar-essif-a-zero-lyrics",
+      "release_date": "May 5, 2014",
+      "primary_artist_id": 1172555,
+      "primary_artist_name": "Anouar Essif",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3444108,
+      "title": "Jouj F’Mic Wa7ed",
+      "full_title": "Jouj F'Mic Wa7ed by Lmoutchou (Mobydick) (Ft. Anouar Essif)",
+      "url": "https://genius.com/Lmoutchou-mobydick-jouj-fmic-wa7ed-lyrics",
+      "release_date": "April 23, 2010",
+      "primary_artist_id": 160226,
+      "primary_artist_name": "Lmoutchou (Mobydick)",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3156429,
+      "title": "Men Rabat Jina",
+      "full_title": "Men Rabat Jina by Anouar Essif",
+      "url": "https://genius.com/Anouar-essif-men-rabat-jina-lyrics",
+      "release_date": null,
+      "primary_artist_id": 1172555,
+      "primary_artist_name": "Anouar Essif",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "name": "Askri Dlam",
+  "slug": "askri-dlam",
+  "artist_id": 1237294,
+  "artist_url": "https://genius.com/artists/Askri-dlam",
+  "song_count": 4,
+  "discovered_at": "2026-06-06T01:03:19.042882+00:00",
+  "songs": [
+    {
+      "song_id": 3271159,
+      "title": "Sma3 Wella Gla3",
+      "full_title": "Sma3 Wella Gla3 by Askri Dlam",
+      "url": "https://genius.com/Askri-dlam-sma3-wella-gla3-lyrics",
+      "release_date": "March 8, 2008",
+      "primary_artist_id": 1237294,
+      "primary_artist_name": "Askri Dlam",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2960422,
+      "title": "9lebti wejhek",
+      "full_title": "9lebti wejhek by Askri Dlam (Ft. Mojahid)",
+      "url": "https://genius.com/Askri-dlam-9lebti-wejhek-lyrics",
+      "release_date": "2006",
+      "primary_artist_id": 1237294,
+      "primary_artist_name": "Askri Dlam",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3271026,
+      "title": "E’Rrawda",
+      "full_title": "E'Rrawda by Askri Dlam (Ft. Muslim - مسلم)",
+      "url": "https://genius.com/Askri-dlam-errawda-lyrics",
+      "release_date": "2005",
+      "primary_artist_id": 1237294,
+      "primary_artist_name": "Askri Dlam",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3271125,
+      "title": "Askri Til The End",
+      "full_title": "Askri Til The End by Askri Dlam",
+      "url": "https://genius.com/Askri-dlam-askri-til-the-end-lyrics",
+      "release_date": "2004",
+      "primary_artist_id": 1237294,
+      "primary_artist_name": "Askri Dlam",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

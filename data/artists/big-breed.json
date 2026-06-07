@@ -1,0 +1,82 @@
+{
+  "name": "Big Breed",
+  "slug": "big-breed",
+  "artist_id": 1284445,
+  "artist_url": "https://genius.com/artists/Big-breed",
+  "song_count": 6,
+  "discovered_at": "2026-06-06T01:04:24.379074+00:00",
+  "songs": [
+    {
+      "song_id": 5274466,
+      "title": "Ne7reg L’melayn",
+      "full_title": "Ne7reg L'melayn by Big Breed",
+      "url": "https://genius.com/Big-breed-ne7reg-lmelayn-lyrics",
+      "release_date": "February 18, 2020",
+      "primary_artist_id": 1284445,
+      "primary_artist_name": "Big Breed",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4285529,
+      "title": "Ro7i",
+      "full_title": "Ro7i by Big Breed",
+      "url": "https://genius.com/Big-breed-ro7i-lyrics",
+      "release_date": "February 21, 2019",
+      "primary_artist_id": 1284445,
+      "primary_artist_name": "Big Breed",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4217132,
+      "title": "Snorlax",
+      "full_title": "Snorlax by Big Breed",
+      "url": "https://genius.com/Big-breed-snorlax-lyrics",
+      "release_date": "December 31, 2018",
+      "primary_artist_id": 1284445,
+      "primary_artist_name": "Big Breed",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4285491,
+      "title": "Chlada",
+      "full_title": "Chlada by Big Breed",
+      "url": "https://genius.com/Big-breed-chlada-lyrics",
+      "release_date": "December 8, 2018",
+      "primary_artist_id": 1284445,
+      "primary_artist_name": "Big Breed",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4285247,
+      "title": "Snin Dyal Tamara",
+      "full_title": "Snin Dyal Tamara by Big Breed",
+      "url": "https://genius.com/Big-breed-snin-dyal-tamara-lyrics",
+      "release_date": "May 10, 2018",
+      "primary_artist_id": 1284445,
+      "primary_artist_name": "Big Breed",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3370444,
+      "title": "Intikassa",
+      "full_title": "Intikassa by Big Breed",
+      "url": "https://genius.com/Big-breed-intikassa-lyrics",
+      "release_date": "February 19, 2016",
+      "primary_artist_id": 1284445,
+      "primary_artist_name": "Big Breed",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

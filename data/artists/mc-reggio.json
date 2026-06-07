@@ -1,0 +1,58 @@
+{
+  "name": "MC Reggio",
+  "slug": "mc-reggio",
+  "artist_id": 1021941,
+  "artist_url": "https://genius.com/artists/Mc-reggio",
+  "song_count": 4,
+  "discovered_at": "2026-06-06T01:35:07.754833+00:00",
+  "songs": [
+    {
+      "song_id": 5624970,
+      "title": "Ntouma Sbab | نتوما السباب",
+      "full_title": "Ntouma Sbab | نتوما السباب by MC Reggio",
+      "url": "https://genius.com/Mc-reggio-ntouma-sbab-lyrics",
+      "release_date": "May 22, 2020",
+      "primary_artist_id": 1021941,
+      "primary_artist_name": "MC Reggio",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2892025,
+      "title": "L I M A N E  X  L I S S E R",
+      "full_title": "L I M A N E  X  L I S S E R by PHENIX (Ft. MC Reggio)",
+      "url": "https://genius.com/Phenix-l-i-m-a-n-e-x-l-i-s-s-e-r-lyrics",
+      "release_date": "October 21, 2016",
+      "primary_artist_id": 44512,
+      "primary_artist_name": "PHENIX",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3329417,
+      "title": "Ça Va",
+      "full_title": "Ça Va by 7-Toun (Ft. MC Reggio)",
+      "url": "https://genius.com/7-toun-ca-va-lyrics",
+      "release_date": "April 22, 2016",
+      "primary_artist_id": 227549,
+      "primary_artist_name": "7-Toun",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2892034,
+      "title": "LIMANE X LISSER - 2892034",
+      "full_title": "LIMANE X LISSER - 2892034 by PHENIX (Ft. MC Reggio)",
+      "url": "https://genius.com/Phenix-limane-x-lisser-2892034-lyrics",
+      "release_date": null,
+      "primary_artist_id": 44512,
+      "primary_artist_name": "PHENIX",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

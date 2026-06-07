@@ -1,0 +1,142 @@
+{
+  "name": "Talos Ostad",
+  "slug": "talos-ostad",
+  "artist_id": 1228778,
+  "artist_url": "https://genius.com/artists/Talos-ostad",
+  "song_count": 11,
+  "discovered_at": "2026-06-06T01:50:58.437136+00:00",
+  "songs": [
+    {
+      "song_id": 3358780,
+      "title": "Lacademy",
+      "full_title": "Lacademy by Viper (MAR) (Ft. Badr KL, Mehdi K-Libre, Taj Mass & Talos Ostad)",
+      "url": "https://genius.com/Viper-mar-lacademy-lyrics",
+      "release_date": "December 9, 2017",
+      "primary_artist_id": 1013914,
+      "primary_artist_name": "Viper (MAR)",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3254958,
+      "title": "Hna F’Mdinti SLA",
+      "full_title": "Hna F'Mdinti SLA by Taj Mass",
+      "url": "https://genius.com/Taj-mass-hna-fmdinti-sla-lyrics",
+      "release_date": "May 30, 2016",
+      "primary_artist_id": 1016705,
+      "primary_artist_name": "Taj Mass",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3262808,
+      "title": "Intro",
+      "full_title": "Intro by Talos Ostad",
+      "url": "https://genius.com/Talos-ostad-intro-lyrics",
+      "release_date": "September 2, 2007",
+      "primary_artist_id": 1228778,
+      "primary_artist_name": "Talos Ostad",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3262737,
+      "title": "Sa7bek",
+      "full_title": "Sa7bek by Talos Ostad",
+      "url": "https://genius.com/Talos-ostad-sa7bek-lyrics",
+      "release_date": "August 2, 2007",
+      "primary_artist_id": 1228778,
+      "primary_artist_name": "Talos Ostad",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3262784,
+      "title": "Live From Studio",
+      "full_title": "Live From Studio by Talos Ostad",
+      "url": "https://genius.com/Talos-ostad-live-from-studio-lyrics",
+      "release_date": "August 2, 2007",
+      "primary_artist_id": 1228778,
+      "primary_artist_name": "Talos Ostad",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3262795,
+      "title": "Ostad",
+      "full_title": "Ostad by Talos Ostad",
+      "url": "https://genius.com/Talos-ostad-ostad-lyrics",
+      "release_date": "August 2, 2007",
+      "primary_artist_id": 1228778,
+      "primary_artist_name": "Talos Ostad",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3262798,
+      "title": "La K-demy (Remix)",
+      "full_title": "La K-demy (Remix) by Talos Ostad",
+      "url": "https://genius.com/Talos-ostad-la-k-demy-remix-lyrics",
+      "release_date": "August 2, 2007",
+      "primary_artist_id": 1228778,
+      "primary_artist_name": "Talos Ostad",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3262810,
+      "title": "Public (Intro)",
+      "full_title": "Public (Intro) by Talos Ostad",
+      "url": "https://genius.com/Talos-ostad-public-intro-lyrics",
+      "release_date": "August 2, 2007",
+      "primary_artist_id": 1228778,
+      "primary_artist_name": "Talos Ostad",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3262813,
+      "title": "Outro",
+      "full_title": "Outro by Talos Ostad",
+      "url": "https://genius.com/Talos-ostad-outro-lyrics",
+      "release_date": "August 2, 2007",
+      "primary_artist_id": 1228778,
+      "primary_artist_name": "Talos Ostad",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3262718,
+      "title": "Public",
+      "full_title": "Public by Talos Ostad",
+      "url": "https://genius.com/Talos-ostad-public-lyrics",
+      "release_date": "August 2, 2007",
+      "primary_artist_id": 1228778,
+      "primary_artist_name": "Talos Ostad",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3262692,
+      "title": "L3chra Dl’Kass",
+      "full_title": "L3chra Dl'Kass by Talos Ostad",
+      "url": "https://genius.com/Talos-ostad-l3chra-dlkass-lyrics",
+      "release_date": "2005",
+      "primary_artist_id": 1228778,
+      "primary_artist_name": "Talos Ostad",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

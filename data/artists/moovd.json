@@ -1,0 +1,58 @@
+{
+  "name": "Moovd",
+  "slug": "moovd",
+  "artist_id": 1967828,
+  "artist_url": "https://genius.com/artists/Moovd",
+  "song_count": 4,
+  "discovered_at": "2026-06-06T01:36:49.692032+00:00",
+  "songs": [
+    {
+      "song_id": 7141278,
+      "title": "Sinaloa",
+      "full_title": "Sinaloa by MOOVD (Ft. Anas Zammouri)",
+      "url": "https://genius.com/Moovd-sinaloa-lyrics",
+      "release_date": "May 11, 2021",
+      "primary_artist_id": 1967828,
+      "primary_artist_name": "MOOVD",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 7142094,
+      "title": "0mg",
+      "full_title": "0mg by MOOVD",
+      "url": "https://genius.com/Moovd-0mg-lyrics",
+      "release_date": "March 16, 2021",
+      "primary_artist_id": 1967828,
+      "primary_artist_name": "MOOVD",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5417605,
+      "title": "All The Same",
+      "full_title": "All The Same by @shinydice (Ft. 777RDM, DAGOAT, MOOVD, Saby & Zakaria Aroussy)",
+      "url": "https://genius.com/Shinydice-all-the-same-lyrics",
+      "release_date": "April 2, 2020",
+      "primary_artist_id": 1394712,
+      "primary_artist_name": "@shinydice",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4916056,
+      "title": "Euphoria",
+      "full_title": "Euphoria by @shinydice (Ft. MOOVD)",
+      "url": "https://genius.com/Shinydice-euphoria-lyrics",
+      "release_date": "September 29, 2019",
+      "primary_artist_id": 1394712,
+      "primary_artist_name": "@shinydice",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

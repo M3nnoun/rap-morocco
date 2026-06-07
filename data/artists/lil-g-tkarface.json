@@ -1,0 +1,70 @@
+{
+  "name": "Lil G (Tkarface)",
+  "slug": "lil-g-tkarface",
+  "artist_id": 1226611,
+  "artist_url": "https://genius.com/artists/Lil-g-tkarface",
+  "song_count": 5,
+  "discovered_at": "2026-06-06T01:30:47.459225+00:00",
+  "songs": [
+    {
+      "song_id": 5725112,
+      "title": "Wnb",
+      "full_title": "Wnb by Moro (Ft. Lil G (TkarFace))",
+      "url": "https://genius.com/Moro-wnb-lyrics",
+      "release_date": "July 7, 2016",
+      "primary_artist_id": 1056519,
+      "primary_artist_name": "Moro",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3250968,
+      "title": "Ostora",
+      "full_title": "Ostora by Lil G (TkarFace)",
+      "url": "https://genius.com/Lil-g-tkarface-ostora-lyrics",
+      "release_date": "February 7, 2014",
+      "primary_artist_id": 1226611,
+      "primary_artist_name": "Lil G (TkarFace)",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3439883,
+      "title": "Artiste Maghribi",
+      "full_title": "Artiste Maghribi by Tkarface (Ft. TeeKay)",
+      "url": "https://genius.com/Tkarface-artiste-maghribi-lyrics",
+      "release_date": "January 11, 2013",
+      "primary_artist_id": 342148,
+      "primary_artist_name": "Tkarface",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3345157,
+      "title": "Aji Tchoufna (Dj Van Remix)",
+      "full_title": "Aji Tchoufna (Dj Van Remix) by Shayfeen (Ft. Tkarface)",
+      "url": "https://genius.com/Shayfeen-aji-tchoufna-dj-van-remix-lyrics",
+      "release_date": "August 31, 2012",
+      "primary_artist_id": 84040,
+      "primary_artist_name": "Shayfeen",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4730476,
+      "title": "Aji Tchoufna",
+      "full_title": "Aji Tchoufna by Shayfeen (Ft. Tkarface)",
+      "url": "https://genius.com/Shayfeen-aji-tchoufna-lyrics",
+      "release_date": "November 2, 2011",
+      "primary_artist_id": 84040,
+      "primary_artist_name": "Shayfeen",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

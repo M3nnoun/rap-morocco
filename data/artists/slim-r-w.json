@@ -1,0 +1,142 @@
+{
+  "name": "Slim r.w",
+  "slug": "slim-r-w",
+  "artist_id": 102059,
+  "artist_url": "https://genius.com/artists/Lastronot",
+  "song_count": 11,
+  "discovered_at": "2026-06-07T01:08:44.743662+00:00",
+  "songs": [
+    {
+      "song_id": 10333049,
+      "title": "Parachute",
+      "full_title": "Parachute by Lastronot",
+      "url": "https://genius.com/Lastronot-parachute-lyrics",
+      "release_date": "September 2, 2023",
+      "primary_artist_id": 102059,
+      "primary_artist_name": "Lastronot",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 10337011,
+      "title": "Kouna Hna",
+      "full_title": "Kouna Hna by Lastronot",
+      "url": "https://genius.com/Lastronot-kouna-hna-lyrics",
+      "release_date": "July 2, 2023",
+      "primary_artist_id": 102059,
+      "primary_artist_name": "Lastronot",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 282594,
+      "title": "Sa3tk salat",
+      "full_title": "Sa3tk salat by Dizzy DROS (Ft. Lastronot)",
+      "url": "https://genius.com/Dizzy-dros-sa3tk-salat-lyrics",
+      "release_date": "November 22, 2017",
+      "primary_artist_id": 71279,
+      "primary_artist_name": "Dizzy DROS",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 10332581,
+      "title": "Hale Eddenya",
+      "full_title": "Hale Eddenya by Lastronot",
+      "url": "https://genius.com/Lastronot-hale-eddenya-lyrics",
+      "release_date": "July 18, 2015",
+      "primary_artist_id": 102059,
+      "primary_artist_name": "Lastronot",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 10331889,
+      "title": "Lwakt Tbibe",
+      "full_title": "Lwakt Tbibe by Lastronot",
+      "url": "https://genius.com/Lastronot-lwakt-tbibe-lyrics",
+      "release_date": "September 13, 2014",
+      "primary_artist_id": 102059,
+      "primary_artist_name": "Lastronot",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 341487,
+      "title": "Ta7ad ma ghay 7bessni",
+      "full_title": "Ta7ad ma ghay 7bessni by Dizzy DROS",
+      "url": "https://genius.com/Dizzy-dros-ta7ad-ma-ghay-7bessni-lyrics",
+      "release_date": "November 22, 2013",
+      "primary_artist_id": 71279,
+      "primary_artist_name": "Dizzy DROS",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 408533,
+      "title": "K7al Rass",
+      "full_title": "K7al Rass by Dizzy DROS",
+      "url": "https://genius.com/Dizzy-dros-k7al-rass-lyrics",
+      "release_date": "November 22, 2013",
+      "primary_artist_id": 71279,
+      "primary_artist_name": "Dizzy DROS",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2951250,
+      "title": "Sa3tak Salat Pt.2",
+      "full_title": "Sa3tak Salat Pt.2 by Dizzy DROS (Ft. Lastronot)",
+      "url": "https://genius.com/Dizzy-dros-sa3tak-salat-pt2-lyrics",
+      "release_date": "November 21, 2013",
+      "primary_artist_id": 71279,
+      "primary_artist_name": "Dizzy DROS",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 395199,
+      "title": "Kheli Lbar7 Yemchi",
+      "full_title": "Kheli Lbar7 Yemchi by Klass-A (Ft. Lastronot)",
+      "url": "https://genius.com/Klass-a-kheli-lbar7-yemchi-lyrics",
+      "release_date": "April 29, 2013",
+      "primary_artist_id": 140925,
+      "primary_artist_name": "Klass-A",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3439810,
+      "title": "Wajhi Flmraya",
+      "full_title": "Wajhi Flmraya by Lastronot",
+      "url": "https://genius.com/Lastronot-wajhi-flmraya-lyrics",
+      "release_date": "January 11, 2013",
+      "primary_artist_id": 102059,
+      "primary_artist_name": "Lastronot",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 10332635,
+      "title": "Morra Da7ka Achno Mkhabi",
+      "full_title": "Morra Da7ka Achno Mkhabi by Mr Danger (Ft. Lastronot)",
+      "url": "https://genius.com/Mr-danger-morra-da7ka-achno-mkhabi-lyrics",
+      "release_date": "October 2, 2012",
+      "primary_artist_id": 182675,
+      "primary_artist_name": "Mr Danger",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

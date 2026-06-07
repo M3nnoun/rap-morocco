@@ -1,0 +1,130 @@
+{
+  "name": "Mowa7id",
+  "slug": "mowa7id",
+  "artist_id": 85773,
+  "artist_url": "https://genius.com/artists/Mojahid",
+  "song_count": 10,
+  "discovered_at": "2026-06-07T00:40:30.549757+00:00",
+  "songs": [
+    {
+      "song_id": 251722,
+      "title": "7arb L7wem - حرب لحوام",
+      "full_title": "7arb L7wem - حرب لحوام by Muslim - مسلم (Ft. Mojahid)",
+      "url": "https://genius.com/Muslim-7arb-l7wem-lyrics",
+      "release_date": "April 1, 2010",
+      "primary_artist_id": 20732,
+      "primary_artist_name": "Muslim - مسلم",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4677095,
+      "title": "7naya",
+      "full_title": "7naya by Muslim - مسلم (Ft. Mojahid)",
+      "url": "https://genius.com/Muslim-7naya-lyrics",
+      "release_date": "June 1, 2009",
+      "primary_artist_id": 20732,
+      "primary_artist_name": "Muslim - مسلم",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2962060,
+      "title": "Hak tou9",
+      "full_title": "Hak tou9 by L3arbé - العربي (Ft. Mojahid)",
+      "url": "https://genius.com/L3arbe-hak-tou9-lyrics",
+      "release_date": "2008",
+      "primary_artist_id": 1061350,
+      "primary_artist_name": "L3arbé - العربي",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2961843,
+      "title": "Rja3na",
+      "full_title": "Rja3na by L3arbé - العربي (Ft. Assad Edin & Mojahid)",
+      "url": "https://genius.com/L3arbe-rja3na-lyrics",
+      "release_date": "June 2007",
+      "primary_artist_id": 1061350,
+      "primary_artist_name": "L3arbé - العربي",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3150058,
+      "title": "L7awma",
+      "full_title": "L7awma by Zanka Flow (Ft. 3rab Souljaz)",
+      "url": "https://genius.com/Zanka-flow-l7awma-lyrics",
+      "release_date": "January 4, 2006",
+      "primary_artist_id": 1060948,
+      "primary_artist_name": "Zanka Flow",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2960422,
+      "title": "9lebti wejhek",
+      "full_title": "9lebti wejhek by Askri Dlam (Ft. Mojahid)",
+      "url": "https://genius.com/Askri-dlam-9lebti-wejhek-lyrics",
+      "release_date": "2006",
+      "primary_artist_id": 1237294,
+      "primary_artist_name": "Askri Dlam",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2961826,
+      "title": "Jib L3ez Wella k7ez",
+      "full_title": "Jib L3ez Wella k7ez by Kachela",
+      "url": "https://genius.com/Kachela-jib-l3ez-wella-k7ez-lyrics",
+      "release_date": "2006",
+      "primary_artist_id": 1062002,
+      "primary_artist_name": "Kachela",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2960439,
+      "title": "Fkhatrek",
+      "full_title": "Fkhatrek by Amir L9wafi (Ft. Assad Edin, L3arbé - العربي & Mojahid)",
+      "url": "https://genius.com/Amir-l9wafi-fkhatrek-lyrics",
+      "release_date": "2006",
+      "primary_artist_id": 1061352,
+      "primary_artist_name": "Amir L9wafi",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4041283,
+      "title": "M3a ba3tom Yetfahmou",
+      "full_title": "M3a ba3tom Yetfahmou by Kachela (Ft. Islamic Gun, Mojahid & Muslim - مسلم)",
+      "url": "https://genius.com/Kachela-m3a-ba3tom-yetfahmou-lyrics",
+      "release_date": "2006",
+      "primary_artist_id": 1062002,
+      "primary_artist_name": "Kachela",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2961865,
+      "title": "Wa9e3 lemehyab",
+      "full_title": "Wa9e3 lemehyab by Muslim - مسلم (Ft. Mojahid)",
+      "url": "https://genius.com/Muslim-wa9e3-lemehyab-lyrics",
+      "release_date": "2005",
+      "primary_artist_id": 20732,
+      "primary_artist_name": "Muslim - مسلم",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

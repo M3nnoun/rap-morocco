@@ -1,0 +1,22 @@
+{
+  "name": "Keni Clan",
+  "slug": "keni-clan",
+  "artist_id": 1175194,
+  "artist_url": "https://genius.com/artists/Keniclan",
+  "song_count": 1,
+  "discovered_at": "2026-06-06T01:27:36.271397+00:00",
+  "songs": [
+    {
+      "song_id": 3156394,
+      "title": "Sawt E Drouba",
+      "full_title": "Sawt E Drouba by KeniClan",
+      "url": "https://genius.com/Keniclan-sawt-e-drouba-lyrics",
+      "release_date": "2008",
+      "primary_artist_id": 1175194,
+      "primary_artist_name": "KeniClan",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

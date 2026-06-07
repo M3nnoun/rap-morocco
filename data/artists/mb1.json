@@ -1,0 +1,70 @@
+{
+  "name": "MB1",
+  "slug": "mb1",
+  "artist_id": 1403052,
+  "artist_url": "https://genius.com/artists/Mb1",
+  "song_count": 5,
+  "discovered_at": "2026-06-06T01:34:21.979585+00:00",
+  "songs": [
+    {
+      "song_id": 11722489,
+      "title": "Santana",
+      "full_title": "Santana by MB1",
+      "url": "https://genius.com/Mb1-santana-lyrics",
+      "release_date": "January 1, 2017",
+      "primary_artist_id": 1403052,
+      "primary_artist_name": "MB1",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5893125,
+      "title": "7izbollah",
+      "full_title": "7izbollah by Moro (Ft. MB1 & Spoo Pow)",
+      "url": "https://genius.com/Moro-7izbollah-lyrics",
+      "release_date": "October 19, 2015",
+      "primary_artist_id": 1056519,
+      "primary_artist_name": "Moro",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3547778,
+      "title": "Hawa Ja",
+      "full_title": "Hawa Ja by MB1",
+      "url": "https://genius.com/Mb1-hawa-ja-lyrics",
+      "release_date": "November 3, 2012",
+      "primary_artist_id": 1403052,
+      "primary_artist_name": "MB1",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3547793,
+      "title": "Ka3i Omachi Farhan",
+      "full_title": "Ka3i Omachi Farhan by MB1",
+      "url": "https://genius.com/Mb1-ka3i-omachi-farhan-lyrics",
+      "release_date": "April 19, 2012",
+      "primary_artist_id": 1403052,
+      "primary_artist_name": "MB1",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 11722494,
+      "title": "3achrani",
+      "full_title": "3achrani by MB1 & Mardi",
+      "url": "https://genius.com/Mb1-and-mardi-3achrani-lyrics",
+      "release_date": null,
+      "primary_artist_id": 1403052,
+      "primary_artist_name": "MB1",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

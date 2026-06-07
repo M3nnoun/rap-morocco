@@ -1,0 +1,34 @@
+{
+  "name": "Badr Man",
+  "slug": "badr-man",
+  "artist_id": 303717,
+  "artist_url": "https://genius.com/artists/Badr-man",
+  "song_count": 2,
+  "discovered_at": "2026-06-06T01:04:09.116126+00:00",
+  "songs": [
+    {
+      "song_id": 664370,
+      "title": "#T’CHERMILL!!",
+      "full_title": "#T'CHERMILL!! by BADR MAN",
+      "url": "https://genius.com/Badr-man-tchermill-lyrics",
+      "release_date": "March 5, 2014",
+      "primary_artist_id": 303717,
+      "primary_artist_name": "BADR MAN",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 663282,
+      "title": "TIFLET ZAN9A",
+      "full_title": "TIFLET ZAN9A by BADR MAN",
+      "url": "https://genius.com/Badr-man-tiflet-zan9a-lyrics",
+      "release_date": "February 4, 2014",
+      "primary_artist_id": 303717,
+      "primary_artist_name": "BADR MAN",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

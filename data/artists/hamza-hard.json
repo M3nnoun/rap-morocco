@@ -1,0 +1,58 @@
+{
+  "name": "Hamza Hard",
+  "slug": "hamza-hard",
+  "artist_id": 1109967,
+  "artist_url": "https://genius.com/artists/Hamza-hard",
+  "song_count": 4,
+  "discovered_at": "2026-06-06T01:14:48.515952+00:00",
+  "songs": [
+    {
+      "song_id": 4307576,
+      "title": "Astronaute",
+      "full_title": "Astronaute by Hamza Hard (Ft. Zeronin)",
+      "url": "https://genius.com/Hamza-hard-astronaute-lyrics",
+      "release_date": "February 10, 2019",
+      "primary_artist_id": 1109967,
+      "primary_artist_name": "Hamza Hard",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3718929,
+      "title": "B-3",
+      "full_title": "B-3 by Hamza Hard (Ft. Dollypran & Selfmy)",
+      "url": "https://genius.com/Hamza-hard-b-3-lyrics",
+      "release_date": "April 28, 2018",
+      "primary_artist_id": 1109967,
+      "primary_artist_name": "Hamza Hard",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6477343,
+      "title": "Cicatrice",
+      "full_title": "Cicatrice by Dopage (Ft. Hamza Hard)",
+      "url": "https://genius.com/Dopage-cicatrice-lyrics",
+      "release_date": "April 3, 2018",
+      "primary_artist_id": 1178488,
+      "primary_artist_name": "Dopage",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3038427,
+      "title": "Jouj Ter9an",
+      "full_title": "Jouj Ter9an by Hamza Hard (Ft. Lbenj)",
+      "url": "https://genius.com/Hamza-hard-jouj-ter9an-lyrics",
+      "release_date": "July 20, 2016",
+      "primary_artist_id": 1109967,
+      "primary_artist_name": "Hamza Hard",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "name": "Shino",
+  "slug": "shino",
+  "artist_id": 3672858,
+  "artist_url": "https://genius.com/artists/Shino030",
+  "song_count": 10,
+  "discovered_at": "2026-06-07T01:07:20.050779+00:00",
+  "songs": [
+    {
+      "song_id": 11232995,
+      "title": "Weißwein",
+      "full_title": "Weißwein by Made, Vetlaney & Shino030 (Ft. Aj.mo (DEU))",
+      "url": "https://genius.com/Made-vetlaney-and-shino030-weiwein-lyrics",
+      "release_date": "December 20, 2024",
+      "primary_artist_id": 1980054,
+      "primary_artist_name": "Made",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 11140264,
+      "title": "Team Almo VS. Team Mowgli (Part 2 von 3)",
+      "full_title": "Team Almo VS. Team Mowgli (Part 2 von 3) by Made (Ft. 2kpurple, Alemanu, Almo.013, Kid Haris, Miki (DEU), Moel030, MOWGLI018, Pano, Shino030, Vetlaney & Xabur)",
+      "url": "https://genius.com/Made-team-almo-vs-team-mowgli-part-2-von-3-lyrics",
+      "release_date": "November 22, 2024",
+      "primary_artist_id": 1980054,
+      "primary_artist_name": "Made",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 11140265,
+      "title": "Team Almo VS. Team Mowgli (Part 3 von 3)",
+      "full_title": "Team Almo VS. Team Mowgli (Part 3 von 3) by Made (Ft. 2kpurple, Almo.013, Paro (DEU) & Shino030)",
+      "url": "https://genius.com/Made-team-almo-vs-team-mowgli-part-3-von-3-lyrics",
+      "release_date": "November 22, 2024",
+      "primary_artist_id": 1980054,
+      "primary_artist_name": "Made",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 11058037,
+      "title": "Blutbad",
+      "full_title": "Blutbad by Made, MOWGLI018 & Xabur (Ft. Aaj, Lazé (DEU), Miki (DEU), Moel030, Pano, Shino030 & VGCY)",
+      "url": "https://genius.com/Made-mowgli018-and-xabur-blutbad-lyrics",
+      "release_date": "October 27, 2024",
+      "primary_artist_id": 1980054,
+      "primary_artist_name": "Made",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 11031271,
+      "title": "Traum",
+      "full_title": "Traum by Made & Shino030",
+      "url": "https://genius.com/Made-and-shino030-traum-lyrics",
+      "release_date": "October 20, 2024",
+      "primary_artist_id": 1980054,
+      "primary_artist_name": "Made",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 10665396,
+      "title": "Tapp nicht in die Falle",
+      "full_title": "Tapp nicht in die Falle by Shino030",
+      "url": "https://genius.com/Shino030-tapp-nicht-in-die-falle-lyrics",
+      "release_date": "2024",
+      "primary_artist_id": 3672858,
+      "primary_artist_name": "Shino030",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 9902815,
+      "title": "Black Cabrio",
+      "full_title": "Black Cabrio by Shino030 (Ft. Moel030)",
+      "url": "https://genius.com/Shino030-black-cabrio-lyrics",
+      "release_date": "December 28, 2023",
+      "primary_artist_id": 3672858,
+      "primary_artist_name": "Shino030",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 9543825,
+      "title": "Halluzination",
+      "full_title": "Halluzination by Shino030",
+      "url": "https://genius.com/Shino030-halluzination-lyrics",
+      "release_date": "September 22, 2023",
+      "primary_artist_id": 3672858,
+      "primary_artist_name": "Shino030",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 10385390,
+      "title": "lichter flimmern",
+      "full_title": "lichter flimmern by Moel030 (Ft. Shino030)",
+      "url": "https://genius.com/Moel030-lichter-flimmern-lyrics",
+      "release_date": "September 1, 2022",
+      "primary_artist_id": 3682277,
+      "primary_artist_name": "Moel030",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 13452270,
+      "title": "8te Etage",
+      "full_title": "8te Etage by Shino030",
+      "url": "https://genius.com/Shino030-8te-etage-lyrics",
+      "release_date": null,
+      "primary_artist_id": 3672858,
+      "primary_artist_name": "Shino030",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

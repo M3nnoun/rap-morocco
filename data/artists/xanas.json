@@ -1,0 +1,34 @@
+{
+  "name": "Xanas",
+  "slug": "xanas",
+  "artist_id": 1845851,
+  "artist_url": "https://genius.com/artists/Xanas",
+  "song_count": 2,
+  "discovered_at": "2026-06-06T01:57:23.354208+00:00",
+  "songs": [
+    {
+      "song_id": 5319916,
+      "title": "Samantaki",
+      "full_title": "Samantaki by ILY (Ft. Furelise & Xanas)",
+      "url": "https://genius.com/Ily-samantaki-lyrics",
+      "release_date": "February 29, 2020",
+      "primary_artist_id": 1395663,
+      "primary_artist_name": "ILY",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4608098,
+      "title": "Segreteria",
+      "full_title": "Segreteria by Xanas (Ft. Mons)",
+      "url": "https://genius.com/Xanas-segreteria-lyrics",
+      "release_date": "May 2, 2019",
+      "primary_artist_id": 1845851,
+      "primary_artist_name": "Xanas",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

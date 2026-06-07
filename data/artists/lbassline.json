@@ -1,0 +1,70 @@
+{
+  "name": "L’Bassline",
+  "slug": "lbassline",
+  "artist_id": 2395572,
+  "artist_url": "https://genius.com/artists/Lbassline",
+  "song_count": 5,
+  "discovered_at": "2026-06-06T01:29:36.696551+00:00",
+  "songs": [
+    {
+      "song_id": 5995572,
+      "title": "Metamorphose",
+      "full_title": "Metamorphose by L'Bassline",
+      "url": "https://genius.com/Lbassline-metamorphose-lyrics",
+      "release_date": "August 1, 2016",
+      "primary_artist_id": 2395572,
+      "primary_artist_name": "L’Bassline",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5959455,
+      "title": "Phénol",
+      "full_title": "Phénol by L'Bassline",
+      "url": "https://genius.com/Lbassline-phenol-lyrics",
+      "release_date": "May 22, 2014",
+      "primary_artist_id": 2395572,
+      "primary_artist_name": "L’Bassline",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5989326,
+      "title": "Keep it Real",
+      "full_title": "Keep it Real by L'Bassline",
+      "url": "https://genius.com/Lbassline-keep-it-real-lyrics",
+      "release_date": "March 9, 2013",
+      "primary_artist_id": 2395572,
+      "primary_artist_name": "L’Bassline",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5997862,
+      "title": "Chayllah Systéme",
+      "full_title": "Chayllah Systéme by L'Bassline",
+      "url": "https://genius.com/Lbassline-chayllah-systeme-lyrics",
+      "release_date": "April 8, 2012",
+      "primary_artist_id": 2395572,
+      "primary_artist_name": "L’Bassline",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6013220,
+      "title": "Back to The Old",
+      "full_title": "Back to The Old by L'Bassline",
+      "url": "https://genius.com/Lbassline-back-to-the-old-lyrics",
+      "release_date": "February 5, 2012",
+      "primary_artist_id": 2395572,
+      "primary_artist_name": "L’Bassline",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

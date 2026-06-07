@@ -1,0 +1,22 @@
+{
+  "name": "Lgrad Ma3labali",
+  "slug": "lgrad-ma3labali",
+  "artist_id": 1265611,
+  "artist_url": "https://genius.com/artists/Lgrad",
+  "song_count": 1,
+  "discovered_at": "2026-06-07T00:14:47.190198+00:00",
+  "songs": [
+    {
+      "song_id": 3331582,
+      "title": "Ana Marocain",
+      "full_title": "Ana Marocain by Lgrad",
+      "url": "https://genius.com/Lgrad-ana-marocain-lyrics",
+      "release_date": "April 24, 2016",
+      "primary_artist_id": 1265611,
+      "primary_artist_name": "Lgrad",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

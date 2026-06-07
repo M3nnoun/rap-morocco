@@ -1,0 +1,106 @@
+{
+  "name": "Ryodan",
+  "slug": "ryodan",
+  "artist_id": 2498447,
+  "artist_url": "https://genius.com/artists/Ryodan",
+  "song_count": 8,
+  "discovered_at": "2026-06-06T01:43:30.215503+00:00",
+  "songs": [
+    {
+      "song_id": 10473208,
+      "title": "Sahi",
+      "full_title": "Sahi by Ryodan",
+      "url": "https://genius.com/Ryodan-sahi-lyrics",
+      "release_date": "February 13, 2022",
+      "primary_artist_id": 2498447,
+      "primary_artist_name": "Ryodan",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4909256,
+      "title": "Khayé",
+      "full_title": "Khayé by Ryodan",
+      "url": "https://genius.com/Ryodan-khaye-lyrics",
+      "release_date": "March 26, 2017",
+      "primary_artist_id": 2498447,
+      "primary_artist_name": "Ryodan",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3311999,
+      "title": "Wallah",
+      "full_title": "Wallah by Ryodan",
+      "url": "https://genius.com/Ryodan-wallah-lyrics",
+      "release_date": "January 9, 2016",
+      "primary_artist_id": 2498447,
+      "primary_artist_name": "Ryodan",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 10352702,
+      "title": "Ommi Lhanona",
+      "full_title": "Ommi Lhanona by Ryodan",
+      "url": "https://genius.com/Ryodan-ommi-lhanona-lyrics",
+      "release_date": "June 25, 2015",
+      "primary_artist_id": 2498447,
+      "primary_artist_name": "Ryodan",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 9918524,
+      "title": "Puff Puff Pass",
+      "full_title": "Puff Puff Pass by Ryodan",
+      "url": "https://genius.com/Ryodan-puff-puff-pass-lyrics",
+      "release_date": "January 17, 2015",
+      "primary_artist_id": 2498447,
+      "primary_artist_name": "Ryodan",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 10352694,
+      "title": "Fouaj",
+      "full_title": "Fouaj by Ryodan",
+      "url": "https://genius.com/Ryodan-fouaj-lyrics",
+      "release_date": "December 13, 2014",
+      "primary_artist_id": 2498447,
+      "primary_artist_name": "Ryodan",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 10352685,
+      "title": "Al Mighwar",
+      "full_title": "Al Mighwar by Ryodan",
+      "url": "https://genius.com/Ryodan-al-mighwar-lyrics",
+      "release_date": "August 24, 2014",
+      "primary_artist_id": 2498447,
+      "primary_artist_name": "Ryodan",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 10352670,
+      "title": "80KG",
+      "full_title": "80KG by Ryodan",
+      "url": "https://genius.com/Ryodan-80kg-lyrics",
+      "release_date": "April 12, 2014",
+      "primary_artist_id": 2498447,
+      "primary_artist_name": "Ryodan",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

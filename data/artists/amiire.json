@@ -1,0 +1,22 @@
+{
+  "name": "Amiire",
+  "slug": "amiire",
+  "artist_id": 1256752,
+  "artist_url": "https://genius.com/artists/Amiire",
+  "song_count": 1,
+  "discovered_at": "2026-06-06T01:02:15.768814+00:00",
+  "songs": [
+    {
+      "song_id": 3311562,
+      "title": "Tri9 Rap",
+      "full_title": "Tri9 Rap by Amiire",
+      "url": "https://genius.com/Amiire-tri9-rap-lyrics",
+      "release_date": "April 11, 2015",
+      "primary_artist_id": 1256752,
+      "primary_artist_name": "Amiire",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

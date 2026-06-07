@@ -1,0 +1,130 @@
+{
+  "name": "Crazy man",
+  "slug": "crazy-man",
+  "artist_id": 1243366,
+  "artist_url": "https://genius.com/artists/Crazy-man",
+  "song_count": 10,
+  "discovered_at": "2026-06-06T01:07:27.263737+00:00",
+  "songs": [
+    {
+      "song_id": 5810423,
+      "title": "Dépression",
+      "full_title": "Dépression by Crazy Man",
+      "url": "https://genius.com/Crazy-man-depression-lyrics",
+      "release_date": "July 25, 2020",
+      "primary_artist_id": 1243366,
+      "primary_artist_name": "Crazy Man",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5467288,
+      "title": "Chaque Fois",
+      "full_title": "Chaque Fois by Crazy Man",
+      "url": "https://genius.com/Crazy-man-chaque-fois-lyrics",
+      "release_date": "April 15, 2020",
+      "primary_artist_id": 1243366,
+      "primary_artist_name": "Crazy Man",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5205795,
+      "title": "Price",
+      "full_title": "Price by Crazy Man",
+      "url": "https://genius.com/Crazy-man-price-lyrics",
+      "release_date": "January 24, 2020",
+      "primary_artist_id": 1243366,
+      "primary_artist_name": "Crazy Man",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4942872,
+      "title": "Tendance 4",
+      "full_title": "Tendance 4 by Crazy Man",
+      "url": "https://genius.com/Crazy-man-tendance-4-lyrics",
+      "release_date": "October 12, 2019",
+      "primary_artist_id": 1243366,
+      "primary_artist_name": "Crazy Man",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4379093,
+      "title": "OLD UP 2",
+      "full_title": "OLD UP 2 by The S (FRA) (Ft. Crazy Man, Demon 324, DH (MAR), Dini CB4, Mester Alae, Moro, Snaik, Tflow, Triuu, West & Zeroten)",
+      "url": "https://genius.com/The-s-fra-old-up-2-lyrics",
+      "release_date": "March 8, 2019",
+      "primary_artist_id": 479473,
+      "primary_artist_name": "The S (FRA)",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4067357,
+      "title": "Maimkench",
+      "full_title": "Maimkench by Crazy Man",
+      "url": "https://genius.com/Crazy-man-maimkench-lyrics",
+      "release_date": "October 26, 2018",
+      "primary_artist_id": 1243366,
+      "primary_artist_name": "Crazy Man",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3284176,
+      "title": "Perdu",
+      "full_title": "Perdu by Crazy Man",
+      "url": "https://genius.com/Crazy-man-perdu-lyrics",
+      "release_date": "October 29, 2017",
+      "primary_artist_id": 1243366,
+      "primary_artist_name": "Crazy Man",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3282741,
+      "title": "Brazzers",
+      "full_title": "Brazzers by Crazy Man",
+      "url": "https://genius.com/Crazy-man-brazzers-lyrics",
+      "release_date": "August 13, 2017",
+      "primary_artist_id": 1243366,
+      "primary_artist_name": "Crazy Man",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3282989,
+      "title": "Jouj Talqat",
+      "full_title": "Jouj Talqat by Crazy Man",
+      "url": "https://genius.com/Crazy-man-jouj-talqat-lyrics",
+      "release_date": "April 8, 2017",
+      "primary_artist_id": 1243366,
+      "primary_artist_name": "Crazy Man",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3590634,
+      "title": "Freestyle (Allo Lacage #2) [ZBAT]",
+      "full_title": "Freestyle (Allo Lacage #2) [ZBAT] by Mr Crazy (Ft. Crazy Man)",
+      "url": "https://genius.com/Mr-crazy-freestyle-allo-lacage-2-zbat-lyrics",
+      "release_date": "December 24, 2016",
+      "primary_artist_id": 248345,
+      "primary_artist_name": "Mr Crazy",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

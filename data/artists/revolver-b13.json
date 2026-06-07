@@ -1,0 +1,22 @@
+{
+  "name": "Revolver B13",
+  "slug": "revolver-b13",
+  "artist_id": 468158,
+  "artist_url": "https://genius.com/artists/Revolver-b13",
+  "song_count": 1,
+  "discovered_at": "2026-06-06T01:43:13.230205+00:00",
+  "songs": [
+    {
+      "song_id": 2028652,
+      "title": "Derbi",
+      "full_title": "Derbi by REVOLVER B13",
+      "url": "https://genius.com/Revolver-b13-derbi-lyrics",
+      "release_date": "May 26, 2015",
+      "primary_artist_id": 468158,
+      "primary_artist_name": "REVOLVER B13",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

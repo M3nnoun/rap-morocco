@@ -1,0 +1,34 @@
+{
+  "name": "LCalm",
+  "slug": "lcalm",
+  "artist_id": 1394877,
+  "artist_url": "https://genius.com/artists/Lcalm",
+  "song_count": 2,
+  "discovered_at": "2026-06-06T01:29:53.120033+00:00",
+  "songs": [
+    {
+      "song_id": 3528834,
+      "title": "Kan Kmi",
+      "full_title": "Kan Kmi by ASYZ (Ft. Lcalm, Rojo Ldrs, Sad Jim, Snake Ldrs & Viking Ldrs)",
+      "url": "https://genius.com/Asyz-kan-kmi-lyrics",
+      "release_date": "February 10, 2018",
+      "primary_artist_id": 1197792,
+      "primary_artist_name": "ASYZ",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3529027,
+      "title": "Iferfer Trap",
+      "full_title": "Iferfer Trap by Lcalm (Ft. Viking Ldrs)",
+      "url": "https://genius.com/Lcalm-iferfer-trap-lyrics",
+      "release_date": "October 7, 2017",
+      "primary_artist_id": 1394877,
+      "primary_artist_name": "Lcalm",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

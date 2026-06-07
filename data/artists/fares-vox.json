@@ -1,0 +1,142 @@
+{
+  "name": "Fares Vox",
+  "slug": "fares-vox",
+  "artist_id": 1845884,
+  "artist_url": "https://genius.com/artists/Mol-mic",
+  "song_count": 11,
+  "discovered_at": "2026-06-06T23:59:21.431717+00:00",
+  "songs": [
+    {
+      "song_id": 7334710,
+      "title": "L7ridologie",
+      "full_title": "L7ridologie by Mol Mic",
+      "url": "https://genius.com/Mol-mic-l7ridologie-lyrics",
+      "release_date": "October 20, 2021",
+      "primary_artist_id": 1845884,
+      "primary_artist_name": "Mol Mic",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5964170,
+      "title": "Da7iya",
+      "full_title": "Da7iya by Mol Mic",
+      "url": "https://genius.com/Mol-mic-da7iya-lyrics",
+      "release_date": "August 14, 2021",
+      "primary_artist_id": 1845884,
+      "primary_artist_name": "Mol Mic",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4774184,
+      "title": "Zoom Zoom",
+      "full_title": "Zoom Zoom by Mol Mic",
+      "url": "https://genius.com/Mol-mic-zoom-zoom-lyrics",
+      "release_date": "August 9, 2019",
+      "primary_artist_id": 1845884,
+      "primary_artist_name": "Mol Mic",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4611396,
+      "title": "L3echra",
+      "full_title": "L3echra by Gnawi (Ft. Mol Mic)",
+      "url": "https://genius.com/Gnawi-l3echra-lyrics",
+      "release_date": "June 5, 2019",
+      "primary_artist_id": 1231933,
+      "primary_artist_name": "Gnawi",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4608580,
+      "title": "Rapologie",
+      "full_title": "Rapologie by Mol Mic",
+      "url": "https://genius.com/Mol-mic-rapologie-lyrics",
+      "release_date": "December 8, 2018",
+      "primary_artist_id": 1845884,
+      "primary_artist_name": "Mol Mic",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4608561,
+      "title": "Hit Man",
+      "full_title": "Hit Man by Mol Mic",
+      "url": "https://genius.com/Mol-mic-hit-man-lyrics",
+      "release_date": "April 20, 2018",
+      "primary_artist_id": 1845884,
+      "primary_artist_name": "Mol Mic",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4608177,
+      "title": "3 Points",
+      "full_title": "3 Points by Mol Mic",
+      "url": "https://genius.com/Mol-mic-3-points-lyrics",
+      "release_date": "January 29, 2018",
+      "primary_artist_id": 1845884,
+      "primary_artist_name": "Mol Mic",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4608533,
+      "title": "Jeda",
+      "full_title": "Jeda by Mol Mic",
+      "url": "https://genius.com/Mol-mic-jeda-lyrics",
+      "release_date": "November 30, 2017",
+      "primary_artist_id": 1845884,
+      "primary_artist_name": "Mol Mic",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4608517,
+      "title": "Stay True",
+      "full_title": "Stay True by Mol Mic (Ft. Hajar Sadidi)",
+      "url": "https://genius.com/Mol-mic-stay-true-lyrics",
+      "release_date": "July 8, 2017",
+      "primary_artist_id": 1845884,
+      "primary_artist_name": "Mol Mic",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4608287,
+      "title": "True Story",
+      "full_title": "True Story by Mol Mic (Ft. Gnawi)",
+      "url": "https://genius.com/Mol-mic-true-story-lyrics",
+      "release_date": "April 5, 2017",
+      "primary_artist_id": 1845884,
+      "primary_artist_name": "Mol Mic",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4608225,
+      "title": "Nti Li Liya",
+      "full_title": "Nti Li Liya by Mol Mic (Ft. Samid Ghailan)",
+      "url": "https://genius.com/Mol-mic-nti-li-liya-lyrics",
+      "release_date": "August 11, 2013",
+      "primary_artist_id": 1845884,
+      "primary_artist_name": "Mol Mic",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

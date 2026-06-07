@@ -1,0 +1,130 @@
+{
+  "name": "Asmae",
+  "slug": "asmae",
+  "artist_id": 2351710,
+  "artist_url": "https://genius.com/artists/Asmae",
+  "song_count": 10,
+  "discovered_at": "2026-06-06T01:03:23.350093+00:00",
+  "songs": [
+    {
+      "song_id": 11274006,
+      "title": "Soft Girl",
+      "full_title": "Soft Girl by Asmae",
+      "url": "https://genius.com/Asmae-soft-girl-lyrics",
+      "release_date": "August 21, 2024",
+      "primary_artist_id": 2351710,
+      "primary_artist_name": "Asmae",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 10590273,
+      "title": "S7aba",
+      "full_title": "S7aba by Asmae",
+      "url": "https://genius.com/Asmae-s7aba-lyrics",
+      "release_date": "June 28, 2024",
+      "primary_artist_id": 2351710,
+      "primary_artist_name": "Asmae",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 10317414,
+      "title": "Lila",
+      "full_title": "Lila by Asmae",
+      "url": "https://genius.com/Asmae-lila-lyrics",
+      "release_date": "April 24, 2024",
+      "primary_artist_id": 2351710,
+      "primary_artist_name": "Asmae",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 9012057,
+      "title": "B3ida (Remix)",
+      "full_title": "B3ida (Remix) by SKRTRABK - سكرت",
+      "url": "https://genius.com/Skrtrabk-b3ida-remix-lyrics",
+      "release_date": "August 18, 2021",
+      "primary_artist_id": 4059649,
+      "primary_artist_name": "SKRTRABK - سكرت",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6410308,
+      "title": "All I Need",
+      "full_title": "All I Need by Asmae",
+      "url": "https://genius.com/Asmae-all-i-need-lyrics",
+      "release_date": "January 22, 2021",
+      "primary_artist_id": 2351710,
+      "primary_artist_name": "Asmae",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6340070,
+      "title": "Mgwani",
+      "full_title": "Mgwani by Inkonnu (Ft. Asmae)",
+      "url": "https://genius.com/Inkonnu-mgwani-lyrics",
+      "release_date": "January 1, 2021",
+      "primary_artist_id": 983744,
+      "primary_artist_name": "Inkonnu",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6332257,
+      "title": "Khyali",
+      "full_title": "Khyali by Asmae",
+      "url": "https://genius.com/Asmae-khyali-lyrics",
+      "release_date": "December 31, 2020",
+      "primary_artist_id": 2351710,
+      "primary_artist_name": "Asmae",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6002813,
+      "title": "Tayer",
+      "full_title": "Tayer by Asmae",
+      "url": "https://genius.com/Asmae-tayer-lyrics",
+      "release_date": "September 27, 2020",
+      "primary_artist_id": 2351710,
+      "primary_artist_name": "Asmae",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5848171,
+      "title": "First",
+      "full_title": "First by Asmae",
+      "url": "https://genius.com/Asmae-first-lyrics",
+      "release_date": "August 7, 2020",
+      "primary_artist_id": 2351710,
+      "primary_artist_name": "Asmae",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5848144,
+      "title": "Libre Arbitre",
+      "full_title": "Libre Arbitre by Asmae",
+      "url": "https://genius.com/Asmae-libre-arbitre-lyrics",
+      "release_date": "May 4, 2020",
+      "primary_artist_id": 2351710,
+      "primary_artist_name": "Asmae",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

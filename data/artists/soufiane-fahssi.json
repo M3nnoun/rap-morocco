@@ -1,0 +1,58 @@
+{
+  "name": "Soufiane fahssi",
+  "slug": "soufiane-fahssi",
+  "artist_id": 1190135,
+  "artist_url": "https://genius.com/artists/Soufiane-fahssi",
+  "song_count": 4,
+  "discovered_at": "2026-06-06T01:49:56.689675+00:00",
+  "songs": [
+    {
+      "song_id": 4406445,
+      "title": "Freestyle Zepek",
+      "full_title": "Freestyle Zepek by Der'k BNJ",
+      "url": "https://genius.com/Derk-bnj-freestyle-zepek-lyrics",
+      "release_date": "March 12, 2019",
+      "primary_artist_id": 1699872,
+      "primary_artist_name": "Der’k BNJ",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4235788,
+      "title": "Pecho",
+      "full_title": "Pecho by Der'k BNJ",
+      "url": "https://genius.com/Derk-bnj-pecho-lyrics",
+      "release_date": "January 13, 2019",
+      "primary_artist_id": 1699872,
+      "primary_artist_name": "Der’k BNJ",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3236191,
+      "title": "Pablo",
+      "full_title": "Pablo by ElGrandeToto",
+      "url": "https://genius.com/Elgrandetoto-pablo-lyrics",
+      "release_date": "September 14, 2017",
+      "primary_artist_id": 1073333,
+      "primary_artist_name": "ElGrandeToto",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3185217,
+      "title": "Smou7at",
+      "full_title": "Smou7at by ElGrandeToto",
+      "url": "https://genius.com/Elgrandetoto-smou7at-lyrics",
+      "release_date": "August 5, 2017",
+      "primary_artist_id": 1073333,
+      "primary_artist_name": "ElGrandeToto",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

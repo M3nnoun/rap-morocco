@@ -1,0 +1,142 @@
+{
+  "name": "Spoo Pow",
+  "slug": "spoo-pow",
+  "artist_id": 634243,
+  "artist_url": "https://genius.com/artists/Spoo-pow",
+  "song_count": 11,
+  "discovered_at": "2026-06-06T01:49:30.973466+00:00",
+  "songs": [
+    {
+      "song_id": 12087595,
+      "title": "KILL STREAK",
+      "full_title": "KILL STREAK by Fl!xu (Ft. Spoo Pow)",
+      "url": "https://genius.com/Fl-xu-kill-streak-lyrics",
+      "release_date": "July 1, 2025",
+      "primary_artist_id": 4500418,
+      "primary_artist_name": "Fl!xu",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6250705,
+      "title": "Validé",
+      "full_title": "Validé by Lferda (Ft. Spoo Pow)",
+      "url": "https://genius.com/Lferda-valide-lyrics",
+      "release_date": "February 15, 2021",
+      "primary_artist_id": 1116768,
+      "primary_artist_name": "Lferda",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3268751,
+      "title": "Wayeeh",
+      "full_title": "Wayeeh by Spoo Pow",
+      "url": "https://genius.com/Spoo-pow-wayeeh-lyrics",
+      "release_date": "April 9, 2016",
+      "primary_artist_id": 634243,
+      "primary_artist_name": "Spoo Pow",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3268575,
+      "title": "Swaken",
+      "full_title": "Swaken by Spoo Pow",
+      "url": "https://genius.com/Spoo-pow-swaken-lyrics",
+      "release_date": "March 26, 2016",
+      "primary_artist_id": 634243,
+      "primary_artist_name": "Spoo Pow",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5893125,
+      "title": "7izbollah",
+      "full_title": "7izbollah by Moro (Ft. MB1 & Spoo Pow)",
+      "url": "https://genius.com/Moro-7izbollah-lyrics",
+      "release_date": "October 19, 2015",
+      "primary_artist_id": 1056519,
+      "primary_artist_name": "Moro",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3268593,
+      "title": "Mat7awlch",
+      "full_title": "Mat7awlch by Spoo Pow",
+      "url": "https://genius.com/Spoo-pow-mat7awlch-lyrics",
+      "release_date": "July 27, 2015",
+      "primary_artist_id": 634243,
+      "primary_artist_name": "Spoo Pow",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3511709,
+      "title": "Wast Dlam",
+      "full_title": "Wast Dlam by Spoo Pow (Ft. 7-Toun)",
+      "url": "https://genius.com/Spoo-pow-wast-dlam-lyrics",
+      "release_date": "March 21, 2015",
+      "primary_artist_id": 634243,
+      "primary_artist_name": "Spoo Pow",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2414141,
+      "title": "خــليني نـنسا | Khalini nnsa",
+      "full_title": "خــليني نـنسا | Khalini nnsa by Spoo Pow",
+      "url": "https://genius.com/Spoo-pow-khalini-nnsa-lyrics",
+      "release_date": "January 1, 2015",
+      "primary_artist_id": 634243,
+      "primary_artist_name": "Spoo Pow",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 11743581,
+      "title": "Sérom",
+      "full_title": "Sérom by Spoo Pow",
+      "url": "https://genius.com/Spoo-pow-serom-lyrics",
+      "release_date": "January 1, 2015",
+      "primary_artist_id": 634243,
+      "primary_artist_name": "Spoo Pow",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5102110,
+      "title": "Jamais Nkon 3abad",
+      "full_title": "Jamais Nkon 3abad by Spoo Pow",
+      "url": "https://genius.com/Spoo-pow-jamais-nkon-3abad-lyrics",
+      "release_date": "January 25, 2014",
+      "primary_artist_id": 634243,
+      "primary_artist_name": "Spoo Pow",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3547793,
+      "title": "Ka3i Omachi Farhan",
+      "full_title": "Ka3i Omachi Farhan by MB1",
+      "url": "https://genius.com/Mb1-ka3i-omachi-farhan-lyrics",
+      "release_date": "April 19, 2012",
+      "primary_artist_id": 1403052,
+      "primary_artist_name": "MB1",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

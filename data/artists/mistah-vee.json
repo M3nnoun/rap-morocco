@@ -1,0 +1,106 @@
+{
+  "name": "Mistah-Vee",
+  "slug": "mistah-vee",
+  "artist_id": 36989,
+  "artist_url": "https://genius.com/artists/Mistah-vee",
+  "song_count": 8,
+  "discovered_at": "2026-06-06T01:36:21.467507+00:00",
+  "songs": [
+    {
+      "song_id": 4673792,
+      "title": "Paris",
+      "full_title": "Paris by Mistah Vee",
+      "url": "https://genius.com/Mistah-vee-paris-lyrics",
+      "release_date": "July 2, 2019",
+      "primary_artist_id": 36989,
+      "primary_artist_name": "Mistah Vee",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5476614,
+      "title": "Les mêmes histoires",
+      "full_title": "Les mêmes histoires by RapBoY (Ft. Mistah Vee)",
+      "url": "https://genius.com/Rapboy-les-memes-histoires-lyrics",
+      "release_date": "January 3, 2019",
+      "primary_artist_id": 2197385,
+      "primary_artist_name": "RapBoY",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5476236,
+      "title": "La Vida Machi Loca",
+      "full_title": "La Vida Machi Loca by RapBoY (Ft. Mistah Vee & RaiDLyriK)",
+      "url": "https://genius.com/Rapboy-la-vida-machi-loca-lyrics",
+      "release_date": "December 31, 2018",
+      "primary_artist_id": 2197385,
+      "primary_artist_name": "RapBoY",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3681073,
+      "title": "Makaynch",
+      "full_title": "Makaynch by Mistah Vee",
+      "url": "https://genius.com/Mistah-vee-makaynch-lyrics",
+      "release_date": "April 27, 2018",
+      "primary_artist_id": 36989,
+      "primary_artist_name": "Mistah Vee",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3276215,
+      "title": "In My City",
+      "full_title": "In My City by Mistah Vee",
+      "url": "https://genius.com/Mistah-vee-in-my-city-lyrics",
+      "release_date": "August 6, 2016",
+      "primary_artist_id": 36989,
+      "primary_artist_name": "Mistah Vee",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 114291,
+      "title": "Wa9i3i ( o Dial Bessa7)",
+      "full_title": "Wa9i3i ( o Dial Bessa7) by Talal.c (Ft. Mistah Vee)",
+      "url": "https://genius.com/Talalc-wa9i3i-o-dial-bessa7-lyrics",
+      "release_date": "February 2, 2013",
+      "primary_artist_id": 24723,
+      "primary_artist_name": "Talal.c",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3263822,
+      "title": "Casa",
+      "full_title": "Casa by V-Mic (Ft. Bizz2Risk)",
+      "url": "https://genius.com/V-mic-casa-lyrics",
+      "release_date": "January 1, 2006",
+      "primary_artist_id": 1233053,
+      "primary_artist_name": "V-Mic",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 11341958,
+      "title": "COOL CITY TALES",
+      "full_title": "COOL CITY TALES by BEN PENSMITH",
+      "url": "https://genius.com/Ben-pensmith-cool-city-tales-lyrics",
+      "release_date": null,
+      "primary_artist_id": 977603,
+      "primary_artist_name": "BEN PENSMITH",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

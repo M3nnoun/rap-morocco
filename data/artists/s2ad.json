@@ -1,0 +1,22 @@
+{
+  "name": "S2ad",
+  "slug": "s2ad",
+  "artist_id": 1216798,
+  "artist_url": "https://genius.com/artists/S2ad",
+  "song_count": 1,
+  "discovered_at": "2026-06-06T01:43:34.509543+00:00",
+  "songs": [
+    {
+      "song_id": 3234026,
+      "title": "Mawara2 12H",
+      "full_title": "Mawara2 12H by Hablo (Ft. S2AD)",
+      "url": "https://genius.com/Hablo-mawara2-12h-lyrics",
+      "release_date": "December 27, 2009",
+      "primary_artist_id": 470137,
+      "primary_artist_name": "Hablo",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

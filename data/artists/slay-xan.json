@@ -1,0 +1,22 @@
+{
+  "name": "SLAY XAN",
+  "slug": "slay-xan",
+  "artist_id": 2968913,
+  "artist_url": "https://genius.com/artists/Slay-xan",
+  "song_count": 1,
+  "discovered_at": "2026-06-06T01:48:24.735191+00:00",
+  "songs": [
+    {
+      "song_id": 7436304,
+      "title": "Occultism",
+      "full_title": "Occultism by Youss45 (Ft. Don Bigg)",
+      "url": "https://genius.com/Youss45-occultism-lyrics",
+      "release_date": "November 26, 2021",
+      "primary_artist_id": 323269,
+      "primary_artist_name": "Youss45",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

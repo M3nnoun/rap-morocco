@@ -1,0 +1,82 @@
+{
+  "name": "3oka Mr Key",
+  "slug": "3oka-mr-key",
+  "artist_id": 1276443,
+  "artist_url": "https://genius.com/artists/3oka-mrkey",
+  "song_count": 6,
+  "discovered_at": "2026-06-06T00:57:58.733426+00:00",
+  "songs": [
+    {
+      "song_id": 6726357,
+      "title": "3oka - 16 L’Mic Check",
+      "full_title": "3oka - 16 L’Mic Check by 3oka MrKey",
+      "url": "https://genius.com/3oka-mrkey-3oka-16-lmic-check-lyrics",
+      "release_date": "April 20, 2021",
+      "primary_artist_id": 1276443,
+      "primary_artist_name": "3oka MrKey",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6826127,
+      "title": "Hani w Hanta (Remix)",
+      "full_title": "Hani w Hanta (Remix) by Jeka (Ft. 3oka MrKey, DJ Sim-H & Nessyou)",
+      "url": "https://genius.com/Jeka-hani-w-hanta-remix-lyrics",
+      "release_date": "April 10, 2021",
+      "primary_artist_id": 246952,
+      "primary_artist_name": "Jeka",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6933454,
+      "title": "Hani w Hanta",
+      "full_title": "Hani w Hanta by Jeka (Ft. 3oka MrKey)",
+      "url": "https://genius.com/Jeka-hani-w-hanta-lyrics",
+      "release_date": "January 27, 2021",
+      "primary_artist_id": 246952,
+      "primary_artist_name": "Jeka",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4604451,
+      "title": "3oka MrKey - #OkWaitChallenge",
+      "full_title": "3oka MrKey - #OkWaitChallenge by 3oka MrKey",
+      "url": "https://genius.com/3oka-mrkey-3oka-mrkey-okwaitchallenge-lyrics",
+      "release_date": "June 3, 2019",
+      "primary_artist_id": 1276443,
+      "primary_artist_name": "3oka MrKey",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3353917,
+      "title": "SIGMA",
+      "full_title": "SIGMA by 3oka MrKey",
+      "url": "https://genius.com/3oka-mrkey-sigma-lyrics",
+      "release_date": "February 6, 2017",
+      "primary_artist_id": 1276443,
+      "primary_artist_name": "3oka MrKey",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3353911,
+      "title": "Just Listen",
+      "full_title": "Just Listen by 3oka MrKey",
+      "url": "https://genius.com/3oka-mrkey-just-listen-lyrics",
+      "release_date": "March 30, 2016",
+      "primary_artist_id": 1276443,
+      "primary_artist_name": "3oka MrKey",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

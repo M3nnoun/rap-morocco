@@ -1,0 +1,34 @@
+{
+  "name": "Brako",
+  "slug": "brako",
+  "artist_id": 1429747,
+  "artist_url": "https://genius.com/artists/Brako",
+  "song_count": 2,
+  "discovered_at": "2026-06-06T01:05:19.524442+00:00",
+  "songs": [
+    {
+      "song_id": 3589485,
+      "title": "Mot De Passe",
+      "full_title": "Mot De Passe by Moro (Ft. Brako)",
+      "url": "https://genius.com/Moro-mot-de-passe-lyrics",
+      "release_date": "February 2, 2018",
+      "primary_artist_id": 1056519,
+      "primary_artist_name": "Moro",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5736065,
+      "title": "Surcis",
+      "full_title": "Surcis by Moro (Ft. Brako & Stoor)",
+      "url": "https://genius.com/Moro-surcis-lyrics",
+      "release_date": "September 24, 2016",
+      "primary_artist_id": 1056519,
+      "primary_artist_name": "Moro",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

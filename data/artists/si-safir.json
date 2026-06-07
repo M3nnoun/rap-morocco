@@ -1,0 +1,58 @@
+{
+  "name": "Si Safir",
+  "slug": "si-safir",
+  "artist_id": 396026,
+  "artist_url": "https://genius.com/artists/Si-safir",
+  "song_count": 4,
+  "discovered_at": "2026-06-06T01:47:23.214009+00:00",
+  "songs": [
+    {
+      "song_id": 5989102,
+      "title": "CATATUMBO",
+      "full_title": "CATATUMBO by OUTZIDER (Ft. SI SAFIR)",
+      "url": "https://genius.com/Outzider-catatumbo-lyrics",
+      "release_date": "September 24, 2020",
+      "primary_artist_id": 2405386,
+      "primary_artist_name": "OUTZIDER",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3758823,
+      "title": "KAI ZEN",
+      "full_title": "KAI ZEN by SI SAFIR",
+      "url": "https://genius.com/Si-safir-kai-zen-lyrics",
+      "release_date": "June 2, 2018",
+      "primary_artist_id": 396026,
+      "primary_artist_name": "SI SAFIR",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3100347,
+      "title": "SUPERMAN",
+      "full_title": "SUPERMAN by SI SAFIR",
+      "url": "https://genius.com/Si-safir-superman-lyrics",
+      "release_date": "May 25, 2017",
+      "primary_artist_id": 396026,
+      "primary_artist_name": "SI SAFIR",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 1781943,
+      "title": "NIFA9 MOSSI9I",
+      "full_title": "NIFA9 MOSSI9I by SI SAFIR",
+      "url": "https://genius.com/Si-safir-nifa9-mossi9i-lyrics",
+      "release_date": "May 2, 2015",
+      "primary_artist_id": 396026,
+      "primary_artist_name": "SI SAFIR",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

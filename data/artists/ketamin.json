@@ -1,0 +1,130 @@
+{
+  "name": "Ketamin",
+  "slug": "ketamin",
+  "artist_id": 2049772,
+  "artist_url": "https://genius.com/artists/Ketamin",
+  "song_count": 10,
+  "discovered_at": "2026-06-06T01:27:42.953492+00:00",
+  "songs": [
+    {
+      "song_id": 12294818,
+      "title": "CERBERUS",
+      "full_title": "CERBERUS by Ketamin (Ft. Bermuda (MAR) & Pause Flow)",
+      "url": "https://genius.com/Ketamin-cerberus-lyrics",
+      "release_date": "August 16, 2025",
+      "primary_artist_id": 2049772,
+      "primary_artist_name": "Ketamin",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 12447910,
+      "title": "Shalom",
+      "full_title": "Shalom by Ketamin",
+      "url": "https://genius.com/Ketamin-shalom-lyrics",
+      "release_date": "February 7, 2025",
+      "primary_artist_id": 2049772,
+      "primary_artist_name": "Ketamin",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 12447907,
+      "title": "Propaganda",
+      "full_title": "Propaganda by Ketamin (Ft. Labsent)",
+      "url": "https://genius.com/Ketamin-propaganda-lyrics",
+      "release_date": "February 7, 2025",
+      "primary_artist_id": 2049772,
+      "primary_artist_name": "Ketamin",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 12447864,
+      "title": "Réviel",
+      "full_title": "Réviel by Ketamin",
+      "url": "https://genius.com/Ketamin-reviel-lyrics",
+      "release_date": "February 7, 2025",
+      "primary_artist_id": 2049772,
+      "primary_artist_name": "Ketamin",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 12447895,
+      "title": "Nostalgie",
+      "full_title": "Nostalgie by Ketamin (Ft. Mister One)",
+      "url": "https://genius.com/Ketamin-nostalgie-lyrics",
+      "release_date": "February 7, 2025",
+      "primary_artist_id": 2049772,
+      "primary_artist_name": "Ketamin",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 12447901,
+      "title": "HOLA",
+      "full_title": "HOLA by Ketamin",
+      "url": "https://genius.com/Ketamin-hola-lyrics",
+      "release_date": "February 7, 2025",
+      "primary_artist_id": 2049772,
+      "primary_artist_name": "Ketamin",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 12447826,
+      "title": "GIN",
+      "full_title": "GIN by Ketamin",
+      "url": "https://genius.com/Ketamin-gin-lyrics",
+      "release_date": "February 7, 2025",
+      "primary_artist_id": 2049772,
+      "primary_artist_name": "Ketamin",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 12448034,
+      "title": "9ORBAN",
+      "full_title": "9ORBAN by Ketamin",
+      "url": "https://genius.com/Ketamin-9orban-lyrics",
+      "release_date": "November 6, 2024",
+      "primary_artist_id": 2049772,
+      "primary_artist_name": "Ketamin",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6588432,
+      "title": "Rurale",
+      "full_title": "Rurale by Ketamin",
+      "url": "https://genius.com/Ketamin-rurale-lyrics",
+      "release_date": "May 1, 2019",
+      "primary_artist_id": 2049772,
+      "primary_artist_name": "Ketamin",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5109582,
+      "title": "RETRIBUTION",
+      "full_title": "RETRIBUTION by Ketamin",
+      "url": "https://genius.com/Ketamin-retribution-lyrics",
+      "release_date": "May 16, 2018",
+      "primary_artist_id": 2049772,
+      "primary_artist_name": "Ketamin",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

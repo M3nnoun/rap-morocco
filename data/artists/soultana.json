@@ -1,0 +1,58 @@
+{
+  "name": "Soultana",
+  "slug": "soultana",
+  "artist_id": 341620,
+  "artist_url": "https://genius.com/artists/Soultana",
+  "song_count": 4,
+  "discovered_at": "2026-06-06T01:48:16.173830+00:00",
+  "songs": [
+    {
+      "song_id": 3217270,
+      "title": "35:28",
+      "full_title": "35:28 by Soultana",
+      "url": "https://genius.com/Soultana-35-28-lyrics",
+      "release_date": "August 30, 2017",
+      "primary_artist_id": 341620,
+      "primary_artist_name": "Soultana",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 736629,
+      "title": "L’Match",
+      "full_title": "L'Match by Bawss (Ft. Mo-Beazy & Soultana)",
+      "url": "https://genius.com/Bawss-lmatch-lyrics",
+      "release_date": "December 7, 2014",
+      "primary_artist_id": 341622,
+      "primary_artist_name": "Bawss",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2404421,
+      "title": "Sawt Nsaa",
+      "full_title": "Sawt Nsaa by Soultana",
+      "url": "https://genius.com/Soultana-sawt-nsaa-lyrics",
+      "release_date": "January 1, 2010",
+      "primary_artist_id": 341620,
+      "primary_artist_name": "Soultana",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4730584,
+      "title": "Maghrebya",
+      "full_title": "Maghrebya by Tigresse Flow",
+      "url": "https://genius.com/Tigresse-flow-maghrebya-lyrics",
+      "release_date": "2008",
+      "primary_artist_id": 1897499,
+      "primary_artist_name": "Tigresse Flow",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

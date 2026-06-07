@@ -1,0 +1,106 @@
+{
+  "name": "Abdou",
+  "slug": "abdou",
+  "artist_id": 56339,
+  "artist_url": "https://genius.com/artists/Abdou",
+  "song_count": 8,
+  "discovered_at": "2026-06-06T01:00:54.006894+00:00",
+  "songs": [
+    {
+      "song_id": 4338035,
+      "title": "Be U",
+      "full_title": "Be U by Abdou",
+      "url": "https://genius.com/Abdou-be-u-lyrics",
+      "release_date": "February 12, 2019",
+      "primary_artist_id": 56339,
+      "primary_artist_name": "Abdou",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4337997,
+      "title": "Don’t Make Me Leave",
+      "full_title": "Don't Make Me Leave by Abdou",
+      "url": "https://genius.com/Abdou-dont-make-me-leave-lyrics",
+      "release_date": "November 27, 2018",
+      "primary_artist_id": 56339,
+      "primary_artist_name": "Abdou",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3541691,
+      "title": "Thuggin",
+      "full_title": "Thuggin by Foggieraw (Ft. Abdou & Mannywellz)",
+      "url": "https://genius.com/Foggieraw-thuggin-lyrics",
+      "release_date": "March 2, 2018",
+      "primary_artist_id": 1004915,
+      "primary_artist_name": "Foggieraw",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3121941,
+      "title": "Pretty Brown Face",
+      "full_title": "Pretty Brown Face by Foggieraw (Ft. Abdou)",
+      "url": "https://genius.com/Foggieraw-pretty-brown-face-lyrics",
+      "release_date": "June 13, 2017",
+      "primary_artist_id": 1004915,
+      "primary_artist_name": "Foggieraw",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3163218,
+      "title": "I GOT THE KICK",
+      "full_title": "I GOT THE KICK by Foggieraw (Ft. Abdou)",
+      "url": "https://genius.com/Foggieraw-i-got-the-kick-lyrics",
+      "release_date": "August 22, 2016",
+      "primary_artist_id": 1004915,
+      "primary_artist_name": "Foggieraw",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3762678,
+      "title": "Babygirl",
+      "full_title": "Babygirl by David Latour (Ft. Abdou & Moonflower)",
+      "url": "https://genius.com/David-latour-babygirl-lyrics",
+      "release_date": "December 8, 2014",
+      "primary_artist_id": 538609,
+      "primary_artist_name": "David Latour",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 175644,
+      "title": "Kombis",
+      "full_title": "Kombis by SSIO (Ft. Abdou & Obacha)",
+      "url": "https://genius.com/Ssio-kombis-lyrics",
+      "release_date": "September 7, 2012",
+      "primary_artist_id": 20482,
+      "primary_artist_name": "SSIO",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2303933,
+      "title": "Mr Mons - mchite",
+      "full_title": "Mr Mons - mchite by Abdou",
+      "url": "https://genius.com/Abdou-mr-mons-mchite-lyrics",
+      "release_date": null,
+      "primary_artist_id": 56339,
+      "primary_artist_name": "Abdou",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

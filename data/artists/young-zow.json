@@ -1,0 +1,142 @@
+{
+  "name": "Young Zow",
+  "slug": "young-zow",
+  "artist_id": 1758182,
+  "artist_url": "https://genius.com/artists/Young-zow",
+  "song_count": 11,
+  "discovered_at": "2026-06-06T01:58:41.595628+00:00",
+  "songs": [
+    {
+      "song_id": 6440701,
+      "title": "Timoumi",
+      "full_title": "Timoumi by Young Zow",
+      "url": "https://genius.com/Young-zow-timoumi-lyrics",
+      "release_date": "January 29, 2021",
+      "primary_artist_id": 1758182,
+      "primary_artist_name": "Young Zow",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6181263,
+      "title": "CMF",
+      "full_title": "CMF by Killer King (Ft. Demon 324, Loco Lghadab, Marouane Le M, Moro, Profit Za3im, Stoor & Young Zow)",
+      "url": "https://genius.com/Killer-king-cmf-lyrics",
+      "release_date": "November 17, 2020",
+      "primary_artist_id": 2481485,
+      "primary_artist_name": "Killer King",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6494905,
+      "title": "Twerki",
+      "full_title": "Twerki by Young Zow (Ft. Zeph)",
+      "url": "https://genius.com/Young-zow-twerki-lyrics",
+      "release_date": "September 25, 2020",
+      "primary_artist_id": 1758182,
+      "primary_artist_name": "Young Zow",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5913621,
+      "title": "M.M.D",
+      "full_title": "M.M.D by Young Zow",
+      "url": "https://genius.com/Young-zow-mmd-lyrics",
+      "release_date": "August 28, 2020",
+      "primary_artist_id": 1758182,
+      "primary_artist_name": "Young Zow",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 8029006,
+      "title": "BOG L3AYN",
+      "full_title": "BOG L3AYN by Young Zow",
+      "url": "https://genius.com/Young-zow-bog-l3ayn-lyrics",
+      "release_date": "July 17, 2020",
+      "primary_artist_id": 1758182,
+      "primary_artist_name": "Young Zow",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5726902,
+      "title": "Khtek",
+      "full_title": "Khtek by Young Zow",
+      "url": "https://genius.com/Young-zow-khtek-lyrics",
+      "release_date": "June 28, 2020",
+      "primary_artist_id": 1758182,
+      "primary_artist_name": "Young Zow",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5670588,
+      "title": "Ronaldo",
+      "full_title": "Ronaldo by Young Zow",
+      "url": "https://genius.com/Young-zow-ronaldo-lyrics",
+      "release_date": "June 5, 2020",
+      "primary_artist_id": 1758182,
+      "primary_artist_name": "Young Zow",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5577013,
+      "title": "Weld Khoya",
+      "full_title": "Weld Khoya by Young Zow",
+      "url": "https://genius.com/Young-zow-weld-khoya-lyrics",
+      "release_date": "May 11, 2020",
+      "primary_artist_id": 1758182,
+      "primary_artist_name": "Young Zow",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5865344,
+      "title": "Occupé",
+      "full_title": "Occupé by Young Zow",
+      "url": "https://genius.com/Young-zow-occupe-lyrics",
+      "release_date": "October 26, 2019",
+      "primary_artist_id": 1758182,
+      "primary_artist_name": "Young Zow",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4390023,
+      "title": "Yow",
+      "full_title": "Yow by Young Zow",
+      "url": "https://genius.com/Young-zow-yow-lyrics",
+      "release_date": "March 8, 2019",
+      "primary_artist_id": 1758182,
+      "primary_artist_name": "Young Zow",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6494902,
+      "title": "Sir",
+      "full_title": "Sir by Young Zow",
+      "url": "https://genius.com/Young-zow-sir-lyrics",
+      "release_date": null,
+      "primary_artist_id": 1758182,
+      "primary_artist_name": "Young Zow",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

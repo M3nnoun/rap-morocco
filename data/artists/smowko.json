@@ -1,0 +1,34 @@
+{
+  "name": "Smowko",
+  "slug": "smowko",
+  "artist_id": 1216486,
+  "artist_url": "https://genius.com/artists/Smowko",
+  "song_count": 2,
+  "discovered_at": "2026-06-06T01:48:31.899586+00:00",
+  "songs": [
+    {
+      "song_id": 3513668,
+      "title": "7kayet Drari We7da",
+      "full_title": "7kayet Drari We7da by Lmoutchou (Mobydick) (Ft. Smowko)",
+      "url": "https://genius.com/Lmoutchou-mobydick-7kayet-drari-we7da-lyrics",
+      "release_date": "April 23, 2010",
+      "primary_artist_id": 160226,
+      "primary_artist_name": "Lmoutchou (Mobydick)",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3233709,
+      "title": "7na Houma Hadouk",
+      "full_title": "7na Houma Hadouk by Hablo (Ft. Smowko)",
+      "url": "https://genius.com/Hablo-7na-houma-hadouk-lyrics",
+      "release_date": "December 27, 2009",
+      "primary_artist_id": 470137,
+      "primary_artist_name": "Hablo",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

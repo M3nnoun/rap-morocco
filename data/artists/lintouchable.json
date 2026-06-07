@@ -1,0 +1,22 @@
+{
+  "name": "L’intouchable",
+  "slug": "lintouchable",
+  "artist_id": 1239260,
+  "artist_url": "https://genius.com/artists/Lintouchable",
+  "song_count": 1,
+  "discovered_at": "2026-06-06T01:30:57.188237+00:00",
+  "songs": [
+    {
+      "song_id": 3275134,
+      "title": "Lord",
+      "full_title": "Lord by L'intouchable",
+      "url": "https://genius.com/Lintouchable-lord-lyrics",
+      "release_date": "2017",
+      "primary_artist_id": 1239260,
+      "primary_artist_name": "L’intouchable",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

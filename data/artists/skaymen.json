@@ -1,0 +1,118 @@
+{
+  "name": "Skaymen",
+  "slug": "skaymen",
+  "artist_id": 2116143,
+  "artist_url": "https://genius.com/artists/Skaymen",
+  "song_count": 9,
+  "discovered_at": "2026-06-06T01:47:34.052091+00:00",
+  "songs": [
+    {
+      "song_id": 9077056,
+      "title": "Kaito",
+      "full_title": "Kaito by Skaymen (Ft. Fetti419)",
+      "url": "https://genius.com/Skaymen-kaito-lyrics",
+      "release_date": "May 1, 2023",
+      "primary_artist_id": 2116143,
+      "primary_artist_name": "Skaymen",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 7451734,
+      "title": "Survival",
+      "full_title": "Survival by Skaymen",
+      "url": "https://genius.com/Skaymen-survival-lyrics",
+      "release_date": "November 19, 2021",
+      "primary_artist_id": 2116143,
+      "primary_artist_name": "Skaymen",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 7486867,
+      "title": "GooseBumps",
+      "full_title": "GooseBumps by DMoc",
+      "url": "https://genius.com/Dmoc-goosebumps-lyrics",
+      "release_date": "October 31, 2021",
+      "primary_artist_id": 2986942,
+      "primary_artist_name": "DMoc",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6836464,
+      "title": "Vampire",
+      "full_title": "Vampire by Skaymen",
+      "url": "https://genius.com/Skaymen-vampire-lyrics",
+      "release_date": "May 22, 2021",
+      "primary_artist_id": 2116143,
+      "primary_artist_name": "Skaymen",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6042057,
+      "title": "One life",
+      "full_title": "One life by Skaymen",
+      "url": "https://genius.com/Skaymen-one-life-lyrics",
+      "release_date": "October 9, 2020",
+      "primary_artist_id": 2116143,
+      "primary_artist_name": "Skaymen",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6811454,
+      "title": "Luxembourg City",
+      "full_title": "Luxembourg City by Bezza (Ft. Bandii, Ferow, Jah Arrogante, Mc Santos, Nixo, Raime & Skaymen)",
+      "url": "https://genius.com/Bezza-luxembourg-city-lyrics",
+      "release_date": "September 4, 2020",
+      "primary_artist_id": 1905031,
+      "primary_artist_name": "Bezza",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5275207,
+      "title": "Shotgun V2",
+      "full_title": "Shotgun V2 by Skaymen",
+      "url": "https://genius.com/Skaymen-shotgun-v2-lyrics",
+      "release_date": "February 14, 2020",
+      "primary_artist_id": 2116143,
+      "primary_artist_name": "Skaymen",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6042099,
+      "title": "Smile",
+      "full_title": "Smile by Skaymen",
+      "url": "https://genius.com/Skaymen-smile-lyrics",
+      "release_date": "November 1, 2019",
+      "primary_artist_id": 2116143,
+      "primary_artist_name": "Skaymen",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4750959,
+      "title": "Cocktail",
+      "full_title": "Cocktail by Bezza (Ft. Skaymen)",
+      "url": "https://genius.com/Bezza-cocktail-lyrics",
+      "release_date": null,
+      "primary_artist_id": 1905031,
+      "primary_artist_name": "Bezza",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

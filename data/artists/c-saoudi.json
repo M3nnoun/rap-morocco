@@ -1,0 +1,82 @@
+{
+  "name": "C-Saoudi",
+  "slug": "c-saoudi",
+  "artist_id": 4126062,
+  "artist_url": "https://genius.com/artists/C-saoudi",
+  "song_count": 6,
+  "discovered_at": "2026-06-06T01:05:43.121211+00:00",
+  "songs": [
+    {
+      "song_id": 10922241,
+      "title": "Slawi Mor L3asser",
+      "full_title": "Slawi Mor L3asser by C-Saoudi",
+      "url": "https://genius.com/C-saoudi-slawi-mor-l3asser-lyrics",
+      "release_date": "September 22, 2024",
+      "primary_artist_id": 4126062,
+      "primary_artist_name": "C-Saoudi",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 11134664,
+      "title": "Welcome 2 Sla",
+      "full_title": "Welcome 2 Sla by C-Saoudi",
+      "url": "https://genius.com/C-saoudi-welcome-2-sla-lyrics",
+      "release_date": "June 18, 2024",
+      "primary_artist_id": 4126062,
+      "primary_artist_name": "C-Saoudi",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 11600125,
+      "title": "Trap Gnawi",
+      "full_title": "Trap Gnawi by C-Saoudi (Ft. L mejdoub)",
+      "url": "https://genius.com/C-saoudi-trap-gnawi-lyrics",
+      "release_date": "June 22, 2022",
+      "primary_artist_id": 4126062,
+      "primary_artist_name": "C-Saoudi",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 10959870,
+      "title": "3.W.H",
+      "full_title": "3.W.H by C-Saoudi (Ft. L Mskoune)",
+      "url": "https://genius.com/C-saoudi-3wh-lyrics",
+      "release_date": "August 24, 2021",
+      "primary_artist_id": 4126062,
+      "primary_artist_name": "C-Saoudi",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 11134680,
+      "title": "La Sauce",
+      "full_title": "La Sauce by C-Saoudi",
+      "url": "https://genius.com/C-saoudi-la-sauce-lyrics",
+      "release_date": "March 30, 2021",
+      "primary_artist_id": 4126062,
+      "primary_artist_name": "C-Saoudi",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 11600144,
+      "title": "Stay High G-Mix",
+      "full_title": "Stay High G-Mix by C-Saoudi",
+      "url": "https://genius.com/C-saoudi-stay-high-g-mix-lyrics",
+      "release_date": "January 1, 2018",
+      "primary_artist_id": 4126062,
+      "primary_artist_name": "C-Saoudi",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

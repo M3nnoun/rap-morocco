@@ -1,0 +1,106 @@
+{
+  "name": "Spleux",
+  "slug": "spleux",
+  "artist_id": 1524902,
+  "artist_url": "https://genius.com/artists/Spleux",
+  "song_count": 8,
+  "discovered_at": "2026-06-06T01:49:26.383210+00:00",
+  "songs": [
+    {
+      "song_id": 9424377,
+      "title": "KCF",
+      "full_title": "KCF by Spleux",
+      "url": "https://genius.com/Spleux-kcf-lyrics",
+      "release_date": "March 4, 2022",
+      "primary_artist_id": 1524902,
+      "primary_artist_name": "Spleux",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 8145866,
+      "title": "KALI KALI",
+      "full_title": "KALI KALI by Spleux",
+      "url": "https://genius.com/Spleux-kali-kali-lyrics",
+      "release_date": "February 20, 2022",
+      "primary_artist_id": 1524902,
+      "primary_artist_name": "Spleux",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6180663,
+      "title": "50G",
+      "full_title": "50G by Spleux",
+      "url": "https://genius.com/Spleux-50g-lyrics",
+      "release_date": "November 6, 2020",
+      "primary_artist_id": 1524902,
+      "primary_artist_name": "Spleux",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 9424391,
+      "title": "Qanninouh 420 Freestyle",
+      "full_title": "Qanninouh 420 Freestyle by Spleux",
+      "url": "https://genius.com/Spleux-qanninouh-420-freestyle-lyrics",
+      "release_date": "April 22, 2020",
+      "primary_artist_id": 1524902,
+      "primary_artist_name": "Spleux",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4922402,
+      "title": "Ouuw Yeah",
+      "full_title": "Ouuw Yeah by Spleux",
+      "url": "https://genius.com/Spleux-ouuw-yeah-lyrics",
+      "release_date": "October 4, 2019",
+      "primary_artist_id": 1524902,
+      "primary_artist_name": "Spleux",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4508446,
+      "title": "Yddek Fih",
+      "full_title": "Yddek Fih by Spleux",
+      "url": "https://genius.com/Spleux-yddek-fih-lyrics",
+      "release_date": "April 26, 2019",
+      "primary_artist_id": 1524902,
+      "primary_artist_name": "Spleux",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 4065537,
+      "title": "Journée De Ouf Ou Journée Inoubliable",
+      "full_title": "Journée De Ouf Ou Journée Inoubliable by Lionbad (Ft. Spleux)",
+      "url": "https://genius.com/Lionbad-journee-de-ouf-ou-journee-inoubliable-lyrics",
+      "release_date": "November 2, 2018",
+      "primary_artist_id": 334013,
+      "primary_artist_name": "Lionbad",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3834153,
+      "title": "Nodawanod",
+      "full_title": "Nodawanod by ElGrandeToto (Ft. Spleux & West)",
+      "url": "https://genius.com/Elgrandetoto-nodawanod-lyrics",
+      "release_date": "July 15, 2018",
+      "primary_artist_id": 1073333,
+      "primary_artist_name": "ElGrandeToto",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

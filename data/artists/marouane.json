@@ -1,0 +1,106 @@
+{
+  "name": "Marouane",
+  "slug": "marouane",
+  "artist_id": 2307161,
+  "artist_url": "https://genius.com/artists/Marouane-le-m",
+  "song_count": 8,
+  "discovered_at": "2026-06-07T00:20:14.879419+00:00",
+  "songs": [
+    {
+      "song_id": 10470800,
+      "title": "Quoi ?",
+      "full_title": "Quoi ? by Marouane Le M",
+      "url": "https://genius.com/Marouane-le-m-quoi-lyrics",
+      "release_date": "June 7, 2024",
+      "primary_artist_id": 2307161,
+      "primary_artist_name": "Marouane Le M",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 8297080,
+      "title": "Gova",
+      "full_title": "Gova by Marouane Le M (Ft. ElGrandeToto)",
+      "url": "https://genius.com/Marouane-le-m-gova-lyrics",
+      "release_date": "August 15, 2022",
+      "primary_artist_id": 2307161,
+      "primary_artist_name": "Marouane Le M",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 7101110,
+      "title": "Bad mood",
+      "full_title": "Bad mood by Marouane Le M",
+      "url": "https://genius.com/Marouane-le-m-bad-mood-lyrics",
+      "release_date": "August 6, 2021",
+      "primary_artist_id": 2307161,
+      "primary_artist_name": "Marouane Le M",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6181263,
+      "title": "CMF",
+      "full_title": "CMF by Killer King (Ft. Demon 324, Loco Lghadab, Marouane Le M, Moro, Profit Za3im, Stoor & Young Zow)",
+      "url": "https://genius.com/Killer-king-cmf-lyrics",
+      "release_date": "November 17, 2020",
+      "primary_artist_id": 2481485,
+      "primary_artist_name": "Killer King",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 6267772,
+      "title": "0 Te9a",
+      "full_title": "0 Te9a by Marouane Le M",
+      "url": "https://genius.com/Marouane-le-m-0-te9a-lyrics",
+      "release_date": "August 4, 2020",
+      "primary_artist_id": 2307161,
+      "primary_artist_name": "Marouane Le M",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5958015,
+      "title": "Lbent 2.0",
+      "full_title": "Lbent 2.0 by Marouane Le M",
+      "url": "https://genius.com/Marouane-le-m-lbent-20-lyrics",
+      "release_date": "May 6, 2020",
+      "primary_artist_id": 2307161,
+      "primary_artist_name": "Marouane Le M",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5782280,
+      "title": "Wayak d’zbali",
+      "full_title": "Wayak d'zbali by Marouane Le M (Ft. Demon 324)",
+      "url": "https://genius.com/Marouane-le-m-wayak-dzbali-lyrics",
+      "release_date": "November 5, 2019",
+      "primary_artist_id": 2307161,
+      "primary_artist_name": "Marouane Le M",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 5731783,
+      "title": "Rio",
+      "full_title": "Rio by Marouane Le M (Ft. Moro)",
+      "url": "https://genius.com/Marouane-le-m-rio-lyrics",
+      "release_date": "October 2, 2019",
+      "primary_artist_id": 2307161,
+      "primary_artist_name": "Marouane Le M",
+      "is_primary": true,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}

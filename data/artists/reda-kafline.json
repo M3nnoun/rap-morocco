@@ -1,0 +1,94 @@
+{
+  "name": "Reda Kafline",
+  "slug": "reda-kafline",
+  "artist_id": 1052358,
+  "artist_url": "https://genius.com/artists/Reda-kaf-line",
+  "song_count": 7,
+  "discovered_at": "2026-06-06T01:43:00.884227+00:00",
+  "songs": [
+    {
+      "song_id": 3331614,
+      "title": "Ila L’2abad",
+      "full_title": "Ila L’2abad by KAF LINE",
+      "url": "https://genius.com/Kaf-line-ila-l2abad-lyrics",
+      "release_date": "May 26, 2016",
+      "primary_artist_id": 167318,
+      "primary_artist_name": "KAF LINE",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 3267442,
+      "title": "L’Polycope",
+      "full_title": "L'Polycope by KAF LINE (Ft. Fida2i Salghost & M-Fix)",
+      "url": "https://genius.com/Kaf-line-lpolycope-lyrics",
+      "release_date": "December 12, 2015",
+      "primary_artist_id": 167318,
+      "primary_artist_name": "KAF LINE",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2944066,
+      "title": "Tchoufouna | تشوفونا",
+      "full_title": "Tchoufouna | تشوفونا by Aminoffice (Ft. Reda [Kaf Line])",
+      "url": "https://genius.com/Aminoffice-tchoufouna-lyrics",
+      "release_date": "December 11, 2015",
+      "primary_artist_id": 1052346,
+      "primary_artist_name": "Aminoffice",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 2277063,
+      "title": "Doug douga",
+      "full_title": "Doug douga by KAF LINE",
+      "url": "https://genius.com/Kaf-line-doug-douga-lyrics",
+      "release_date": "August 9, 2015",
+      "primary_artist_id": 167318,
+      "primary_artist_name": "KAF LINE",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 577372,
+      "title": "Zidni Tourni",
+      "full_title": "Zidni Tourni by KAF LINE",
+      "url": "https://genius.com/Kaf-line-zidni-tourni-lyrics",
+      "release_date": "November 8, 2014",
+      "primary_artist_id": 167318,
+      "primary_artist_name": "KAF LINE",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 10879123,
+      "title": "Kafline ft. M.fix - B.B.C",
+      "full_title": "Kafline ft. M.fix - B.B.C by KAF LINE (Ft. M-Fix)",
+      "url": "https://genius.com/Kaf-line-kafline-ft-mfix-bbc-lyrics",
+      "release_date": "June 5, 2014",
+      "primary_artist_id": 167318,
+      "primary_artist_name": "KAF LINE",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    },
+    {
+      "song_id": 406882,
+      "title": "Ssba3 Tal L’9a3",
+      "full_title": "Ssba3 Tal L'9a3 by KAF LINE",
+      "url": "https://genius.com/Kaf-line-ssba3-tal-l9a3-lyrics",
+      "release_date": "March 21, 2014",
+      "primary_artist_id": 167318,
+      "primary_artist_name": "KAF LINE",
+      "is_primary": false,
+      "lyrics": null,
+      "lyrics_scraped": false
+    }
+  ]
+}
